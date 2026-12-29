@@ -1,0 +1,608 @@
+{
+  "metadata": {
+    "branch": "puentes_profundos",
+    "proband": "Jorge Eduardo Cámara Porte-Petit",
+    "last_updated": "2026-12-28",
+    "researcher": "profundizador-puentes",
+    "scope": "Extensión de puentes generacionales y resolución de brechas en ramas Cámara-Gómez-Rivas-Encalada, Menéndez-Navarrete y Porte-Petit",
+    "cross_references": {
+      "CAM_021": "Leopoldina Gómez Bolio (1864–1935)",
+      "CAM_022": "Porfirio Antonio Rivas Cámara (1866–1944)",
+      "CAM_023": "María Leonor Encalada Gutiérrez (ca. 1876–)",
+      "CAM_026": "Néstor Cámara Arjona (1827–1880)",
+      "CAM_027": "María Paula Ávila Ayala (1829–)",
+      "MEN_024": "Felipe Neri Navarrete López (1882–1950)"
+    }
+  },
+  "persons": [
+    {
+      "temp_id": "PPD_001",
+      "full_name": "José Domingo Cámara Sosa",
+      "given_names": "José Domingo",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Sosa",
+      "sex": "M",
+      "birth_date": "ca. 1785",
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Quinto abuelo paterno (padre de Néstor Cámara Arjona)",
+      "lineage_tags": ["camara", "sosa", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PPD_002"],
+      "bio_notes": "Padre confirmado de Néstor Cámara Arjona (1827–1880, PPD_017) y de al menos seis hermanos nacidos entre 1810 y 1826 (Ramón Dionisio, María Antonia Apolinaria, Josefa Benita, María Mercedes, María Ignacia y Estanislao). Deslinde cronológico: no confundir con los hijos de Matías José Cámara Solís (n. 1781) y María Asunción Sosa Coronado (casados en dic 1836). Su ascendencia exacta dentro del linaje colonial Cámara de Yucatán (Juan de la Cámara × Francisca de Sandoval y Méndez de Soto -> Juan de la Cámara y Sandoval -> Juan Cámara Aldana -> Juan/Antonio Cámara Osorio, ya registrados en camara_rivas.json) requiere acta de matrimonio/bautismo (ca. 1785–1810).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila) — CÁMARA ARJONA Néstor y hermanos (Mérida, Yucatán)",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?go=1&nom=ARJONA&place__0__=M%C3%A9rida,+97000,+M%C3%A9rida&size=50",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Seminario de Genealogía Mexicana (sanchiz, IIH-UNAM) — Juana Arjona Granado-Baeza",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=arjona+granado+baeza&p=juana",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_002",
+      "full_name": "Juana María Trinidad Arjona Granado-Baeza",
+      "given_names": "Juana María Trinidad",
+      "surname_paternal": "Arjona",
+      "surname_maternal": "Granado-Baeza",
+      "sex": "F",
+      "birth_date": "ca. 1790",
+      "birth_place": "Tihosuco, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Quinta abuela paterna (madre de Néstor Cámara Arjona)",
+      "lineage_tags": ["arjona", "granado-baeza", "tihosuco", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PPD_003",
+      "mother_ref": "PPD_004",
+      "spouse_refs": ["PPD_001"],
+      "bio_notes": "Nacida en Tihosuco, Yucatán; registrada como 'Juana María Trinidad Arjona Granado-Baeza' en Sanchiz (IIH-UNAM) y abreviada como 'Juana María Trinidad Arjona Baeza' en elginarcila. Madre confirmada de Néstor Cámara Arjona (1827–1880).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (sanchiz, IIH-UNAM) — Juana Arjona Granado-Baeza",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=arjona+granado+baeza&p=juana",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (elginarcila) — CÁMARA ARJONA Néstor",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?go=1&nom=ARJONA&place__0__=M%C3%A9rida,+97000,+M%C3%A9rida&size=50",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_003",
+      "full_name": "Salvador Arjona",
+      "given_names": "Salvador",
+      "surname_paternal": "Arjona",
+      "surname_maternal": "",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 7,
+      "relationship_to_proband": "Sexto abuelo paterno (padre de Juana María Trinidad Arjona Granado-Baeza)",
+      "lineage_tags": ["arjona", "tihosuco", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PPD_004"],
+      "bio_notes": "Identificado en Sanchiz (IIH-UNAM) como padre de Juana María Trinidad Arjona Granado-Baeza (de Tihosuco, Yucatán).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (sanchiz, IIH-UNAM) — Juana Arjona Granado-Baeza",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=arjona+granado+baeza&p=juana",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_004",
+      "full_name": "María Granado-Baeza",
+      "given_names": "María",
+      "surname_paternal": "Granado-Baeza",
+      "surname_maternal": "",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 7,
+      "relationship_to_proband": "Sexta abuela paterna (madre de Juana María Trinidad Arjona Granado-Baeza)",
+      "lineage_tags": ["granado-baeza", "tihosuco", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PPD_003"],
+      "bio_notes": "Identificada en Sanchiz (IIH-UNAM) como madre de Juana María Trinidad Arjona Granado-Baeza (de Tihosuco, Yucatán).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (sanchiz, IIH-UNAM) — Juana Arjona Granado-Baeza",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=arjona+granado+baeza&p=juana",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_005",
+      "full_name": "Pío Agustín Gómez Herrera",
+      "given_names": "Pío Agustín",
+      "surname_paternal": "Gómez",
+      "surname_maternal": "Herrera",
+      "sex": "M",
+      "birth_date": "1834",
+      "birth_place": "Yucatán, México",
+      "death_date": "1887-06-18",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Cuarto abuelo paterno (padre de Leopoldina Gómez Bolio, CAM_021)",
+      "lineage_tags": ["gomez", "herrera", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PPD_007",
+      "mother_ref": "PPD_008",
+      "spouse_refs": ["PPD_006"],
+      "bio_notes": "Nacido en 1834 en Yucatán; casó el 27 ago 1863 en el Sagrario de Mérida con Juana Petronila del Rosario Bolio Ramón; falleció en Mérida el 18 jun 1887. Padre confirmado de Leopoldina Gómez Bolio (1864–1935).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila) — GÓMEZ HERRERA Pío Agustín y GÓMEZ BOLIO Leopoldina",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?country__0__=MEX&go=1&nom=gomez&region__0__=YUC&size=50&zonegeo__0__=Yucat%C3%A1n,+M%C3%A9xico",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_006",
+      "full_name": "Juana Petronila del Rosario Bolio Ramón",
+      "given_names": "Juana Petronila del Rosario",
+      "surname_paternal": "Bolio",
+      "surname_maternal": "Ramón",
+      "sex": "F",
+      "birth_date": "ca. 1844",
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Cuarta abuela paterna (madre de Leopoldina Gómez Bolio, CAM_021)",
+      "lineage_tags": ["bolio", "ramon", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PPD_005"],
+      "bio_notes": "Casó el 27 ago 1863 en el Sagrario de Mérida con Pío Agustín Gómez Herrera. Clúster parental candidato: Juan Bolio y Brunet (n. 20 oct 1806, Mérida; hijo de Luis Bolio y María Ana Brunet) y Felipa Ramón (m. 8 nov 1853, Hocabá, padres de Guadalupe, Antonia, Fidelia, Clodomiro y Carolina Bolio Ramón); requiere verificación en acta matrimonial de 1863.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila) — GÓMEZ HERRERA Pío Agustín / BOLIO RAMÓN Juana Petronila del Rosario",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?country__0__=MEX&go=1&nom=gomez&region__0__=YUC&size=50&zonegeo__0__=Yucat%C3%A1n,+M%C3%A9xico",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (genemex / sanchiz) — Juan Bolio y Brunet y Felipa Ramón",
+          "url_or_citation": "https://gw.geneanet.org/genemex?lang=en&n=bolio+y+brunet&oc=0&p=juan",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_007",
+      "full_name": "Juan Miguel Gómez Flota",
+      "given_names": "Juan Miguel",
+      "surname_paternal": "Gómez",
+      "surname_maternal": "Flota",
+      "sex": "M",
+      "birth_date": "1793",
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Quinto abuelo paterno (abuelo paterno de Leopoldina Gómez Bolio)",
+      "lineage_tags": ["gomez", "flota", "merida", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PPD_008"],
+      "bio_notes": "Nacido en 1793 en Mérida; casó en 1821 con María Paulina Joseph Herrera Domínguez. Padre de Pío Agustín Gómez Herrera (1834–1887). Hermanos probables contemporáneos en Mérida/Halachó (elginarcila): José Felipe Antonio Gómez Flota y María de la Luz Gómez Flota.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila) — GÓMEZ FLOTA Juan Miguel",
+          "url_or_citation": "https://en.geneanet.org/fonds/individus/?country%5B0%5D=MEX&go=1&nom=gomez&page=3&region%5B0%5D=YUC&size=50&zonegeo%5B0%5D=Yucat%C3%A1n,+M%C3%A9xico",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_008",
+      "full_name": "María Paulina Joseph Herrera Domínguez",
+      "given_names": "María Paulina Joseph",
+      "surname_paternal": "Herrera",
+      "surname_maternal": "Domínguez",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Quinta abuela paterna (abuela paterna de Leopoldina Gómez Bolio)",
+      "lineage_tags": ["herrera", "dominguez", "merida", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PPD_007"],
+      "bio_notes": "Casó en 1821 con Juan Miguel Gómez Flota; madre de Pío Agustín Gómez Herrera (1834–1887).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila) — GÓMEZ HERRERA Pío Agustín / HERRERA DOMÍNGUEZ María Paulina Joseph",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?country__0__=MEX&go=1&nom=gomez&region__0__=YUC&size=50&zonegeo__0__=Yucat%C3%A1n,+M%C3%A9xico",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_009",
+      "full_name": "José Lorenzo Rivas Meneses",
+      "given_names": "José Lorenzo",
+      "surname_paternal": "Rivas",
+      "surname_maternal": "Meneses",
+      "sex": "M",
+      "birth_date": "1819-08-10",
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Cuarto abuelo paterno (padre de Porfirio Antonio Rivas Cámara, CAM_022)",
+      "lineage_tags": ["rivas", "meneses", "merida", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PPD_011",
+      "mother_ref": "PPD_012",
+      "spouse_refs": ["PPD_010"],
+      "bio_notes": "Nacido el 10 ago 1819 en Mérida, Yucatán, hijo de Francisco Rivas y María Josefa Meneses (genemex). Casado con Martina Cámara y Pérez; padre de Porfirio Antonio Rivas Cámara (1866–1944).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (genemex, Omar Soto Rodríguez) — RIVAS MENESES José Lorenzo",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?categories_1%5Barbres%5D=arbres&categories_2%5Barbres%23utilisateur%5D=arbres%23utilisateur&go=1&nom=RIVAS&page=2&size=40&sourcename%5B0%5D=genemex",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geni — Porfirio Rivas Cámara (1866–1944)",
+          "url_or_citation": "https://www.geni.com/people/Porfirio-Rivas-C%C3%A1mara/388803175380011581",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_010",
+      "full_name": "Martina Cámara y Pérez",
+      "given_names": "Martina",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Pérez",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Cuarta abuela paterna (madre de Porfirio Antonio Rivas Cámara, CAM_022)",
+      "lineage_tags": ["camara", "perez", "merida", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PPD_009"],
+      "bio_notes": "Identificada como 'Martina Cámara y Pérez' en genemex (esposa de José Lorenzo Rivas Meneses) y 'Martina Camara' en Geni. Madre de Porfirio Antonio Rivas Cámara (1866–1944).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (genemex, Omar Soto Rodríguez) — RIVAS MENESES José Lorenzo / CÁMARA y PÉREZ Martina",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?categories_1%5Barbres%5D=arbres&categories_2%5Barbres%23utilisateur%5D=arbres%23utilisateur&go=1&nom=RIVAS&page=2&size=40&sourcename%5B0%5D=genemex",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_011",
+      "full_name": "Francisco Rivas",
+      "given_names": "Francisco",
+      "surname_paternal": "Rivas",
+      "surname_maternal": "",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Quinto abuelo paterno (abuelo paterno de Porfirio Antonio Rivas Cámara)",
+      "lineage_tags": ["rivas", "merida", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PPD_012"],
+      "bio_notes": "Padre de José Lorenzo Rivas Meneses (n. 10 ago 1819, Mérida) según genemex.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (genemex, Omar Soto Rodríguez) — RIVAS MENESES José Lorenzo",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?categories_1%5Barbres%5D=arbres&categories_2%5Barbres%23utilisateur%5D=arbres%23utilisateur&go=1&nom=RIVAS&page=2&size=40&sourcename%5B0%5D=genemex",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_012",
+      "full_name": "María Josefa Meneses",
+      "given_names": "María Josefa",
+      "surname_paternal": "Meneses",
+      "surname_maternal": "",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Quinta abuela paterna (abuela paterna de Porfirio Antonio Rivas Cámara)",
+      "lineage_tags": ["meneses", "merida", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PPD_011"],
+      "bio_notes": "Madre de José Lorenzo Rivas Meneses (n. 10 ago 1819, Mérida) según genemex.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (genemex, Omar Soto Rodríguez) — RIVAS MENESES José Lorenzo",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?categories_1%5Barbres%5D=arbres&categories_2%5Barbres%23utilisateur%5D=arbres%23utilisateur&go=1&nom=RIVAS&page=2&size=40&sourcename%5B0%5D=genemex",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_013",
+      "full_name": "Primo Wenceslao Encalada Vallado",
+      "given_names": "Primo Wenceslao",
+      "surname_paternal": "Encalada",
+      "surname_maternal": "Vallado",
+      "sex": "M",
+      "birth_date": "1850-06-09",
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": "1915-12-18",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Padre candidato probable de María Leonor Encalada Gutiérrez (CAM_023)",
+      "lineage_tags": ["encalada", "vallado", "merida", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PPD_015",
+      "mother_ref": "PPD_016",
+      "spouse_refs": ["PPD_014"],
+      "bio_notes": "Nacido el 9 jun 1850 y fallecido el 18 dic 1915 en Mérida; casó el 14 oct 1868 en el Sagrario de Mérida con Amalia Manuela Francisca de Paula Gutiérrez de la Concha Molina. Padres confirmados de Sebastiana Clementina (1870–1958) y Amelia Adolfina Encalada Gutiérrez (1873–1937); cronología y localidad coinciden plenamente como probables padres de María Leonor Encalada Gutiérrez (n. ca. 1876, Mérida).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila y sanchiz) — ENCALADA VALLADO Primo Wenceslao",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?go=1&nom=encalada&place__0__=M%C3%A9rida,+M%C3%A9rida&size=50",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_014",
+      "full_name": "Amalia Manuela Francisca de Paula Gutiérrez de la Concha Molina",
+      "given_names": "Amalia Manuela Francisca de Paula",
+      "surname_paternal": "Gutiérrez de la Concha",
+      "surname_maternal": "Molina",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Madre candidata probable de María Leonor Encalada Gutiérrez (CAM_023)",
+      "lineage_tags": ["gutierrez-de-la-concha", "molina", "merida", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PPD_013"],
+      "bio_notes": "Casó el 14 oct 1868 en el Sagrario de Mérida con Primo Wenceslao Encalada Vallado; madre confirmada de Sebastiana Clementina (1870–1958) y Amelia Adolfina Encalada Gutiérrez (1873–1937), y probable madre de María Leonor Encalada Gutiérrez (ca. 1876–).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila y sanchiz) — ENCALADA GUTIÉRREZ Amelia Adolfina",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?go=1&nom=encalada&place__0__=M%C3%A9rida,+M%C3%A9rida&size=50",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_015",
+      "full_name": "Miguel Wenceslao Encalada Domínguez",
+      "given_names": "Miguel Wenceslao",
+      "surname_paternal": "Encalada",
+      "surname_maternal": "Domínguez",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Padre de Primo Wenceslao Encalada Vallado (abuelo candidato de María Leonor Encalada Gutiérrez)",
+      "lineage_tags": ["encalada", "dominguez", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PPD_016"],
+      "bio_notes": "Padre de Primo Wenceslao Encalada Vallado (1850–1915) según elginarcila.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila) — ENCALADA VALLADO Primo Wenceslao",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?go=1&nom=ENCALADA&place__0__=M%C3%A9rida,+97000,+M%C3%A9rida&size=50",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_016",
+      "full_name": "María Vallado Escalante",
+      "given_names": "María",
+      "surname_paternal": "Vallado",
+      "surname_maternal": "Escalante",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Madre de Primo Wenceslao Encalada Vallado (abuela candidata de María Leonor Encalada Gutiérrez)",
+      "lineage_tags": ["vallado", "escalante", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PPD_015"],
+      "bio_notes": "Madre de Primo Wenceslao Encalada Vallado (1850–1915) según elginarcila.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila) — ENCALADA VALLADO Primo Wenceslao",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?go=1&nom=ENCALADA&place__0__=M%C3%A9rida,+97000,+M%C3%A9rida&size=50",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_017",
+      "full_name": "Néstor Cámara Arjona",
+      "given_names": "Néstor",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Arjona",
+      "sex": "M",
+      "birth_date": "1827",
+      "birth_place": "Sagrario, Mérida, Yucatán, México",
+      "death_date": "1880-11-03",
+      "death_place": "Cuzamá, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Tatarabuelo paterno (padre de Pablo Cámara Ávila)",
+      "lineage_tags": ["camara", "arjona", "merida", "cuzama", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PPD_001",
+      "mother_ref": "PPD_002",
+      "spouse_refs": ["PPD_018"],
+      "bio_notes": "Nacido en 1827 (Sagrario, Mérida) y fallecido el 3 nov 1880 en Cuzamá, Yucatán. Casó el 14 nov 1850 con María Paula Ávila Ayala (PPD_018). Padre de Pablo Cámara Ávila (1862–1943), María Francisca Javiera (1873–), Santiago (1853–1891) y al menos otros 8 hijos (FamilySearch P9MQ-L5K; Geneanet elginarcila).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila) — CÁMARA ARJONA Néstor",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?go=1&nom=ARJONA&place__0__=M%C3%A9rida,+97000,+M%C3%A9rida&size=50",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch — Maria Francisca Javiera Camara Avila (P9MQ-L5K)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/P9MQ-L5K/maria-francisca-javiera-camara-avila-1873",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_018",
+      "full_name": "María Paula Ávila Ayala",
+      "given_names": "María Paula",
+      "surname_paternal": "Ávila",
+      "surname_maternal": "Ayala",
+      "sex": "F",
+      "birth_date": "1829",
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Tatarabuela paterna (madre de Pablo Cámara Ávila)",
+      "lineage_tags": ["avila", "ayala", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PPD_017"],
+      "bio_notes": "Nacida en 1829; casó el 14 nov 1850 con Néstor Cámara Arjona (PPD_017). Madre de Pablo Cámara Ávila (1862–1943) y de otros 10 hijos registrados en FamilySearch (P9MQ-L5K). Sus padres aún están pendientes de localización en actas parroquiales.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila) — CÁMARA ARJONA Néstor / ÁVILA AYALA María Paula",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?go=1&nom=ARJONA&place__0__=M%C3%A9rida,+97000,+M%C3%A9rida&size=50",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch — Maria Francisca Javiera Camara Avila (P9MQ-L5K)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/P9MQ-L5K/maria-francisca-javiera-camara-avila-1873",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PPD_019",
+      "full_name": "Santiago Bolio Justiniani",
+      "given_names": "Santiago",
+      "surname_paternal": "Bolio",
+      "surname_maternal": "Justiniani",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Sestri Ponente, Génova, Italia",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 10,
+      "relationship_to_proband": "Tronco genovés del apellido Bolio en Yucatán",
+      "lineage_tags": ["bolio", "justiniani", "italia", "genova", "yucatan", "paterna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["Felipa Ojeda Fuente"],
+      "bio_notes": "Natural de Sestri Ponente, Génova (Italia), hijo de Antonio Santiago Bolio y María Rapallo Justiniani; casó el 18 abr 1660 en Mérida con Felipa Ojeda Fuente. Fundador del linaje Bolio en Yucatán.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (sanchiz, IIH-UNAM) — Santiago Bolio Justiniani",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=bolio+justiniani&p=santiago",
+          "type": "genealogy_db"
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Confirmar mediante acta de matrimonio del Sagrario de Mérida (27 ago 1863) si los padres de Juana Petronila del Rosario Bolio Ramón son Juan Bolio y Brunet (1806–) y Felipa Ramón (m. 1853, Hocabá).",
+    "Confirmar mediante acta civil o parroquial de Mérida (ca. 1890–1895) si los padres de María Leonor Encalada Gutiérrez son Primo Wenceslao Encalada Vallado y Amalia Gutiérrez de la Concha Molina.",
+    "Identificar a los padres de José Domingo Cámara Sosa (ca. 1785) y su entronque exacto con la cadena colonial Cámara Osorio / Cámara Domínguez / Cámara Solís.",
+    "Identificar a los padres de María Paula Ávila Ayala (n. 1829, c. 14 nov 1850 Néstor Cámara Arjona) y de Martina Cámara y Pérez (c. José Lorenzo Rivas Meneses).",
+    "Localizar actas civiles de nacimiento/matrimonio en Mérida para Felipe Neri Navarrete López (1882–1950), Ana Gabriela Ruz Ruz (1887–1952), José Dolores Romero y Florencia Rodríguez Martínez.",
+    "Obtener acta civil de matrimonio de C.P. Javier Eduardo Cámara Menéndez y Marcela Porte-Petit (Mérida/CDMX) para cerrar la brecha Gen 1 -> Gen 2/3."
+  ]
+}

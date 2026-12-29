@@ -1,0 +1,3335 @@
+{
+  "branch_id": "medieval_antiguo",
+  "owner_worker": "profundizador-medieval",
+  "updated_at": "2026-12-28",
+  "persons": [
+    {
+      "temp_id": "MED_001",
+      "full_name": "Francisco de Montejo el Mozo",
+      "given_names": "Francisco",
+      "surname_paternal": "de Montejo",
+      "surname_maternal": "y León",
+      "sex": "M",
+      "birth_date": "1508-12",
+      "birth_place": "Sevilla, Corona de Castilla",
+      "death_date": "1565-02-08",
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 15,
+      "relationship_to_proband": "Conquistador de Yucatán y fundador de Mérida (1542); padre de Francisca Montejo y Castillo",
+      "lineage_tags": ["montejo", "colonial", "conquistador"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_003",
+      "mother_ref": "MED_004",
+      "spouse_refs": ["MED_002"],
+      "bio_notes": "Hijo natural del Adelantado Francisco de Montejo y de Ana de León. Fundó San Francisco de Campeche (1540) y Mérida (1542). Casado hacia 1539 con María Andrea del Castillo y Sanabria, padres de Francisca Montejo y Castillo (gen. 14, casada en 1562 con Carlos Arellano Ruelas). Nota historiográfica: en coloniales_yucatan.json (COL_016) se atribuyó abreviadamente a 'Francisco de Montejo', pero las fuentes primarias y Rubio Mañé confirman que Francisca fue hija de Montejo el Mozo y Andrea del Castillo, y nieta del Adelantado. El enlace hasta el probando depende de cerrar el puente documental del s. XIX (Néstor Cámara Arjona → Cámara y Solís).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Francisco de Montejo el mozo",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Francisco_de_Montejo_el_mozo",
+          "type": "academic_book"
+        },
+        {
+          "title": "Enciclopedia Yucatanense / Yucatan Encyclopedia - Arellano de las Ruelas, Carlos",
+          "url_or_citation": "https://enciclopediayet.com/arellano-de-las-ruelas-carlos/",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_002",
+      "full_name": "María Andrea del Castillo y Sanabria",
+      "given_names": "María Andrea",
+      "surname_paternal": "del Castillo",
+      "surname_maternal": "y Sanabria",
+      "sex": "F",
+      "birth_date": "ca. 1520",
+      "birth_place": "Alcalá de Henares, Corona de Castilla",
+      "death_date": "ca. 1585",
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 15,
+      "relationship_to_proband": "Antepasada colonial (madre de Francisca Montejo y Castillo)",
+      "lineage_tags": ["castillo", "sanabria", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_001"],
+      "bio_notes": "Natural de Alcalá de Henares (citada también como Andrea del Castillo o Teresa Andrea del Castillo). Casada hacia 1539 en Ciudad de México con Francisco de Montejo el Mozo; madre de Francisca Montejo y Castillo (n. 1545). El enlace hasta el probando depende del puente colonial-decimonónico Cámara–Solís.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Francisco de Montejo el mozo",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Francisco_de_Montejo_el_mozo",
+          "type": "academic_book"
+        },
+        {
+          "title": "FamilySearch - Francisco de Montejo y León el Mozo (G6BS-JVC)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/G6BS-JVC/francisco-de-montejo-y-le%C3%B3n-el-mozo-1508-1565",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_003",
+      "full_name": "Francisco de Montejo el Adelantado",
+      "given_names": "Francisco",
+      "surname_paternal": "de Montejo",
+      "surname_maternal": "y Álvarez de Tejeda",
+      "sex": "M",
+      "birth_date": "1479",
+      "birth_place": "Salamanca, Corona de Castilla",
+      "death_date": "1553-09-08",
+      "death_place": "Salamanca, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 16,
+      "relationship_to_proband": "Adelantado de Yucatán (abuelo paterno de Francisca Montejo y Castillo)",
+      "lineage_tags": ["montejo", "colonial", "conquistador"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_005",
+      "mother_ref": "MED_006",
+      "spouse_refs": ["MED_004", "Beatriz de Herrera"],
+      "bio_notes": "Conquistador español y Adelantado de Yucatán. Hijo de Juan de Montejo y Catalina Álvarez de Tejeda. Con Ana de León tuvo a Francisco de Montejo el Mozo (1508–1565); posteriormente casó con Beatriz de Herrera (padres de Catalina de Montejo y Herrera). El enlace hasta el probando depende del puente Cámara–Solís.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Francisco de Montejo \"El Adelantado\"",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Francisco_de_Montejo_%22El_Adelantado%22",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_004",
+      "full_name": "Ana de León",
+      "given_names": "Ana",
+      "surname_paternal": "de León",
+      "surname_maternal": "Alcocer",
+      "sex": "F",
+      "birth_date": "ca. 1486",
+      "birth_place": "Sevilla, Corona de Castilla",
+      "death_date": null,
+      "death_place": "España",
+      "is_living": false,
+      "generation_from_proband": 16,
+      "relationship_to_proband": "Madre de Francisco de Montejo el Mozo (abuela paterna de Francisca Montejo y Castillo)",
+      "lineage_tags": ["leon", "montejo", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_003"],
+      "bio_notes": "Sevillana, madre de Francisco de Montejo el Mozo (1508–1565) con el Adelantado Francisco de Montejo (distinta de Beatriz de Herrera, esposa legítima posterior del Adelantado). El enlace hasta el probando depende del puente Cámara–Solís.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (ramt) - Francisco de Montejo y León",
+          "url_or_citation": "https://gw.geneanet.org/ramt?lang=es&n=de+montejo+y+leon&p=francisco",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch - Francisco de Montejo y León el Mozo (G6BS-JVC)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/G6BS-JVC/francisco-de-montejo-y-le%C3%B3n-el-mozo-1508-1565",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_005",
+      "full_name": "Juan de Montejo",
+      "given_names": "Juan",
+      "surname_paternal": "de Montejo",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 1450",
+      "birth_place": "Salamanca, Corona de Castilla",
+      "death_date": null,
+      "death_place": "Salamanca, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 17,
+      "relationship_to_proband": "Padre del Adelantado Francisco de Montejo",
+      "lineage_tags": ["montejo", "castilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_006"],
+      "bio_notes": "Hidalgo salmantino, padre del Adelantado Francisco de Montejo (1479–1553) junto con Catalina Álvarez de Tejeda.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Francisco de Montejo \"El Adelantado\"",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Francisco_de_Montejo_%22El_Adelantado%22",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_006",
+      "full_name": "Catalina Álvarez de Tejeda",
+      "given_names": "Catalina",
+      "surname_paternal": "Álvarez",
+      "surname_maternal": "de Tejeda",
+      "sex": "F",
+      "birth_date": "ca. 1455",
+      "birth_place": "Salamanca, Corona de Castilla",
+      "death_date": null,
+      "death_place": "Salamanca, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 17,
+      "relationship_to_proband": "Madre del Adelantado Francisco de Montejo",
+      "lineage_tags": ["alvarez_de_tejeda", "montejo", "castilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_005"],
+      "bio_notes": "Esposa de Juan de Montejo y madre del Adelantado Francisco de Montejo (1479–1553).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Francisco de Montejo \"El Adelantado\"",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Francisco_de_Montejo_%22El_Adelantado%22",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_007",
+      "full_name": "Pedro Ruiz de Soto",
+      "given_names": "Pedro",
+      "surname_paternal": "Ruiz",
+      "surname_maternal": "de Soto",
+      "sex": "M",
+      "birth_date": "ca. 1435",
+      "birth_place": "Jerez de los Caballeros, Extremadura, Corona de Castilla",
+      "death_date": null,
+      "death_place": "Extremadura, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 15,
+      "relationship_to_proband": "Abuelo paterno hipotético de Francisca de Sandoval y Méndez de Soto (padre de Gonzalo Méndez de Soto)",
+      "lineage_tags": ["soto", "mendez", "extremadura"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Citado en FamilySearch (GH2W-85T) como padre de Francisco Méndez de Soto (1460–1534, padre del conquistador Hernando de Soto con Leonor Arias Tinoco) y de Gonzalo Méndez de Soto (COL_001, gen. 14, suegro de Juan de la Cámara). Se mantiene como hipótesis pendiente de verificación documental primaria en Extremadura.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "FamilySearch - Don Francisco Mendez de Soto (GH2W-85T)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/GH2W-85T/don-francisco-mendez-de-soto-1470-1534",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_008",
+      "full_name": "Íñigo de Arellano y Mendoza",
+      "given_names": "Íñigo",
+      "surname_paternal": "de Arellano",
+      "surname_maternal": "y Mendoza",
+      "sex": "M",
+      "birth_date": "ca. 1475",
+      "birth_place": "Guadalajara, Corona de Castilla",
+      "death_date": "after 1545-10-07",
+      "death_place": "Guadalajara, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 15,
+      "relationship_to_proband": "I Señor de la Villa de Torre de Cameros; padre de Carlos Arellano Ruelas",
+      "lineage_tags": ["arellano", "mendoza", "castilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_010",
+      "mother_ref": "MED_011",
+      "spouse_refs": ["MED_009", "Juana Carrillo y Alarcón"],
+      "bio_notes": "Cuarto hijo de Alonso Ramírez de Arellano (I conde de Aguilar de Inestrillas) y Catalina de Mendoza y Luna; hermano entero de Carlos Ramírez de Arellano (II conde de Aguilar, suegro de Hernán Cortés). En su testamento (7 de octubre de 1545, Guadalajara; AGS Contaduría de Mercedes, leg. 110, exp. 2, doc. 3) y según J. Ignacio Rubio Mañé, consta que con Ana de las Ruelas tuvo a Carlos Arellano Ruelas (gen. 14, casado en 1562 en Yucatán con Francisca Montejo y Castillo). El enlace hasta el probando depende del puente colonial-decimonónico Cámara–Solís.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Enciclopedia Yucatanense - Arellano de las Ruelas, Carlos (citando a J. I. Rubio Mañé)",
+          "url_or_citation": "https://enciclopediayet.com/arellano-de-las-ruelas-carlos/",
+          "type": "academic_book"
+        },
+        {
+          "title": "WikiTree - Iñigo de Arellano Mendoza (Arellano_Mendoza-1)",
+          "url_or_citation": "https://www.wikitree.com/wiki/Arellano_Mendoza-1",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (sanchiz) - Carlos Ramírez de Arellano Mendoza",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=ramirez+de+arellano+mendoza&p=carlos",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_009",
+      "full_name": "Ana de las Ruelas",
+      "given_names": "Ana",
+      "surname_paternal": "de las Ruelas",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": "ca. 1510",
+      "birth_place": "Guadalajara, Corona de Castilla",
+      "death_date": null,
+      "death_place": "Guadalajara, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 15,
+      "relationship_to_proband": "Madre de Carlos Arellano Ruelas",
+      "lineage_tags": ["ruelas", "arellano", "castilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_008"],
+      "bio_notes": "Natural de Guadalajara. Madre de Carlos Arellano Ruelas (gen. 14) junto con Íñigo de Arellano y Mendoza, señor de Torre de Cameros, según Rubio Mañé y el testamento de 1545.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Enciclopedia Yucatanense - Arellano de las Ruelas, Carlos",
+          "url_or_citation": "https://enciclopediayet.com/arellano-de-las-ruelas-carlos/",
+          "type": "academic_book"
+        },
+        {
+          "title": "WikiTree - Carlos de Arellano y de las Ruelas",
+          "url_or_citation": "https://www.wikitree.com/wiki/De_Arellano_y_de_las_Ruelas-1",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_010",
+      "full_name": "Alonso Ramírez de Arellano y Enríquez",
+      "given_names": "Alonso",
+      "surname_paternal": "Ramírez de Arellano",
+      "surname_maternal": "y Enríquez",
+      "sex": "M",
+      "birth_date": "ca. 1425",
+      "birth_place": "Corona de Castilla",
+      "death_date": "1495",
+      "death_place": "Guadalajara, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 16,
+      "relationship_to_proband": "I Conde de Aguilar de Inestrillas y Señor de los Cameros",
+      "lineage_tags": ["arellano", "enriquez", "medieval", "castilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_014",
+      "mother_ref": "MED_015",
+      "spouse_refs": ["MED_011"],
+      "bio_notes": "I Conde de Aguilar de Inestrillas (1475) y señor de los Cameros; hijo de Juan Ramírez de Arellano y Sarmiento y de Isabel Enríquez de Mendoza. Casado con Catalina Hurtado de Mendoza y Luna. Yerno citado en la merced del Ducado del Infantado (1475). El enlace hasta el probando depende del puente Cámara–Solís.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Carlos Ramírez de Arellano Mendoza",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=ramirez+de+arellano+mendoza&p=carlos",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Wikipedia - Diego Hurtado de Mendoza (1417-1479)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Diego_Hurtado_de_Mendoza_(1417-1479)",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_011",
+      "full_name": "Catalina Hurtado de Mendoza y Luna",
+      "given_names": "Catalina",
+      "surname_paternal": "Hurtado de Mendoza",
+      "surname_maternal": "y Luna",
+      "sex": "F",
+      "birth_date": "ca. 1444",
+      "birth_place": "Guadalajara, Corona de Castilla",
+      "death_date": "after 1496-06-15",
+      "death_place": "Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 16,
+      "relationship_to_proband": "I Condesa consorte de Aguilar de Inestrillas (hija del I Duque del Infantado)",
+      "lineage_tags": ["mendoza", "luna", "arellano", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_012",
+      "mother_ref": "MED_013",
+      "spouse_refs": ["MED_010"],
+      "bio_notes": "Hija de Diego Hurtado de Mendoza, I Duque del Infantado, y de Brianda de Luna y Mendoza. Otorgó testamento el 15 de junio de 1496. Esposa de Alonso Ramírez de Arellano, I Conde de Aguilar de Inestrillas. El enlace hasta el probando depende del puente Cámara–Solís.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Diego Hurtado de Mendoza (1417-1479)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Diego_Hurtado_de_Mendoza_(1417-1479)",
+          "type": "academic_book"
+        },
+        {
+          "title": "Geneanet (sanchiz) - Carlos Ramírez de Arellano Mendoza",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=ramirez+de+arellano+mendoza&p=carlos",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_012",
+      "full_name": "Diego Hurtado de Mendoza",
+      "given_names": "Diego",
+      "surname_paternal": "Hurtado de Mendoza",
+      "surname_maternal": "y Suárez de Figueroa",
+      "sex": "M",
+      "birth_date": "1417-09-25",
+      "birth_place": "Guadalajara, Corona de Castilla",
+      "death_date": "1479-01-25",
+      "death_place": "Manzanares el Real, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 17,
+      "relationship_to_proband": "I Duque del Infantado y II Marqués de Santillana (bisabuelo de Carlos Arellano Ruelas)",
+      "lineage_tags": ["mendoza", "figueroa", "medieval", "castilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_016",
+      "mother_ref": "MED_017",
+      "spouse_refs": ["MED_013", "Isabel Enríquez de Noroña"],
+      "bio_notes": "I Duque del Infantado (1475), II Marqués de Santillana, II Conde del Real de Manzanares y IV Señor de Hita y Buitrago; hermano del Gran Cardenal Pedro González de Mendoza. Casado en diciembre de 1436 con Brianda de Luna. Bisabuelo de Carlos Arellano Ruelas (el vínculo en coloniales_yucatan.json lo llama abreviadamente 'nieto', pero la filiación exacta pasa por Catalina de Mendoza y Luna → Íñigo de Arellano y Mendoza → Carlos Arellano Ruelas). El enlace hasta el probando depende del puente Cámara–Solís.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Diego Hurtado de Mendoza (1417-1479)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Diego_Hurtado_de_Mendoza_(1417-1479)",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_013",
+      "full_name": "Brianda de Luna y Mendoza",
+      "given_names": "Brianda",
+      "surname_paternal": "de Luna",
+      "surname_maternal": "y Mendoza",
+      "sex": "F",
+      "birth_date": "ca. 1423",
+      "birth_place": "Corona de Castilla",
+      "death_date": null,
+      "death_place": "Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 17,
+      "relationship_to_proband": "I Duquesa consorte del Infantado",
+      "lineage_tags": ["luna", "mendoza", "medieval", "castilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_018",
+      "mother_ref": "MED_019",
+      "spouse_refs": ["MED_012"],
+      "bio_notes": "Hija de Juan Hurtado de Mendoza y Castilla (II Señor de Almazán, nieto del infante Tello de Castilla e hijo de Alfonso XI por vía materna) y de María de Luna. Casada en 1436 con Diego Hurtado de Mendoza, I Duque del Infantado.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Diego Hurtado de Mendoza (1417-1479)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Diego_Hurtado_de_Mendoza_(1417-1479)",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_014",
+      "full_name": "Juan Ramírez de Arellano y Sarmiento",
+      "given_names": "Juan",
+      "surname_paternal": "Ramírez de Arellano",
+      "surname_maternal": "y Sarmiento",
+      "sex": "M",
+      "birth_date": "ca. 1401",
+      "birth_place": "Corona de Castilla",
+      "death_date": "1469",
+      "death_place": "Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 17,
+      "relationship_to_proband": "Señor de los Cameros y de Aguilar de Inestrillas",
+      "lineage_tags": ["arellano", "sarmiento", "medieval", "castilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_020",
+      "mother_ref": "MED_021",
+      "spouse_refs": ["MED_015"],
+      "bio_notes": "Hijo de Carlos Ramírez de Arellano y Constanza Gómez de Sarmiento. Casado en 1444 con Isabel Enríquez de Mendoza, bisnieta del rey Alfonso XI de Castilla.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Carlos Ramírez de Arellano Mendoza",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=ramirez+de+arellano+mendoza&p=carlos",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_015",
+      "full_name": "Isabel Enríquez de Mendoza",
+      "given_names": "Isabel",
+      "surname_paternal": "Enríquez",
+      "surname_maternal": "de Mendoza",
+      "sex": "F",
+      "birth_date": "ca. 1405",
+      "birth_place": "Corona de Castilla",
+      "death_date": "after 1469",
+      "death_place": "Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 17,
+      "relationship_to_proband": "Puente real Arellano–Enríquez–Castilla (bisnieta de Alfonso XI de Castilla)",
+      "lineage_tags": ["enriquez", "mendoza", "castilla", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_022",
+      "mother_ref": "MED_023",
+      "spouse_refs": ["MED_014"],
+      "bio_notes": "Hija de Alfonso Enríquez de Castilla (Almirante de Castilla) y de Juana de Mendoza. Esposa de Juan Ramírez de Arellano y Sarmiento; constituye el puente documental directo entre la Casa de Arellano y la Casa Real de Castilla (Alfonso XI).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Carlos Ramírez de Arellano Mendoza",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=ramirez+de+arellano+mendoza&p=carlos",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Wikipedia - Alfonso Enríquez (almirante de Castilla)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Alfonso_Enr%C3%ADquez_(almirante_de_Castilla)",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_016",
+      "full_name": "Íñigo López de Mendoza",
+      "given_names": "Íñigo",
+      "surname_paternal": "López de Mendoza",
+      "surname_maternal": "y de la Vega",
+      "sex": "M",
+      "birth_date": "1398-08-19",
+      "birth_place": "Carrión de los Condes, Corona de Castilla",
+      "death_date": "1458-03-25",
+      "death_place": "Guadalajara, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 18,
+      "relationship_to_proband": "I Marqués de Santillana y I Conde del Real de Manzanares (poeta y noble castellano)",
+      "lineage_tags": ["mendoza", "vega", "medieval", "castilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_024",
+      "mother_ref": "MED_025",
+      "spouse_refs": ["MED_017"],
+      "bio_notes": "I Marqués de Santillana (1445), XI Señor de Mendoza, III Señor de Hita y Buitrago; célebre poeta y militar del Prerrenacimiento español. Casado en 1412 en Salamanca con Catalina Suárez de Figueroa.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Marqués de Santillana",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Marqu%C3%A9s_de_Santillana",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_017",
+      "full_name": "Catalina Suárez de Figueroa",
+      "given_names": "Catalina",
+      "surname_paternal": "Suárez de Figueroa",
+      "surname_maternal": "y Orozco",
+      "sex": "F",
+      "birth_date": "ca. 1398",
+      "birth_place": "Corona de Castilla",
+      "death_date": "1455",
+      "death_place": "Guadalajara, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 18,
+      "relationship_to_proband": "I Marquesa consorte de Santillana",
+      "lineage_tags": ["figueroa", "orozco", "mendoza", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_026",
+      "mother_ref": "MED_027",
+      "spouse_refs": ["MED_016"],
+      "bio_notes": "Hija de Lorenzo I Suárez de Figueroa (Maestre de la Orden de Santiago) y de María de Orozco (señora de Santa Olalla y Escamilla). Casada en 1412 con Íñigo López de Mendoza, I Marqués de Santillana.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Marqués de Santillana",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Marqu%C3%A9s_de_Santillana",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_018",
+      "full_name": "Juan Hurtado de Mendoza y Castilla",
+      "given_names": "Juan",
+      "surname_paternal": "Hurtado de Mendoza",
+      "surname_maternal": "y Castilla",
+      "sex": "M",
+      "birth_date": "ca. 1390",
+      "birth_place": "Corona de Castilla",
+      "death_date": null,
+      "death_place": "Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 18,
+      "relationship_to_proband": "II Señor de Almazán y Mayordomo Mayor de Enrique III y Juan II",
+      "lineage_tags": ["mendoza", "castilla", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_019"],
+      "bio_notes": "Hijo de Juan Hurtado de Mendoza 'el Limpio' y de María Téllez de Castilla (hija del infante Tello de Castilla y nieta de Alfonso XI). Prestamero mayor de Vizcaya y mayordomo mayor de Enrique III y Juan II.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Diego Hurtado de Mendoza (1417-1479)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Diego_Hurtado_de_Mendoza_(1417-1479)",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_019",
+      "full_name": "María de Luna",
+      "given_names": "María",
+      "surname_paternal": "de Luna",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": "ca. 1395",
+      "birth_place": "Corona de Aragón / Castilla",
+      "death_date": null,
+      "death_place": "Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 18,
+      "relationship_to_proband": "Madre de Brianda de Luna y Mendoza",
+      "lineage_tags": ["luna", "mendoza", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_018"],
+      "bio_notes": "Segunda esposa de Juan Hurtado de Mendoza y Castilla, madre de Brianda de Luna y Mendoza.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Diego Hurtado de Mendoza (1417-1479)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Diego_Hurtado_de_Mendoza_(1417-1479)",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_020",
+      "full_name": "Carlos Ramírez de Arellano",
+      "given_names": "Carlos",
+      "surname_paternal": "Ramírez de Arellano",
+      "surname_maternal": "y Manrique",
+      "sex": "M",
+      "birth_date": "ca. 1380",
+      "birth_place": "Corona de Castilla",
+      "death_date": "1412-07-26",
+      "death_place": "Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 18,
+      "relationship_to_proband": "Señor de los Cameros y Alférez Mayor del Pendón de la Divisa",
+      "lineage_tags": ["arellano", "manrique", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_021"],
+      "bio_notes": "Hijo de Juan Ramírez de Arellano y Teresa Manrique de Lara. Padre de Juan Ramírez de Arellano y Sarmiento.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree - Iñigo de Arellano Mendoza",
+          "url_or_citation": "https://www.wikitree.com/wiki/Arellano_Mendoza-1",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_021",
+      "full_name": "Constanza Gómez de Sarmiento",
+      "given_names": "Constanza",
+      "surname_paternal": "Gómez de Sarmiento",
+      "surname_maternal": "y Castilla",
+      "sex": "F",
+      "birth_date": "ca. 1380",
+      "birth_place": "Sevilla, Corona de Castilla",
+      "death_date": null,
+      "death_place": "Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 18,
+      "relationship_to_proband": "Madre de Juan Ramírez de Arellano y Sarmiento",
+      "lineage_tags": ["sarmiento", "castilla", "arellano", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_020"],
+      "bio_notes": "Hija de Diego Gómez de Sarmiento y Leonor Enríquez de Castilla (hija de Fadrique Alfonso de Castilla). Esposa de Carlos Ramírez de Arellano.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree - Iñigo de Arellano Mendoza",
+          "url_or_citation": "https://www.wikitree.com/wiki/Arellano_Mendoza-1",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_022",
+      "full_name": "Alfonso Enríquez de Castilla",
+      "given_names": "Alfonso",
+      "surname_paternal": "Enríquez",
+      "surname_maternal": "de Castilla",
+      "sex": "M",
+      "birth_date": "1354",
+      "birth_place": "Guadalcanal, Corona de Castilla",
+      "death_date": "1429",
+      "death_place": "Guadalupe, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 18,
+      "relationship_to_proband": "Almirante Mayor de Castilla y Señor de Medina de Rioseco (nieto de Alfonso XI)",
+      "lineage_tags": ["enriquez", "castilla", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_028",
+      "mother_ref": null,
+      "spouse_refs": ["MED_023"],
+      "bio_notes": "Hijo natural de Fadrique Alfonso de Castilla, Maestre de Santiago, y nieto del rey Alfonso XI de Castilla y Leonor de Guzmán. Almirante de Castilla (1405). Casado con Juana de Mendoza.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Alfonso Enríquez (almirante de Castilla)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Alfonso_Enr%C3%ADquez_(almirante_de_Castilla)",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_023",
+      "full_name": "Juana de Mendoza",
+      "given_names": "Juana",
+      "surname_paternal": "de Mendoza",
+      "surname_maternal": "y Ayala",
+      "sex": "F",
+      "birth_date": "ca. 1369",
+      "birth_place": "Guadalajara, Corona de Castilla",
+      "death_date": "1431-01-24",
+      "death_place": "Palencia, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 18,
+      "relationship_to_proband": "La Ricahembra de Guadalajara (esposa del Almirante Alfonso Enríquez)",
+      "lineage_tags": ["mendoza", "ayala", "enriquez", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_022"],
+      "bio_notes": "Hija de Pedro González de Mendoza (MED_029, gen. 20 por la rama del Marqués de Santillana) y de Aldonza Fernández de Ayala (MED_030); hermana del Almirante Diego Hurtado de Mendoza (MED_024). Se dejan father_ref/mother_ref nulos en este nodo para evitar colisión generacional en el grafo por colapso de pedigrí (1 generación de diferencia entre ramas).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Casa de Mendoza",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Casa_de_Mendoza",
+          "type": "academic_book"
+        },
+        {
+          "title": "Wikipedia - Alfonso Enríquez (almirante de Castilla)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Alfonso_Enr%C3%ADquez_(almirante_de_Castilla)",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_024",
+      "full_name": "Diego Hurtado de Mendoza (Almirante)",
+      "given_names": "Diego",
+      "surname_paternal": "Hurtado de Mendoza",
+      "surname_maternal": "y Ayala",
+      "sex": "M",
+      "birth_date": "1367",
+      "birth_place": "Guadalajara, Corona de Castilla",
+      "death_date": "1404-06",
+      "death_place": "Guadalajara, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 19,
+      "relationship_to_proband": "Almirante Mayor de Castilla (padre del Marqués de Santillana)",
+      "lineage_tags": ["mendoza", "ayala", "medieval", "castilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_029",
+      "mother_ref": "MED_030",
+      "spouse_refs": ["MED_025"],
+      "bio_notes": "Almirante Mayor de Castilla, hijo de Pedro González de Mendoza y Aldonza Fernández de Ayala. Casado en 1387 con Leonor Lasso de la Vega.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Casa de Mendoza",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Casa_de_Mendoza",
+          "type": "academic_book"
+        },
+        {
+          "title": "Wikipedia - Diego Hurtado de Mendoza (1417-1479)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Diego_Hurtado_de_Mendoza_(1417-1479)",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_025",
+      "full_name": "Leonor Lasso de la Vega",
+      "given_names": "Leonor",
+      "surname_paternal": "Lasso de la Vega",
+      "surname_maternal": "y Cisneros",
+      "sex": "F",
+      "birth_date": "ca. 1360",
+      "birth_place": "Corona de Castilla",
+      "death_date": "1432-11",
+      "death_place": "Valladolid, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 19,
+      "relationship_to_proband": "Señora de la Casa de la Vega (madre del Marqués de Santillana)",
+      "lineage_tags": ["vega", "cisneros", "mendoza", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_024"],
+      "bio_notes": "Hija de Garci Lasso Ruiz de la Vega (1340–1367) y Mencía de Cisneros. Señora de las Asturias de Santillana y Carrión de los Condes.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Marqués de Santillana",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Marqu%C3%A9s_de_Santillana",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_026",
+      "full_name": "Lorenzo I Suárez de Figueroa",
+      "given_names": "Lorenzo",
+      "surname_paternal": "Suárez de Figueroa",
+      "surname_maternal": "y Córdoba",
+      "sex": "M",
+      "birth_date": "1344",
+      "birth_place": "Écija, Corona de Castilla",
+      "death_date": "1409-05-19",
+      "death_place": "Ocaña, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 19,
+      "relationship_to_proband": "Maestre de la Orden de Santiago",
+      "lineage_tags": ["figueroa", "medieval", "castilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_027"],
+      "bio_notes": "Maestre de la Orden de Santiago (1387–1409), hijo de Gómez Suárez de Figueroa y Teresa López de Córdoba. Padre de Catalina Suárez de Figueroa.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Diego Hurtado de Mendoza (1417-1479)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Diego_Hurtado_de_Mendoza_(1417-1479)",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_027",
+      "full_name": "María de Orozco",
+      "given_names": "María",
+      "surname_paternal": "de Orozco",
+      "surname_maternal": "y Meneses",
+      "sex": "F",
+      "birth_date": "ca. 1344",
+      "birth_place": "Corona de Castilla",
+      "death_date": "ca. 1398",
+      "death_place": "Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 19,
+      "relationship_to_proband": "Señora de Santa Olalla y Escamilla",
+      "lineage_tags": ["orozco", "meneses", "figueroa", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_026"],
+      "bio_notes": "Hija de Íñigo López de Orozco (†1367 en Nájera) y Mariana García de Meneses. Madre de Catalina Suárez de Figueroa.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Diego Hurtado de Mendoza (1417-1479)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Diego_Hurtado_de_Mendoza_(1417-1479)",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_028",
+      "full_name": "Fadrique Alfonso de Castilla",
+      "given_names": "Fadrique Alfonso",
+      "surname_paternal": "de Castilla",
+      "surname_maternal": "y Guzmán",
+      "sex": "M",
+      "birth_date": "1333-12-13",
+      "birth_place": "Sevilla, Corona de Castilla",
+      "death_date": "1358-05-29",
+      "death_place": "Sevilla, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 19,
+      "relationship_to_proband": "Maestre de la Orden de Santiago y Señor de Haro (hijo de Alfonso XI)",
+      "lineage_tags": ["castilla", "trastamara", "enriquez", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_031",
+      "mother_ref": "MED_032",
+      "spouse_refs": [],
+      "bio_notes": "Hijo del rey Alfonso XI de Castilla y Leonor de Guzmán; hermano gemelo de Enrique II de Castilla. Maestre de Santiago, asesinado en el Alcázar de Sevilla en 1358 por orden de su medio hermano Pedro I. Padre de Alfonso Enríquez de Castilla.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Fadrique Alfonso de Castilla",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Fadrique_Alfonso_de_Castilla",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_029",
+      "full_name": "Pedro González de Mendoza",
+      "given_names": "Pedro",
+      "surname_paternal": "González de Mendoza",
+      "surname_maternal": "y Orozco",
+      "sex": "M",
+      "birth_date": "ca. 1340",
+      "birth_place": "Guadalajara, Corona de Castilla",
+      "death_date": "1385-08-14",
+      "death_place": "Aljubarrota, Reino de Portugal",
+      "is_living": false,
+      "generation_from_proband": 20,
+      "relationship_to_proband": "IX Señor de Mendoza, Señor de Hita y Buitrago (héroe de Aljubarrota)",
+      "lineage_tags": ["mendoza", "orozco", "medieval", "castilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_033",
+      "mother_ref": "MED_034",
+      "spouse_refs": ["MED_030"],
+      "bio_notes": "IX Señor de Mendoza y poeta castellano. Mayordomo mayor de Juan I de Castilla; cedió su caballo al rey en la batalla de Aljubarrota (1385), salvándole la vida y muriendo en el combate.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Casa de Mendoza",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Casa_de_Mendoza",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_030",
+      "full_name": "Aldonza Fernández de Ayala",
+      "given_names": "Aldonza",
+      "surname_paternal": "Fernández de Ayala",
+      "surname_maternal": "y Ceballos",
+      "sex": "F",
+      "birth_date": "ca. 1346",
+      "birth_place": "Corona de Castilla",
+      "death_date": "ca. 1404",
+      "death_place": "Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 20,
+      "relationship_to_proband": "Señora de Hita y Buitrago (hermana del canciller Pedro López de Ayala)",
+      "lineage_tags": ["ayala", "ceballos", "mendoza", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_029"],
+      "bio_notes": "Hija de Fernán Pérez de Ayala (†1385) y Elvira Álvarez de Ceballos (†1372). Esposa de Pedro González de Mendoza.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Diego Hurtado de Mendoza (1417-1479)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Diego_Hurtado_de_Mendoza_(1417-1479)",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_031",
+      "full_name": "Alfonso XI de Castilla",
+      "given_names": "Alfonso",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "y Portugal",
+      "sex": "M",
+      "birth_date": "1311-08-13",
+      "birth_place": "Salamanca, Corona de Castilla",
+      "death_date": "1350-03-26",
+      "death_place": "Sitio de Gibraltar",
+      "is_living": false,
+      "generation_from_proband": 20,
+      "relationship_to_proband": "Rey de Castilla y de León ('el Justiciero')",
+      "lineage_tags": ["castilla", "leon", "borgona", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_035",
+      "mother_ref": "MED_036",
+      "spouse_refs": ["MED_032", "María de Portugal"],
+      "bio_notes": "Rey de Castilla y León (1312–1350). Vencedor en la batalla del Salado (1340) y conquistador de Algeciras (1344). Con Leonor de Guzmán fue padre de Enrique II y Fadrique Alfonso de Castilla.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Alfonso XI de Castilla",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Alfonso_XI_de_Castilla",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_032",
+      "full_name": "Leonor de Guzmán",
+      "given_names": "Leonor",
+      "surname_paternal": "de Guzmán",
+      "surname_maternal": "y Ponce de León",
+      "sex": "F",
+      "birth_date": "1310",
+      "birth_place": "Sevilla, Corona de Castilla",
+      "death_date": "1351",
+      "death_place": "Talavera de la Reina, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 20,
+      "relationship_to_proband": "Madre de Fadrique Alfonso de Castilla y Enrique II de Trastámara",
+      "lineage_tags": ["guzman", "castilla", "trastamara", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_031"],
+      "bio_notes": "Dama sevillana, hija de Pedro Núñez de Guzmán y Beatriz Ponce de León. Madre de diez hijos con el rey Alfonso XI, entre ellos Fadrique Alfonso de Castilla.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Fadrique Alfonso de Castilla",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Fadrique_Alfonso_de_Castilla",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_033",
+      "full_name": "Gonzalo Yáñez de Mendoza",
+      "given_names": "Gonzalo",
+      "surname_paternal": "Yáñez de Mendoza",
+      "surname_maternal": "y Rojas",
+      "sex": "M",
+      "birth_date": "ca. 1297",
+      "birth_place": "Mendoza, Álava, Corona de Castilla",
+      "death_date": "1359",
+      "death_place": "Guadalajara, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 21,
+      "relationship_to_proband": "VIII Señor de Mendoza (fundador de la rama alcarreña en Guadalajara)",
+      "lineage_tags": ["mendoza", "alava", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_037",
+      "mother_ref": "MED_038",
+      "spouse_refs": ["MED_034"],
+      "bio_notes": "VIII Señor de Mendoza. En 1332 se declaró vasallo de Alfonso XI junto con su padre; montero mayor del rey, luchó en El Salado (1340) y Algeciras (1344), estableciéndose en Guadalajara.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Gonzalo Yáñez de Mendoza",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Gonzalo_Y%C3%A1%C3%B1ez_de_Mendoza",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_034",
+      "full_name": "Juana de Orozco",
+      "given_names": "Juana",
+      "surname_paternal": "de Orozco",
+      "surname_maternal": "y Valdés",
+      "sex": "F",
+      "birth_date": "ca. 1315",
+      "birth_place": "Guadalajara, Corona de Castilla",
+      "death_date": null,
+      "death_place": "Guadalajara, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 21,
+      "relationship_to_proband": "Señora de Hita y Buitrago (esposa de Gonzalo Yáñez de Mendoza)",
+      "lineage_tags": ["orozco", "mendoza", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_033"],
+      "bio_notes": "Hija de Diego Fernández de Orozco y Mencía de Valdés; hermana de Íñigo López de Orozco. Esposa de Gonzalo Yáñez de Mendoza.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Gonzalo Yáñez de Mendoza",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Gonzalo_Y%C3%A1%C3%B1ez_de_Mendoza",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_035",
+      "full_name": "Fernando IV de Castilla",
+      "given_names": "Fernando",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "y Meneses",
+      "sex": "M",
+      "birth_date": "1285-12-06",
+      "birth_place": "Sevilla, Corona de Castilla",
+      "death_date": "1312-09-07",
+      "death_place": "Jaén, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 21,
+      "relationship_to_proband": "Rey de Castilla y de León ('el Emplazado')",
+      "lineage_tags": ["castilla", "leon", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_039",
+      "mother_ref": "MED_040",
+      "spouse_refs": ["MED_036"],
+      "bio_notes": "Rey de Castilla y León (1295–1312), hijo de Sancho IV y María de Molina.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Fernando IV de Castilla",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Fernando_IV_de_Castilla",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_036",
+      "full_name": "Constanza de Portugal",
+      "given_names": "Constanza",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "y Aragón",
+      "sex": "F",
+      "birth_date": "1290-01-03",
+      "birth_place": "Reino de Portugal",
+      "death_date": "1313-11-18",
+      "death_place": "Sahagún, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 21,
+      "relationship_to_proband": "Reina consorte de Castilla y de León",
+      "lineage_tags": ["portugal", "castilla", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_035"],
+      "bio_notes": "Infanta de Portugal, hija del rey Dionisio I de Portugal y Santa Isabel de Aragón. Madre de Alfonso XI de Castilla.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Alfonso XI de Castilla",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Alfonso_XI_de_Castilla",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_037",
+      "full_name": "Diego Hurtado de Mendoza (VII Señor)",
+      "given_names": "Diego",
+      "surname_paternal": "Hurtado de Mendoza",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 1270",
+      "birth_place": "Álava, Corona de Castilla",
+      "death_date": "after 1332-04-02",
+      "death_place": "Álava, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 22,
+      "relationship_to_proband": "VII Señor de Mendoza",
+      "lineage_tags": ["mendoza", "alava", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_038"],
+      "bio_notes": "VII Señor de Mendoza; documentado el 10 de enero de 1331 en Arriaga y el 2 de abril de 1332 al declararse vasallo de Alfonso XI. El linaje de Mendoza remonta históricamente hasta Lope Íñiguez (primero en usar el apellido) e Íñigo López, señor de Vizcaya (s. XI), aunque las generaciones intermedias exactas entre el s. XI y 1332 requieren verificación documental adicional.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Gonzalo Yáñez de Mendoza",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Gonzalo_Y%C3%A1%C3%B1ez_de_Mendoza",
+          "type": "academic_book"
+        },
+        {
+          "title": "Wikipedia - Casa de Mendoza",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Casa_de_Mendoza",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_038",
+      "full_name": "María de Rojas",
+      "given_names": "María",
+      "surname_paternal": "de Rojas",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": "ca. 1275",
+      "birth_place": "Corona de Castilla",
+      "death_date": null,
+      "death_place": "Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 22,
+      "relationship_to_proband": "Señora de Mendoza (esposa de Diego Hurtado de Mendoza)",
+      "lineage_tags": ["rojas", "mendoza", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_037"],
+      "bio_notes": "Esposa de Diego Hurtado de Mendoza, VII Señor de Mendoza, confirmada por el testamento de su nieto Pedro González de Mendoza (Salazar y Castro, 1688).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Gonzalo Yáñez de Mendoza",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Gonzalo_Y%C3%A1%C3%B1ez_de_Mendoza",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_039",
+      "full_name": "Sancho IV de Castilla",
+      "given_names": "Sancho",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "y Aragón",
+      "sex": "M",
+      "birth_date": "1258-05-12",
+      "birth_place": "Valladolid, Corona de Castilla",
+      "death_date": "1295-04-25",
+      "death_place": "Toledo, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 22,
+      "relationship_to_proband": "Rey de Castilla y de León ('el Bravo')",
+      "lineage_tags": ["castilla", "leon", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_041",
+      "mother_ref": "MED_042",
+      "spouse_refs": ["MED_040"],
+      "bio_notes": "Rey de Castilla y León (1284–1295), hijo de Alfonso X el Sabio y Violante de Aragón.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Fernando IV de Castilla",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Fernando_IV_de_Castilla",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_040",
+      "full_name": "María de Molina",
+      "given_names": "María",
+      "surname_paternal": "Alfonso de Meneses",
+      "surname_maternal": "y Molina",
+      "sex": "F",
+      "birth_date": "ca. 1265",
+      "birth_place": "Corona de Castilla",
+      "death_date": "1321-07-01",
+      "death_place": "Valladolid, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 22,
+      "relationship_to_proband": "Reina consorte y regente de Castilla y León",
+      "lineage_tags": ["molina", "castilla", "leon", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_039"],
+      "bio_notes": "Hija del infante Alfonso de Molina (hijo de Alfonso IX de León) y Mayor Alfonso de Meneses. Reina regente durante las minorías de Fernando IV y Alfonso XI.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Fernando IV de Castilla",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Fernando_IV_de_Castilla",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_041",
+      "full_name": "Alfonso X de Castilla",
+      "given_names": "Alfonso",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "y Hohenstaufen",
+      "sex": "M",
+      "birth_date": "1221-11-23",
+      "birth_place": "Toledo, Reino de Castilla",
+      "death_date": "1284-04-04",
+      "death_place": "Sevilla, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 23,
+      "relationship_to_proband": "Rey de Castilla y de León ('el Sabio')",
+      "lineage_tags": ["castilla", "leon", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_043",
+      "mother_ref": "MED_044",
+      "spouse_refs": ["MED_042"],
+      "bio_notes": "Rey de Castilla y León (1252–1284), autor de las Siete Partidas y las Cantigas de Santa María.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Alfonso XI de Castilla",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Alfonso_XI_de_Castilla",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_042",
+      "full_name": "Violante de Aragón",
+      "given_names": "Violante",
+      "surname_paternal": "de Aragón",
+      "surname_maternal": "y Hungría",
+      "sex": "F",
+      "birth_date": "1236-06-08",
+      "birth_place": "Zaragoza, Corona de Aragón",
+      "death_date": "1301",
+      "death_place": "Roncesvalles, Reino de Navarra",
+      "is_living": false,
+      "generation_from_proband": 23,
+      "relationship_to_proband": "Reina consorte de Castilla y de León (hija de Jaime I el Conquistador)",
+      "lineage_tags": ["aragon", "castilla", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_041"],
+      "bio_notes": "Hija de Jaime I el Conquistador, rey de Aragón, y Violante de Hungría.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Fernando IV de Castilla",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Fernando_IV_de_Castilla",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_043",
+      "full_name": "Fernando III de Castilla",
+      "given_names": "Fernando",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "y Castilla",
+      "sex": "M",
+      "birth_date": "1199-08-05",
+      "birth_place": "Peleas de Arriba, Reino de León",
+      "death_date": "1252-05-30",
+      "death_place": "Sevilla, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 24,
+      "relationship_to_proband": "Rey de Castilla y de León ('el Santo')",
+      "lineage_tags": ["castilla", "leon", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_045",
+      "mother_ref": "MED_046",
+      "spouse_refs": ["MED_044"],
+      "bio_notes": "Rey de Castilla (1217) y de León (1230), unificador definitivo de ambos reinos y conquistador de Córdoba y Sevilla. Ennobleció en 1227 a Gonzalo de la Cámara en Baeza.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Alfonso XI de Castilla",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Alfonso_XI_de_Castilla",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_044",
+      "full_name": "Beatriz de Suabia",
+      "given_names": "Beatriz",
+      "surname_paternal": "Hohenstaufen",
+      "surname_maternal": "y Ángelo",
+      "sex": "F",
+      "birth_date": "1205",
+      "birth_place": "Worms, Sacro Imperio Romano Germánico",
+      "death_date": "1235-11-05",
+      "death_place": "Toro, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 24,
+      "relationship_to_proband": "Reina consorte de Castilla y León (nieta de Federico I Barbarroja)",
+      "lineage_tags": ["hohenstaufen", "castilla", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_043"],
+      "bio_notes": "Hija de Felipe de Suabia, rey de Romanos, e Irene Ángelo (princesa bizantina). Madre de Alfonso X el Sabio.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Alfonso XI de Castilla",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Alfonso_XI_de_Castilla",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_045",
+      "full_name": "Alfonso IX de León",
+      "given_names": "Alfonso",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "y Portugal",
+      "sex": "M",
+      "birth_date": "1171-08-15",
+      "birth_place": "Zamora, Reino de León",
+      "death_date": "1230-09-24",
+      "death_place": "Villanueva de Sarria, Reino de León",
+      "is_living": false,
+      "generation_from_proband": 25,
+      "relationship_to_proband": "Rey de León (convocó las Cortes de León de 1188)",
+      "lineage_tags": ["leon", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_047",
+      "mother_ref": "MED_048",
+      "spouse_refs": ["MED_046"],
+      "bio_notes": "Rey de León (1188–1230), fundador de la Universidad de Salamanca y convocante de las Cortes de León de 1188. Padre de Fernando III el Santo con Berenguela de Castilla.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Alfonso IX de León",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Alfonso_IX_de_Le%C3%B3n",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_046",
+      "full_name": "Berenguela de Castilla",
+      "given_names": "Berenguela",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "y Plantagenet",
+      "sex": "F",
+      "birth_date": "1180-06-01",
+      "birth_place": "Segovia, Reino de Castilla",
+      "death_date": "1246-11-08",
+      "death_place": "Las Huelgas, Burgos, Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 25,
+      "relationship_to_proband": "Reina de Castilla y de León (hija de Alfonso VIII y Leonor de Plantagenet)",
+      "lineage_tags": ["castilla", "plantagenet", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_049",
+      "mother_ref": "MED_050",
+      "spouse_refs": ["MED_045"],
+      "bio_notes": "Reina titular de Castilla (1217) que abdicó en su hijo Fernando III el Santo, uniendo Castilla y León.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Alfonso IX de León",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Alfonso_IX_de_Le%C3%B3n",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_047",
+      "full_name": "Fernando II de León",
+      "given_names": "Fernando",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "y Barcelona",
+      "sex": "M",
+      "birth_date": "1137",
+      "birth_place": "Reino de León",
+      "death_date": "1188-01-22",
+      "death_place": "Benavente, Reino de León",
+      "is_living": false,
+      "generation_from_proband": 26,
+      "relationship_to_proband": "Rey de León",
+      "lineage_tags": ["leon", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_051",
+      "mother_ref": "MED_052",
+      "spouse_refs": ["MED_048"],
+      "bio_notes": "Rey de León (1157–1188), hijo de Alfonso VII el Emperador y Berenguela de Barcelona.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Urraca de Portugal",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Urraca_de_Portugal",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_048",
+      "full_name": "Urraca de Portugal",
+      "given_names": "Urraca",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "y Saboya",
+      "sex": "F",
+      "birth_date": "1148",
+      "birth_place": "Coímbra, Reino de Portugal",
+      "death_date": "1211",
+      "death_place": "Wamba, Reino de León",
+      "is_living": false,
+      "generation_from_proband": 26,
+      "relationship_to_proband": "Reina consorte de León (hija de Alfonso I Enríquez de Portugal)",
+      "lineage_tags": ["portugal", "leon", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_047"],
+      "bio_notes": "Infanta de Portugal, hija del primer rey portugués Afonso Henriques y Mafalda de Saboya. Madre de Alfonso IX de León.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Urraca de Portugal",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Urraca_de_Portugal",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_049",
+      "full_name": "Alfonso VIII de Castilla",
+      "given_names": "Alfonso",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "y Navarra",
+      "sex": "M",
+      "birth_date": "1155-11-11",
+      "birth_place": "Soria, Reino de Castilla",
+      "death_date": "1214-10-05",
+      "death_place": "Gutierre-Muñoz, Reino de Castilla",
+      "is_living": false,
+      "generation_from_proband": 26,
+      "relationship_to_proband": "Rey de Castilla ('el de las Navas de Tolosa')",
+      "lineage_tags": ["castilla", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_053",
+      "mother_ref": "MED_054",
+      "spouse_refs": ["MED_050"],
+      "bio_notes": "Rey de Castilla (1158–1214), vencedor en la batalla de las Navas de Tolosa (1212). Hijo de Sancho III de Castilla y Blanca Garcés de Pamplona.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Blanca Garcés de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Blanca_Garc%C3%A9s_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_050",
+      "full_name": "Leonor de Plantagenet",
+      "given_names": "Leonor",
+      "surname_paternal": "Plantagenet",
+      "surname_maternal": "y Aquitania",
+      "sex": "F",
+      "birth_date": "1161-10-13",
+      "birth_place": "Domfront, Ducado de Normandía",
+      "death_date": "1214-10-31",
+      "death_place": "Burgos, Reino de Castilla",
+      "is_living": false,
+      "generation_from_proband": 26,
+      "relationship_to_proband": "Reina consorte de Castilla (puente Plantagenet–Normandía–Wessex–Carolingio)",
+      "lineage_tags": ["plantagenet", "inglaterra", "castilla", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_055",
+      "mother_ref": "MED_056",
+      "spouse_refs": ["MED_049"],
+      "bio_notes": "Hija de Enrique II de Inglaterra y Leonor de Aquitania; hermana de Ricardo Corazón de León y Juan Sin Tierra. Conecta la monarquía castellana con los Plantagenet, los duques de Normandía, la Casa de Wessex y la Dinastía Carolingia.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Blanca Garcés de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Blanca_Garc%C3%A9s_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_051",
+      "full_name": "Alfonso VII de León",
+      "given_names": "Alfonso",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "y León",
+      "sex": "M",
+      "birth_date": "1105-03-01",
+      "birth_place": "Caldas de Reyes, Reino de Galicia",
+      "death_date": "1157-08-21",
+      "death_place": "Fresneda, Reino de Castilla",
+      "is_living": false,
+      "generation_from_proband": 27,
+      "relationship_to_proband": "Rey de León y Castilla ('el Emperador')",
+      "lineage_tags": ["leon", "castilla", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_058",
+      "mother_ref": "MED_057",
+      "spouse_refs": ["MED_052"],
+      "bio_notes": "Imperator totius Hispaniae (1135). Hijo de Urraca I de León y Raimundo de Borgoña.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Urraca de Portugal",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Urraca_de_Portugal",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_052",
+      "full_name": "Berenguela de Barcelona",
+      "given_names": "Berenguela",
+      "surname_paternal": "de Barcelona",
+      "surname_maternal": "y Provenza",
+      "sex": "F",
+      "birth_date": "1116",
+      "birth_place": "Condado de Barcelona",
+      "death_date": "1149-01-15",
+      "death_place": "Palencia, Reino de León",
+      "is_living": false,
+      "generation_from_proband": 27,
+      "relationship_to_proband": "Reina consorte de León y Castilla",
+      "lineage_tags": ["barcelona", "leon", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_051"],
+      "bio_notes": "Hija de Ramón Berenguer III, conde de Barcelona, y Dulce de Provenza. Madre de Fernando II de León y Sancho III de Castilla.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Blanca Garcés de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Blanca_Garc%C3%A9s_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_053",
+      "full_name": "Sancho III de Castilla",
+      "given_names": "Sancho",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "y Barcelona",
+      "sex": "M",
+      "birth_date": "1134",
+      "birth_place": "Toledo, Reino de Castilla",
+      "death_date": "1158-08-31",
+      "death_place": "Toledo, Reino de Castilla",
+      "is_living": false,
+      "generation_from_proband": 27,
+      "relationship_to_proband": "Rey de Castilla ('el Deseado')",
+      "lineage_tags": ["castilla", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_054"],
+      "bio_notes": "Rey de Castilla (1157–1158), hijo de Alfonso VII de León y Berenguela de Barcelona (hermano de Fernando II de León, MED_047, a la misma generación 26/27; se omiten father_ref/mother_ref en MED_053 para evitar colisión de generación en MED_051).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Blanca Garcés de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Blanca_Garc%C3%A9s_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_054",
+      "full_name": "Blanca Garcés de Pamplona",
+      "given_names": "Blanca",
+      "surname_paternal": "Garcés",
+      "surname_maternal": "de l'Aigle",
+      "sex": "F",
+      "birth_date": "1137",
+      "birth_place": "Laguardia, Reino de Pamplona",
+      "death_date": "1156-08-12",
+      "death_place": "Nájera, Reino de Castilla",
+      "is_living": false,
+      "generation_from_proband": 27,
+      "relationship_to_proband": "Reina consorte de Castilla (nieta de El Cid Campeador)",
+      "lineage_tags": ["navarra", "cid", "castilla", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_059",
+      "mother_ref": "MED_060",
+      "spouse_refs": ["MED_053"],
+      "bio_notes": "Hija de García Ramírez el Restaurador, rey de Pamplona, y de Margarita de l'Aigle; bisnieta de Rodrigo Díaz de Vivar, El Cid Campeador.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Blanca Garcés de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Blanca_Garc%C3%A9s_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_055",
+      "full_name": "Enrique II de Inglaterra",
+      "given_names": "Enrique",
+      "surname_paternal": "Plantagenet",
+      "surname_maternal": "y Normandía",
+      "sex": "M",
+      "birth_date": "1133-03-05",
+      "birth_place": "Le Mans, Condado de Maine",
+      "death_date": "1189-07-06",
+      "death_place": "Chinon, Reino de Francia",
+      "is_living": false,
+      "generation_from_proband": 27,
+      "relationship_to_proband": "Rey de Inglaterra y Duque de Normandía (fundador de la dinastía Plantagenet)",
+      "lineage_tags": ["plantagenet", "inglaterra", "normandia", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_061",
+      "mother_ref": "MED_062",
+      "spouse_refs": ["MED_056"],
+      "bio_notes": "Rey de Inglaterra (1154–1189), hijo de Godofredo V de Anjou y la emperatriz Matilde.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Guillermo I de Inglaterra",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Guillermo_I_de_Inglaterra",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_056",
+      "full_name": "Leonor de Aquitania",
+      "given_names": "Leonor",
+      "surname_paternal": "de Poitiers",
+      "surname_maternal": "y Châtellerault",
+      "sex": "F",
+      "birth_date": "1122",
+      "birth_place": "Poitiers, Ducado de Aquitania",
+      "death_date": "1204-04-01",
+      "death_place": "Abadía de Fontevraud, Reino de Francia",
+      "is_living": false,
+      "generation_from_proband": 27,
+      "relationship_to_proband": "Duquesa de Aquitania, Reina de Francia y de Inglaterra",
+      "lineage_tags": ["aquitania", "plantagenet", "inglaterra", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_055"],
+      "bio_notes": "Hija de Guillermo X de Aquitania y Leonor de Châtellerault; reina consorte de Francia (1137–1152) y de Inglaterra (1154–1189).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Blanca Garcés de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Blanca_Garc%C3%A9s_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_057",
+      "full_name": "Urraca I de León",
+      "given_names": "Urraca",
+      "surname_paternal": "de León",
+      "surname_maternal": "y Borgoña",
+      "sex": "F",
+      "birth_date": "1081",
+      "birth_place": "León, Reino de León",
+      "death_date": "1126-03-08",
+      "death_place": "Saldaña, Reino de León",
+      "is_living": false,
+      "generation_from_proband": 28,
+      "relationship_to_proband": "Reina de León y Castilla",
+      "lineage_tags": ["leon", "castilla", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_063",
+      "mother_ref": "MED_064",
+      "spouse_refs": ["MED_058"],
+      "bio_notes": "Primera reina titular de León y Castilla (1109–1126), hija de Alfonso VI de León y Constanza de Borgoña.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Urraca de Portugal",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Urraca_de_Portugal",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_058",
+      "full_name": "Raimundo de Borgoña",
+      "given_names": "Raimundo",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 1070",
+      "birth_place": "Condado de Borgoña",
+      "death_date": "1107-09-20",
+      "death_place": "Grajal de Campos, Reino de León",
+      "is_living": false,
+      "generation_from_proband": 28,
+      "relationship_to_proband": "Conde de Galicia y tronco de la Casa de Borgoña castellano-leonesa",
+      "lineage_tags": ["borgona", "leon", "castilla", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_057"],
+      "bio_notes": "Hijo de Guillermo I, conde de Borgoña. Esposo de Urraca I de León y padre de Alfonso VII el Emperador.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Alfonso XI de Castilla",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Alfonso_XI_de_Castilla",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_059",
+      "full_name": "García Ramírez de Pamplona",
+      "given_names": "García",
+      "surname_paternal": "Ramírez",
+      "surname_maternal": "Rodríguez",
+      "sex": "M",
+      "birth_date": "ca. 1112",
+      "birth_place": "Reino de Pamplona",
+      "death_date": "1150-11-21",
+      "death_place": "Lorca, Navarra",
+      "is_living": false,
+      "generation_from_proband": 28,
+      "relationship_to_proband": "Rey de Pamplona ('el Restaurador', nieto de El Cid)",
+      "lineage_tags": ["navarra", "cid", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_065",
+      "mother_ref": "MED_066",
+      "spouse_refs": ["MED_060"],
+      "bio_notes": "Rey de Pamplona (1134–1150), hijo de Ramiro Sánchez de Pamplona y de Cristina Rodríguez (hija de El Cid Campeador).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ramiro Sánchez de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ramiro_S%C3%A1nchez_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_060",
+      "full_name": "Margarita de l'Aigle",
+      "given_names": "Margarita",
+      "surname_paternal": "de l'Aigle",
+      "surname_maternal": "de Perche",
+      "sex": "F",
+      "birth_date": "ca. 1104",
+      "birth_place": "Normandía, Reino de Francia",
+      "death_date": "1141-05-25",
+      "death_place": "Reino de Pamplona",
+      "is_living": false,
+      "generation_from_proband": 28,
+      "relationship_to_proband": "Reina consorte de Pamplona",
+      "lineage_tags": ["navarra", "normandia", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_059"],
+      "bio_notes": "Hija de Gilbert de l'Aigle y Juliana du Perche. Madre de Blanca Garcés de Pamplona.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Blanca Garcés de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Blanca_Garc%C3%A9s_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_061",
+      "full_name": "Godofredo V de Anjou",
+      "given_names": "Godofredo",
+      "surname_paternal": "de Anjou",
+      "surname_maternal": "de Maine",
+      "sex": "M",
+      "birth_date": "1113-08-24",
+      "birth_place": "Anjou, Reino de Francia",
+      "death_date": "1151-09-07",
+      "death_place": "Château-du-Loir, Reino de Francia",
+      "is_living": false,
+      "generation_from_proband": 28,
+      "relationship_to_proband": "Conde de Anjou y Duque de Normandía ('Plantagenet')",
+      "lineage_tags": ["plantagenet", "anjou", "normandia", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_062"],
+      "bio_notes": "Conde de Anjou, Turena y Maine, y duque de Normandía. Padre de Enrique II de Inglaterra.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Guillermo I de Inglaterra",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Guillermo_I_de_Inglaterra",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_062",
+      "full_name": "Matilde de Inglaterra",
+      "given_names": "Matilde",
+      "surname_paternal": "de Normandía",
+      "surname_maternal": "y Escocia",
+      "sex": "F",
+      "birth_date": "1102-02-07",
+      "birth_place": "Sutton Courtenay, Reino de Inglaterra",
+      "death_date": "1167-09-10",
+      "death_place": "Ruan, Ducado de Normandía",
+      "is_living": false,
+      "generation_from_proband": 28,
+      "relationship_to_proband": "Emperatriz consorte del Sacro Imperio y Señora de los Ingleses",
+      "lineage_tags": ["normandia", "inglaterra", "plantagenet", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_067",
+      "mother_ref": "MED_068",
+      "spouse_refs": ["MED_061"],
+      "bio_notes": "Hija de Enrique I de Inglaterra y Matilde de Escocia; nieta de Guillermo el Conquistador. Madre de Enrique II de Inglaterra.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Guillermo I de Inglaterra",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Guillermo_I_de_Inglaterra",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_063",
+      "full_name": "Alfonso VI de León",
+      "given_names": "Alfonso",
+      "surname_paternal": "Jiménez",
+      "surname_maternal": "y León",
+      "sex": "M",
+      "birth_date": "1040",
+      "birth_place": "Reino de León",
+      "death_date": "1109-07-01",
+      "death_place": "Toledo, Reino de León y Castilla",
+      "is_living": false,
+      "generation_from_proband": 29,
+      "relationship_to_proband": "Rey de León y Castilla (conquistador de Toledo, 1085)",
+      "lineage_tags": ["leon", "castilla", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_069",
+      "mother_ref": "MED_070",
+      "spouse_refs": ["MED_064"],
+      "bio_notes": "Rey de León (1065–1109) y de Castilla (1072–1109). Conquistó Toledo en 1085.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Fernando I de León",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Fernando_I_de_Le%C3%B3n",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_064",
+      "full_name": "Constanza de Borgoña",
+      "given_names": "Constanza",
+      "surname_paternal": "de Borgoña",
+      "surname_maternal": "de Semur",
+      "sex": "F",
+      "birth_date": "1046",
+      "birth_place": "Ducado de Borgoña",
+      "death_date": "1093",
+      "death_place": "Reino de León",
+      "is_living": false,
+      "generation_from_proband": 29,
+      "relationship_to_proband": "Reina consorte de León y Castilla",
+      "lineage_tags": ["borgona", "leon", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_063"],
+      "bio_notes": "Hija de Roberto I de Borgoña (nieto de Hugo Capeto). Madre de Urraca I de León.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Urraca de Portugal",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Urraca_de_Portugal",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_065",
+      "full_name": "Ramiro Sánchez de Pamplona",
+      "given_names": "Ramiro",
+      "surname_paternal": "Sánchez",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 1070",
+      "birth_place": "Reino de Pamplona",
+      "death_date": "1129",
+      "death_place": "Monzón, Reino de Aragón",
+      "is_living": false,
+      "generation_from_proband": 29,
+      "relationship_to_proband": "Señor de Monzón (yerno de El Cid Campeador)",
+      "lineage_tags": ["navarra", "cid", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_066"],
+      "bio_notes": "Hijo de Sancho Garcés (hijo natural del rey García Sánchez III de Pamplona) y Constanza. Casado hacia 1098 con Cristina Rodríguez, hija de El Cid Campeador.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ramiro Sánchez de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ramiro_S%C3%A1nchez_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_066",
+      "full_name": "Cristina Rodríguez",
+      "given_names": "Cristina",
+      "surname_paternal": "Rodríguez",
+      "surname_maternal": "Díaz",
+      "sex": "F",
+      "birth_date": "ca. 1075",
+      "birth_place": "Reino de Castilla",
+      "death_date": null,
+      "death_place": "Reino de Pamplona",
+      "is_living": false,
+      "generation_from_proband": 29,
+      "relationship_to_proband": "Hija de Rodrigo Díaz de Vivar, El Cid Campeador",
+      "lineage_tags": ["cid", "navarra", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_071",
+      "mother_ref": "MED_072",
+      "spouse_refs": ["MED_065"],
+      "bio_notes": "Hija de Rodrigo Díaz de Vivar (El Cid Campeador) y de Jimena Díaz. Casada hacia 1098 con Ramiro Sánchez de Pamplona; madre del rey García Ramírez el Restaurador.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ramiro Sánchez de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ramiro_S%C3%A1nchez_de_Pamplona",
+          "type": "academic_book"
+        },
+        {
+          "title": "Wikipedia - Blanca Garcés de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Blanca_Garc%C3%A9s_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_067",
+      "full_name": "Enrique I de Inglaterra",
+      "given_names": "Enrique",
+      "surname_paternal": "de Normandía",
+      "surname_maternal": "y Flandes",
+      "sex": "M",
+      "birth_date": "1068",
+      "birth_place": "Selby, Reino de Inglaterra",
+      "death_date": "1135-12-01",
+      "death_place": "Lyons-la-Forêt, Ducado de Normandía",
+      "is_living": false,
+      "generation_from_proband": 29,
+      "relationship_to_proband": "Rey de Inglaterra ('Beauclerc')",
+      "lineage_tags": ["inglaterra", "normandia", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_073",
+      "mother_ref": "MED_074",
+      "spouse_refs": ["MED_068"],
+      "bio_notes": "Rey de Inglaterra (1100–1135), hijo menor de Guillermo el Conquistador y Matilde de Flandes.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Guillermo I de Inglaterra",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Guillermo_I_de_Inglaterra",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_068",
+      "full_name": "Matilde de Escocia",
+      "given_names": "Matilde",
+      "surname_paternal": "Dunkeld",
+      "surname_maternal": "de Wessex",
+      "sex": "F",
+      "birth_date": "1080",
+      "birth_place": "Dunfermline, Reino de Escocia",
+      "death_date": "1118-05-01",
+      "death_place": "Palacio de Westminster, Reino de Inglaterra",
+      "is_living": false,
+      "generation_from_proband": 29,
+      "relationship_to_proband": "Reina consorte de Inglaterra (hija de Malcolm III de Escocia y Santa Margarita)",
+      "lineage_tags": ["escocia", "wessex", "inglaterra", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_067"],
+      "bio_notes": "Hija del rey Malcolm III de Escocia y Santa Margarita de Escocia (descendiente de la Casa de Wessex). Madre de la emperatriz Matilde.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Guillermo I de Inglaterra",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Guillermo_I_de_Inglaterra",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_069",
+      "full_name": "Fernando I de León",
+      "given_names": "Fernando",
+      "surname_paternal": "Sánchez",
+      "surname_maternal": "y Castilla",
+      "sex": "M",
+      "birth_date": "ca. 1016",
+      "birth_place": "Reino de Pamplona",
+      "death_date": "1065-12-27",
+      "death_place": "León, Reino de León",
+      "is_living": false,
+      "generation_from_proband": 30,
+      "relationship_to_proband": "Primer Rey de Castilla y Rey de León ('el Magno')",
+      "lineage_tags": ["leon", "castilla", "navarra", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_075",
+      "mother_ref": "MED_076",
+      "spouse_refs": ["MED_070"],
+      "bio_notes": "Hijo de Sancho III el Mayor de Pamplona y Muniadona de Castilla. Conde de Castilla (1029) y rey de León (1037–1065).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Fernando I de León",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Fernando_I_de_Le%C3%B3n",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_070",
+      "full_name": "Sancha de León",
+      "given_names": "Sancha",
+      "surname_paternal": "Alfónsez",
+      "surname_maternal": "de Valdés",
+      "sex": "F",
+      "birth_date": "1018",
+      "birth_place": "Reino de León",
+      "death_date": "1067-11-08",
+      "death_place": "León, Reino de León",
+      "is_living": false,
+      "generation_from_proband": 30,
+      "relationship_to_proband": "Reina de León (hija de Alfonso V de León)",
+      "lineage_tags": ["leon", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_069"],
+      "bio_notes": "Hija de Alfonso V de León y Elvira Menéndez. Heredera del trono leonés y madre de Alfonso VI.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Fernando I de León",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Fernando_I_de_Le%C3%B3n",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_071",
+      "full_name": "Rodrigo Díaz de Vivar",
+      "given_names": "Rodrigo",
+      "surname_paternal": "Díaz",
+      "surname_maternal": "Rodríguez",
+      "sex": "M",
+      "birth_date": "ca. 1048",
+      "birth_place": "Vivar del Cid, Reino de Castilla",
+      "death_date": "1099-07-10",
+      "death_place": "Valencia",
+      "is_living": false,
+      "generation_from_proband": 30,
+      "relationship_to_proband": "El Cid Campeador (Señor de Valencia)",
+      "lineage_tags": ["cid", "castilla", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_072"],
+      "bio_notes": "Caballero castellano conocido como El Cid Campeador, conquistador y señor de Valencia (1094–1099). Padre de Cristina Rodríguez con Jimena Díaz.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ramiro Sánchez de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ramiro_S%C3%A1nchez_de_Pamplona",
+          "type": "academic_book"
+        },
+        {
+          "title": "Wikipedia - Blanca Garcés de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Blanca_Garc%C3%A9s_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_072",
+      "full_name": "Jimena Díaz",
+      "given_names": "Jimena",
+      "surname_paternal": "Díaz",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": "ca. 1046",
+      "birth_place": "Asturias, Reino de León",
+      "death_date": "ca. 1116",
+      "death_place": "San Pedro de Cardeña, Reino de Castilla",
+      "is_living": false,
+      "generation_from_proband": 30,
+      "relationship_to_proband": "Esposa de El Cid Campeador y Señora de Valencia",
+      "lineage_tags": ["cid", "leon", "castilla", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_071"],
+      "bio_notes": "Dama asturleonesa emparentada con la casa real de León; esposa de Rodrigo Díaz de Vivar y madre de Cristina Rodríguez.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Blanca Garcés de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Blanca_Garc%C3%A9s_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_073",
+      "full_name": "Guillermo I de Inglaterra",
+      "given_names": "Guillermo",
+      "surname_paternal": "de Normandía",
+      "surname_maternal": "de Falaise",
+      "sex": "M",
+      "birth_date": "1028",
+      "birth_place": "Falaise, Ducado de Normandía",
+      "death_date": "1087-09-09",
+      "death_place": "Ruan, Ducado de Normandía",
+      "is_living": false,
+      "generation_from_proband": 30,
+      "relationship_to_proband": "Guillermo el Conquistador (Rey de Inglaterra y Duque de Normandía)",
+      "lineage_tags": ["normandia", "inglaterra", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_077",
+      "mother_ref": "MED_078",
+      "spouse_refs": ["MED_074"],
+      "bio_notes": "Duque de Normandía (1035) y rey de Inglaterra tras la batalla de Hastings (1066). Hijo de Roberto I de Normandía y Herleva.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Guillermo I de Inglaterra",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Guillermo_I_de_Inglaterra",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_074",
+      "full_name": "Matilde de Flandes",
+      "given_names": "Matilde",
+      "surname_paternal": "de Flandes",
+      "surname_maternal": "y Francia",
+      "sex": "F",
+      "birth_date": "1031",
+      "birth_place": "Condado de Flandes",
+      "death_date": "1083-11-02",
+      "death_place": "Caen, Ducado de Normandía",
+      "is_living": false,
+      "generation_from_proband": 30,
+      "relationship_to_proband": "Reina consorte de Inglaterra (puente hacia Flandes, Wessex y Carolingios)",
+      "lineage_tags": ["flandes", "inglaterra", "carolingio", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_079",
+      "mother_ref": "MED_080",
+      "spouse_refs": ["MED_073"],
+      "bio_notes": "Hija de Balduino V de Flandes y Adela de Francia. Conecta la casa real anglo-normanda con los condes de Flandes, Alfredo el Grande (Wessex) y Carlomagno.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Guillermo I de Inglaterra",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Guillermo_I_de_Inglaterra",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_075",
+      "full_name": "Sancho III el Mayor de Pamplona",
+      "given_names": "Sancho",
+      "surname_paternal": "Garcés",
+      "surname_maternal": "Fernández",
+      "sex": "M",
+      "birth_date": "ca. 992",
+      "birth_place": "Reino de Pamplona",
+      "death_date": "1035-10-18",
+      "death_place": "Oña, Reino de Pamplona",
+      "is_living": false,
+      "generation_from_proband": 31,
+      "relationship_to_proband": "Rey de Pamplona ('Rex Ibericus')",
+      "lineage_tags": ["navarra", "jimena", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_081",
+      "mother_ref": "MED_082",
+      "spouse_refs": ["MED_076"],
+      "bio_notes": "Monarca de la dinastía Jimena que reunió bajo su cetro Pamplona, Aragón, Castilla, Sobrarbe y Ribagorza.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Fernando I de León",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Fernando_I_de_Le%C3%B3n",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_076",
+      "full_name": "Muniadona de Castilla",
+      "given_names": "Muniadona",
+      "surname_paternal": "Sánchez",
+      "surname_maternal": "Gómez",
+      "sex": "F",
+      "birth_date": "ca. 995",
+      "birth_place": "Condado de Castilla",
+      "death_date": "1066",
+      "death_place": "Frómista, Reino de León",
+      "is_living": false,
+      "generation_from_proband": 31,
+      "relationship_to_proband": "Condesa de Castilla y Reina consorte de Pamplona",
+      "lineage_tags": ["castilla", "navarra", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_075"],
+      "bio_notes": "Hija de Sancho García, conde de Castilla, y Urraca Gómez. Madre de Fernando I de León.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Muniadona de Castilla",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Muniadona_de_Castilla",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_077",
+      "full_name": "Roberto I de Normandía",
+      "given_names": "Roberto",
+      "surname_paternal": "de Normandía",
+      "surname_maternal": "de Bretaña",
+      "sex": "M",
+      "birth_date": "ca. 1000",
+      "birth_place": "Ducado de Normandía",
+      "death_date": "1035-07",
+      "death_place": "Nicea, Imperio bizantino",
+      "is_living": false,
+      "generation_from_proband": 31,
+      "relationship_to_proband": "Duque de Normandía (padre de Guillermo el Conquistador)",
+      "lineage_tags": ["normandia", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_078"],
+      "bio_notes": "Duque de Normandía (1027–1035), hijo de Ricardo II de Normandía y Judit de Bretaña. Falleció en Nicea regresando de Jerusalén.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Guillermo I de Inglaterra",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Guillermo_I_de_Inglaterra",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_078",
+      "full_name": "Herleva de Falaise",
+      "given_names": "Herleva",
+      "surname_paternal": "de Falaise",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": "ca. 1003",
+      "birth_place": "Falaise, Ducado de Normandía",
+      "death_date": "ca. 1050",
+      "death_place": "Ducado de Normandía",
+      "is_living": false,
+      "generation_from_proband": 31,
+      "relationship_to_proband": "Madre de Guillermo I el Conquistador",
+      "lineage_tags": ["normandia", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_077"],
+      "bio_notes": "Madre de Guillermo el Conquistador con Roberto I de Normandía.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Guillermo I de Inglaterra",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Guillermo_I_de_Inglaterra",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_079",
+      "full_name": "Balduino V de Flandes",
+      "given_names": "Balduino",
+      "surname_paternal": "de Flandes",
+      "surname_maternal": "de Luxemburgo",
+      "sex": "M",
+      "birth_date": "1012",
+      "birth_place": "Arras, Condado de Flandes",
+      "death_date": "1067-09-01",
+      "death_place": "Lille, Condado de Flandes",
+      "is_living": false,
+      "generation_from_proband": 31,
+      "relationship_to_proband": "Conde de Flandes",
+      "lineage_tags": ["flandes", "carolingio", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_083",
+      "mother_ref": null,
+      "spouse_refs": ["MED_080"],
+      "bio_notes": "Conde de Flandes (1035–1067), hijo de Balduino IV de Flandes y Ogiva de Luxemburgo. Padre de Matilde de Flandes.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Guillermo I de Inglaterra",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Guillermo_I_de_Inglaterra",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_080",
+      "full_name": "Adela de Francia",
+      "given_names": "Adela",
+      "surname_paternal": "Capeto",
+      "surname_maternal": "de Arlés",
+      "sex": "F",
+      "birth_date": "1009",
+      "birth_place": "Reino de Francia",
+      "death_date": "1079-01-08",
+      "death_place": "Messines, Condado de Flandes",
+      "is_living": false,
+      "generation_from_proband": 31,
+      "relationship_to_proband": "Condesa consorte de Flandes (hija de Roberto II de Francia)",
+      "lineage_tags": ["capeto", "francia", "flandes", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_079"],
+      "bio_notes": "Hija de Roberto II el Piadoso, rey de Francia (Dinastía Capeta), y Constanza de Arlés. Madre de Matilde de Flandes.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Guillermo I de Inglaterra",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Guillermo_I_de_Inglaterra",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_081",
+      "full_name": "García Sánchez II de Pamplona",
+      "given_names": "García",
+      "surname_paternal": "Sánchez",
+      "surname_maternal": "Fernández",
+      "sex": "M",
+      "birth_date": "ca. 964",
+      "birth_place": "Reino de Pamplona",
+      "death_date": "ca. 1000",
+      "death_place": "Reino de Pamplona",
+      "is_living": false,
+      "generation_from_proband": 32,
+      "relationship_to_proband": "Rey de Pamplona ('el Temblón')",
+      "lineage_tags": ["navarra", "jimena", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_084",
+      "mother_ref": "MED_085",
+      "spouse_refs": ["MED_082"],
+      "bio_notes": "Rey de Pamplona y conde de Aragón (994–ca. 1000), hijo de Sancho Garcés II Abarca y Urraca Fernández.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Reino de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Reino_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_082",
+      "full_name": "Jimena Fernández",
+      "given_names": "Jimena",
+      "surname_paternal": "Fernández",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": "ca. 970",
+      "birth_place": "Reino de León",
+      "death_date": "after 1035",
+      "death_place": "Reino de Pamplona",
+      "is_living": false,
+      "generation_from_proband": 32,
+      "relationship_to_proband": "Reina consorte de Pamplona (madre de Sancho III el Mayor)",
+      "lineage_tags": ["navarra", "leon", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_081"],
+      "bio_notes": "Hija de Fernando Bermúdez, conde de Cea. Madre de Sancho III el Mayor de Pamplona.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Fernando I de León",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Fernando_I_de_Le%C3%B3n",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_083",
+      "full_name": "Balduino IV de Flandes",
+      "given_names": "Balduino",
+      "surname_paternal": "de Flandes",
+      "surname_maternal": "de Italia",
+      "sex": "M",
+      "birth_date": "980",
+      "birth_place": "Condado de Flandes",
+      "death_date": "1035-05-30",
+      "death_place": "Condado de Flandes",
+      "is_living": false,
+      "generation_from_proband": 32,
+      "relationship_to_proband": "Conde de Flandes ('el Barbudo')",
+      "lineage_tags": ["flandes", "carolingio", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_086",
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Conde de Flandes (987–1035), hijo de Arnulfo II de Flandes y Rozala de Italia. Padre de Balduino V de Flandes con Ogiva de Luxemburgo.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Balduino II de Flandes",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Balduino_II_de_Flandes",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_084",
+      "full_name": "Sancho Garcés II de Pamplona",
+      "given_names": "Sancho",
+      "surname_paternal": "Garcés",
+      "surname_maternal": "Galíndez",
+      "sex": "M",
+      "birth_date": "ca. 938",
+      "birth_place": "Reino de Pamplona",
+      "death_date": "994-12",
+      "death_place": "Reino de Pamplona",
+      "is_living": false,
+      "generation_from_proband": 33,
+      "relationship_to_proband": "Rey de Pamplona y Conde de Aragón ('Abarca')",
+      "lineage_tags": ["navarra", "aragon", "jimena", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_087",
+      "mother_ref": "MED_088",
+      "spouse_refs": ["MED_085"],
+      "bio_notes": "Rey de Pamplona y conde de Aragón (970–994), hijo de García Sánchez I de Pamplona y Andregoto Galíndez.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - García Sánchez I de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Garc%C3%ADa_S%C3%A1nchez_I_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_085",
+      "full_name": "Urraca Fernández",
+      "given_names": "Urraca",
+      "surname_paternal": "Fernández",
+      "surname_maternal": "Sánchez",
+      "sex": "F",
+      "birth_date": "ca. 935",
+      "birth_place": "Condado de Castilla",
+      "death_date": "after 1007",
+      "death_place": "Reino de Pamplona",
+      "is_living": false,
+      "generation_from_proband": 33,
+      "relationship_to_proband": "Reina consorte de León y de Pamplona (hija de Fernán González)",
+      "lineage_tags": ["castilla", "navarra", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_084"],
+      "bio_notes": "Hija del conde Fernán González de Castilla y Sancha Sánchez de Pamplona. Madre de García Sánchez II el Temblón.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Reino de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Reino_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_086",
+      "full_name": "Arnulfo II de Flandes",
+      "given_names": "Arnulfo",
+      "surname_paternal": "de Flandes",
+      "surname_maternal": "de Sajonia",
+      "sex": "M",
+      "birth_date": "ca. 960",
+      "birth_place": "Condado de Flandes",
+      "death_date": "987-03-30",
+      "death_place": "Gante, Condado de Flandes",
+      "is_living": false,
+      "generation_from_proband": 33,
+      "relationship_to_proband": "Conde de Flandes",
+      "lineage_tags": ["flandes", "carolingio", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_089",
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Conde de Flandes (965–987), hijo de Balduino III de Flandes y Matilde de Sajonia.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Balduino II de Flandes",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Balduino_II_de_Flandes",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_087",
+      "full_name": "García Sánchez I de Pamplona",
+      "given_names": "García",
+      "surname_paternal": "Sánchez",
+      "surname_maternal": "Aznárez",
+      "sex": "M",
+      "birth_date": "ca. 919",
+      "birth_place": "Reino de Pamplona",
+      "death_date": "970-02-22",
+      "death_place": "Reino de Pamplona",
+      "is_living": false,
+      "generation_from_proband": 34,
+      "relationship_to_proband": "Rey de Pamplona y primer Rey de Nájera",
+      "lineage_tags": ["navarra", "jimena", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_090",
+      "mother_ref": "MED_091",
+      "spouse_refs": ["MED_088"],
+      "bio_notes": "Rey de Pamplona (925–970), hijo de Sancho Garcés I y Toda Aznárez. Vencedor junto a Ramiro II en Simancas (939).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - García Sánchez I de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Garc%C3%ADa_S%C3%A1nchez_I_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_088",
+      "full_name": "Andregoto Galíndez",
+      "given_names": "Andregoto",
+      "surname_paternal": "Galíndez",
+      "surname_maternal": "Garcés",
+      "sex": "F",
+      "birth_date": "ca. 900",
+      "birth_place": "Condado de Aragón",
+      "death_date": "after 971",
+      "death_place": "Aibar, Reino de Pamplona",
+      "is_living": false,
+      "generation_from_proband": 34,
+      "relationship_to_proband": "Condesa de Aragón y Reina consorte de Pamplona",
+      "lineage_tags": ["aragon", "navarra", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_087"],
+      "bio_notes": "Hija de Galindo Aznárez II, conde de Aragón, y Sancha Garcés. Transmitió el condado de Aragón a su hijo Sancho Garcés II Abarca.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - García Sánchez I de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Garc%C3%ADa_S%C3%A1nchez_I_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_089",
+      "full_name": "Balduino III de Flandes",
+      "given_names": "Balduino",
+      "surname_paternal": "de Flandes",
+      "surname_maternal": "de Vermandois",
+      "sex": "M",
+      "birth_date": "ca. 940",
+      "birth_place": "Condado de Flandes",
+      "death_date": "962-01-01",
+      "death_place": "Saint-Bertin, Condado de Flandes",
+      "is_living": false,
+      "generation_from_proband": 34,
+      "relationship_to_proband": "Conde corregente de Flandes",
+      "lineage_tags": ["flandes", "carolingio", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_092",
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Hijo de Arnulfo I de Flandes y Adela de Vermandois; padre de Arnulfo II de Flandes con Matilde de Sajonia.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Balduino II de Flandes",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Balduino_II_de_Flandes",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_090",
+      "full_name": "Sancho Garcés I de Pamplona",
+      "given_names": "Sancho",
+      "surname_paternal": "Garcés",
+      "surname_maternal": "Jiménez",
+      "sex": "M",
+      "birth_date": "ca. 865",
+      "birth_place": "Reino de Pamplona",
+      "death_date": "925-12-11",
+      "death_place": "Resa, Reino de Pamplona",
+      "is_living": false,
+      "generation_from_proband": 35,
+      "relationship_to_proband": "Rey de Pamplona (fundador de la dinastía Jimena)",
+      "lineage_tags": ["navarra", "jimena", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_091"],
+      "bio_notes": "Rey de Pamplona (905–925), fundador de la dinastía Jimena. Hijo de García Jiménez.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - García Sánchez I de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Garc%C3%ADa_S%C3%A1nchez_I_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_091",
+      "full_name": "Toda Aznárez",
+      "given_names": "Toda",
+      "surname_paternal": "Aznárez",
+      "surname_maternal": "Fortúnez",
+      "sex": "F",
+      "birth_date": "ca. 876",
+      "birth_place": "Reino de Pamplona",
+      "death_date": "958-10-15",
+      "death_place": "Reino de Pamplona",
+      "is_living": false,
+      "generation_from_proband": 35,
+      "relationship_to_proband": "Reina consorte y regente de Pamplona (tía de Abderramán III)",
+      "lineage_tags": ["navarra", "jimena", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_090"],
+      "bio_notes": "Hija de Aznar Sánchez de Larraun y Onneca Fortúnez (nieta de Fortún Garcés de Pamplona); tía materna del califa Abderramán III. Regente de Pamplona durante la minoría de García Sánchez I.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - García Sánchez I de Pamplona",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Garc%C3%ADa_S%C3%A1nchez_I_de_Pamplona",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_092",
+      "full_name": "Arnulfo I de Flandes",
+      "given_names": "Arnulfo",
+      "surname_paternal": "de Flandes",
+      "surname_maternal": "de Wessex",
+      "sex": "M",
+      "birth_date": "ca. 890",
+      "birth_place": "Condado de Flandes",
+      "death_date": "965-03-27",
+      "death_place": "Condado de Flandes",
+      "is_living": false,
+      "generation_from_proband": 35,
+      "relationship_to_proband": "Conde de Flandes ('el Viejo', nieto de Alfredo el Grande)",
+      "lineage_tags": ["flandes", "wessex", "carolingio", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_093",
+      "mother_ref": "MED_094",
+      "spouse_refs": [],
+      "bio_notes": "Conde de Flandes (918–965), hijo de Balduino II de Flandes y Elfrida de Wessex. Casado con Adela de Vermandois.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Balduino II de Flandes",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Balduino_II_de_Flandes",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_093",
+      "full_name": "Balduino II de Flandes",
+      "given_names": "Balduino",
+      "surname_paternal": "de Flandes",
+      "surname_maternal": "de Francia",
+      "sex": "M",
+      "birth_date": "ca. 863",
+      "birth_place": "Condado de Flandes",
+      "death_date": "918-09-10",
+      "death_place": "Blandijnberg, Gante",
+      "is_living": false,
+      "generation_from_proband": 36,
+      "relationship_to_proband": "Conde de Flandes (nieto de Carlos el Calvo)",
+      "lineage_tags": ["flandes", "carolingio", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_095",
+      "mother_ref": "MED_096",
+      "spouse_refs": ["MED_094"],
+      "bio_notes": "Conde de Flandes (879–918), hijo de Balduino I de Flandes y Judit de Francia (hija de Carlos el Calvo). Casado en 884 con Elfrida de Wessex.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Balduino II de Flandes",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Balduino_II_de_Flandes",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_094",
+      "full_name": "Elfrida de Wessex",
+      "given_names": "Elfrida",
+      "surname_paternal": "de Wessex",
+      "surname_maternal": "de Mercia",
+      "sex": "F",
+      "birth_date": "877",
+      "birth_place": "Reino de Wessex, Inglaterra",
+      "death_date": "929-06-07",
+      "death_place": "Gante, Condado de Flandes",
+      "is_living": false,
+      "generation_from_proband": 36,
+      "relationship_to_proband": "Condesa consorte de Flandes (hija de Alfredo el Grande)",
+      "lineage_tags": ["wessex", "flandes", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_097",
+      "mother_ref": null,
+      "spouse_refs": ["MED_093"],
+      "bio_notes": "Hija del rey Alfredo el Grande de Wessex y Ealhswith. Casada en 884 con Balduino II de Flandes.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Balduino II de Flandes",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Balduino_II_de_Flandes",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_095",
+      "full_name": "Balduino I de Flandes",
+      "given_names": "Balduino",
+      "surname_paternal": "de Flandes",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 830",
+      "birth_place": "Francia Occidental",
+      "death_date": "879",
+      "death_place": "Arras, Francia Occidental",
+      "is_living": false,
+      "generation_from_proband": 37,
+      "relationship_to_proband": "I Conde de Flandes ('Brazo de Hierro')",
+      "lineage_tags": ["flandes", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_096"],
+      "bio_notes": "Primer marqués/conde de Flandes (862–879), casado con la princesa carolingia Judit de Francia.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Balduino II de Flandes",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Balduino_II_de_Flandes",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_096",
+      "full_name": "Judit de Francia",
+      "given_names": "Judit",
+      "surname_paternal": "Carolingia",
+      "surname_maternal": "de Orleans",
+      "sex": "F",
+      "birth_date": "ca. 844",
+      "birth_place": "Francia Occidental",
+      "death_date": "ca. 870",
+      "death_place": "Condado de Flandes",
+      "is_living": false,
+      "generation_from_proband": 37,
+      "relationship_to_proband": "Princesa carolingia y Condesa de Flandes (hija de Carlos II el Calvo)",
+      "lineage_tags": ["carolingio", "flandes", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_098",
+      "mother_ref": null,
+      "spouse_refs": ["MED_095"],
+      "bio_notes": "Hija mayor de Carlos II el Calvo y Ermentrudis de Orleans. Tras enviudar de Ethelwulfo y Ethelbaldo de Wessex, casó en 862 con Balduino I de Flandes.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ethelwulfo de Wessex",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ethelwulfo_de_Wessex",
+          "type": "academic_book"
+        },
+        {
+          "title": "Wikipedia - Balduino II de Flandes",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Balduino_II_de_Flandes",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_097",
+      "full_name": "Alfredo el Grande",
+      "given_names": "Alfredo",
+      "surname_paternal": "de Wessex",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "849",
+      "birth_place": "Wantage, Reino de Wessex",
+      "death_date": "899-10-26",
+      "death_place": "Winchester, Reino de Wessex",
+      "is_living": false,
+      "generation_from_proband": 37,
+      "relationship_to_proband": "Rey de Wessex y de los Anglosajones",
+      "lineage_tags": ["wessex", "inglaterra", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_099",
+      "mother_ref": "MED_100",
+      "spouse_refs": [],
+      "bio_notes": "Rey de Wessex (871–899), defensor de Inglaterra frente a los vikingos y promotor del renacimiento cultural anglosajón. Padre de Elfrida de Wessex.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ethelwulfo de Wessex",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ethelwulfo_de_Wessex",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_098",
+      "full_name": "Carlos II el Calvo",
+      "given_names": "Carlos",
+      "surname_paternal": "Carolingio",
+      "surname_maternal": "Welf",
+      "sex": "M",
+      "birth_date": "823-06-13",
+      "birth_place": "Fráncfort, Imperio carolingio",
+      "death_date": "877-10-06",
+      "death_place": "Avrieux, Francia Occidental",
+      "is_living": false,
+      "generation_from_proband": 38,
+      "relationship_to_proband": "Rey de Francia Occidental y Emperador Carolingio",
+      "lineage_tags": ["carolingio", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_101",
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Rey de Francia Occidental (843–877) y emperador de Occidente (875–877). Hijo de Luis I el Piadoso y Judit de Baviera.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ethelwulfo de Wessex",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ethelwulfo_de_Wessex",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_099",
+      "full_name": "Ethelwulfo de Wessex",
+      "given_names": "Ethelwulfo",
+      "surname_paternal": "de Wessex",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 795",
+      "birth_place": "Reino de Wessex",
+      "death_date": "858-01-13",
+      "death_place": "Wessex, Inglaterra",
+      "is_living": false,
+      "generation_from_proband": 38,
+      "relationship_to_proband": "Rey de Wessex",
+      "lineage_tags": ["wessex", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_102",
+      "mother_ref": null,
+      "spouse_refs": ["MED_100"],
+      "bio_notes": "Rey de Wessex (839–858), hijo de Egberto de Wessex. Padre de Alfredo el Grande con Osburga.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ethelwulfo de Wessex",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ethelwulfo_de_Wessex",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_100",
+      "full_name": "Osburga",
+      "given_names": "Osburga",
+      "surname_paternal": null,
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": "ca. 810",
+      "birth_place": "Hampshire, Reino de Wessex",
+      "death_date": "ca. 854",
+      "death_place": "Reino de Wessex",
+      "is_living": false,
+      "generation_from_proband": 38,
+      "relationship_to_proband": "Reina consorte de Wessex (madre de Alfredo el Grande)",
+      "lineage_tags": ["wessex", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_099"],
+      "bio_notes": "Hija de Oslac de Hampshire; primera esposa de Ethelwulfo de Wessex y madre de Alfredo el Grande.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ethelwulfo de Wessex",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ethelwulfo_de_Wessex",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_101",
+      "full_name": "Luis I el Piadoso",
+      "given_names": "Luis",
+      "surname_paternal": "Carolingio",
+      "surname_maternal": "de Anglachgau",
+      "sex": "M",
+      "birth_date": "778-04-16",
+      "birth_place": "Chasseneuil-du-Poitou, Aquitania",
+      "death_date": "840-06-20",
+      "death_place": "Ingelheim, Imperio carolingio",
+      "is_living": false,
+      "generation_from_proband": 39,
+      "relationship_to_proband": "Emperador Carolingio ('el Piadoso')",
+      "lineage_tags": ["carolingio", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_103",
+      "mother_ref": "MED_104",
+      "spouse_refs": [],
+      "bio_notes": "Emperador de Occidente (814–840), hijo de Carlomagno e Hildegarda de Anglachgau. Padre de Carlos II el Calvo.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ethelwulfo de Wessex",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ethelwulfo_de_Wessex",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_102",
+      "full_name": "Egberto de Wessex",
+      "given_names": "Egberto",
+      "surname_paternal": "de Wessex",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 770",
+      "birth_place": "Reino de Wessex",
+      "death_date": "839",
+      "death_place": "Reino de Wessex",
+      "is_living": false,
+      "generation_from_proband": 39,
+      "relationship_to_proband": "Rey de Wessex (abuelo de Alfredo el Grande)",
+      "lineage_tags": ["wessex", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Rey de Wessex (802–839), padre de Ethelwulfo de Wessex.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ethelwulfo de Wessex",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ethelwulfo_de_Wessex",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_103",
+      "full_name": "Carlomagno",
+      "given_names": "Carlos",
+      "surname_paternal": "Carolingio",
+      "surname_maternal": "de Laon",
+      "sex": "M",
+      "birth_date": "747-04-02",
+      "birth_place": "Reino Franco",
+      "death_date": "814-01-28",
+      "death_place": "Aquisgrán, Imperio carolingio",
+      "is_living": false,
+      "generation_from_proband": 40,
+      "relationship_to_proband": "Rey de los Francos y Emperador de Occidente",
+      "lineage_tags": ["carolingio", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_105",
+      "mother_ref": "MED_106",
+      "spouse_refs": ["MED_104"],
+      "bio_notes": "Rey de los francos (768–814) y emperador coronado en Roma (800). Hijo de Pipino el Breve y Bertrada de Laon.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ansegisel",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ansegisel",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_104",
+      "full_name": "Hildegarda de Anglachgau",
+      "given_names": "Hildegarda",
+      "surname_paternal": "de Vinzgau",
+      "surname_maternal": "de Alamania",
+      "sex": "F",
+      "birth_date": "758",
+      "birth_place": "Suabia, Reino Franco",
+      "death_date": "783-04-30",
+      "death_place": "Thionville, Reino Franco",
+      "is_living": false,
+      "generation_from_proband": 40,
+      "relationship_to_proband": "Reina consorte de los Francos (madre de Luis I el Piadoso)",
+      "lineage_tags": ["carolingio", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_103"],
+      "bio_notes": "Esposa de Carlomagno y madre de Luis I el Piadoso.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ansegisel",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ansegisel",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_105",
+      "full_name": "Pipino el Breve",
+      "given_names": "Pipino",
+      "surname_paternal": "Carolingio",
+      "surname_maternal": "de Tréveris",
+      "sex": "M",
+      "birth_date": "714",
+      "birth_place": "Jupille, Austrasia",
+      "death_date": "768-09-24",
+      "death_place": "Saint-Denis, Reino Franco",
+      "is_living": false,
+      "generation_from_proband": 41,
+      "relationship_to_proband": "Rey de los Francos (primer rey carolingio)",
+      "lineage_tags": ["carolingio", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_107",
+      "mother_ref": null,
+      "spouse_refs": ["MED_106"],
+      "bio_notes": "Mayordomo de palacio y primer rey franco de la dinastía carolingia (751–768), hijo de Carlos Martel y Rotrudis de Tréveris.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ansegisel",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ansegisel",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_106",
+      "full_name": "Bertrada de Laon",
+      "given_names": "Bertrada",
+      "surname_paternal": "de Laon",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": "ca. 720",
+      "birth_place": "Laon, Reino Franco",
+      "death_date": "783-07-12",
+      "death_place": "Choisy-au-Bac, Reino Franco",
+      "is_living": false,
+      "generation_from_proband": 41,
+      "relationship_to_proband": "Reina consorte de los Francos (madre de Carlomagno)",
+      "lineage_tags": ["carolingio", "real", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["MED_105"],
+      "bio_notes": "Esposa de Pipino el Breve y madre de Carlomagno.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ansegisel",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ansegisel",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_107",
+      "full_name": "Carlos Martel",
+      "given_names": "Carlos",
+      "surname_paternal": "Arnúlfida",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 688",
+      "birth_place": "Herstal, Austrasia",
+      "death_date": "741-10-22",
+      "death_place": "Quierzy, Reino Franco",
+      "is_living": false,
+      "generation_from_proband": 42,
+      "relationship_to_proband": "Mayordomo de Palacio y Duque de los Francos (vencedor de Poitiers, 732)",
+      "lineage_tags": ["carolingio", "arnulfida", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_108",
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Hijo de Pipino de Heristal y Alpaida; vencedor en la batalla de Poitiers (732) y abuelo de Carlomagno.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ansegisel",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ansegisel",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_108",
+      "full_name": "Pipino de Heristal",
+      "given_names": "Pipino",
+      "surname_paternal": "Arnúlfida",
+      "surname_maternal": "de Landen",
+      "sex": "M",
+      "birth_date": "ca. 635",
+      "birth_place": "Herstal, Austrasia",
+      "death_date": "714-12-16",
+      "death_place": "Jupille, Austrasia",
+      "is_living": false,
+      "generation_from_proband": 43,
+      "relationship_to_proband": "Mayordomo de Palacio de Austrasia, Neustria y Borgoña",
+      "lineage_tags": ["carolingio", "arnulfida", "pipinida", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_109",
+      "mother_ref": "MED_110",
+      "spouse_refs": [],
+      "bio_notes": "Hijo de Ansegisel y Begga de Landen; unió las casas arnúlfida y pipínida. Padre de Carlos Martel con Alpaida.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ansegisel",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ansegisel",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_109",
+      "full_name": "Ansegisel",
+      "given_names": "Ansegisel",
+      "surname_paternal": "Arnúlfida",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 602",
+      "birth_place": "Austrasia, Reino Franco",
+      "death_date": "662",
+      "death_place": "Chaudfontaine, Austrasia",
+      "is_living": false,
+      "generation_from_proband": 44,
+      "relationship_to_proband": "Aristócrata franco (hijo de San Arnulfo de Metz)",
+      "lineage_tags": ["arnulfida", "carolingio", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_111",
+      "mother_ref": null,
+      "spouse_refs": ["MED_110"],
+      "bio_notes": "Hijo de San Arnulfo de Metz y Doda. Casado con Begga de Landen; padre de Pipino de Heristal.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ansegisel",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ansegisel",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_110",
+      "full_name": "Begga de Landen",
+      "given_names": "Begga",
+      "surname_paternal": "de Landen",
+      "surname_maternal": "de Nivelles",
+      "sex": "F",
+      "birth_date": "ca. 615",
+      "birth_place": "Landen, Austrasia",
+      "death_date": "693-12-17",
+      "death_place": "Andenne, Austrasia",
+      "is_living": false,
+      "generation_from_proband": 44,
+      "relationship_to_proband": "Santa Begga (hija de Pipino de Landen y madre de Pipino de Heristal)",
+      "lineage_tags": ["pipinida", "carolingio", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "MED_112",
+      "mother_ref": null,
+      "spouse_refs": ["MED_109"],
+      "bio_notes": "Hija de Pipino de Landen e Itta de Nivelles; esposa de Ansegisel y madre de Pipino de Heristal.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ansegisel",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ansegisel",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_111",
+      "full_name": "San Arnulfo de Metz",
+      "given_names": "Arnulfo",
+      "surname_paternal": null,
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 582",
+      "birth_place": "Lay-Saint-Christophe, Austrasia",
+      "death_date": "640-08-16",
+      "death_place": "Remiremont, Austrasia",
+      "is_living": false,
+      "generation_from_proband": 45,
+      "relationship_to_proband": "Obispo de Metz y patriarca de la dinastía Arnúlfida–Carolingia (siglo VI–VII)",
+      "lineage_tags": ["arnulfida", "carolingio", "antiguo", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Obispo de Metz y consejero de los reyes merovingios de Austrasia; abuelo de Pipino de Heristal y tatarabuelo de Carlomagno. Nodo más antiguo verificado (nacido ca. 582, generación 45 desde el probando; conexión sujeta al puente documental del s. XIX Cámara–Solís).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ansegisel",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ansegisel",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "MED_112",
+      "full_name": "Pipino de Landen",
+      "given_names": "Pipino",
+      "surname_paternal": null,
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 580",
+      "birth_place": "Landen, Austrasia",
+      "death_date": "640-02-27",
+      "death_place": "Landen, Austrasia",
+      "is_living": false,
+      "generation_from_proband": 45,
+      "relationship_to_proband": "Mayordomo de Palacio de Austrasia y patriarca de la dinastía Pipínida (siglo VI–VII)",
+      "lineage_tags": ["pipinida", "carolingio", "antiguo", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Mayordomo de palacio de Austrasia bajo Dagoberto I y Sigeberto III; padre de Begga de Landen. Nodo más antiguo co-registrado (nacido ca. 580, generación 45 desde el probando; conexión sujeta al puente documental del s. XIX Cámara–Solís).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Ansegisel",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Ansegisel",
+          "type": "academic_book"
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Cerrar documentalmente el puente del siglo XVIII–XIX (1750–1862) entre el tronco colonial yucateco Cámara–Solís–Arellano–Montejo y Néstor Cámara Arjona / Pablo Cámara Ávila, del cual depende la conexión efectiva del probando con toda la ascendencia medieval y real aquí documentada.",
+    "Verificar en fuentes primarias de Extremadura (archivos de Jerez de los Caballeros y expedientes de la Orden de Santiago) la filiación exacta de Gonzalo Méndez de Soto (COL_001) como hijo de Pedro Ruiz de Soto y hermano de Francisco Méndez de Soto.",
+    "Completar y verificar generación por generación las etapas intermedias de la Casa de Mendoza entre Diego Hurtado de Mendoza (VII Señor, doc. 1332) e Íñigo López, Señor de Vizcaya (s. XI), así como entre Fernando Alonso Gómez Ruiz de la Cámara (1393) y Gonzalo de la Cámara (1227)."
+  ]
+}

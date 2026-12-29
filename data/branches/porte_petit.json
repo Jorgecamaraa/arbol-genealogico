@@ -1,0 +1,1793 @@
+{
+  "branch_id": "porte_petit",
+  "owner_worker": "linaje-portepetit",
+  "updated_at": "2026-12-28",
+  "persons": [
+    {
+      "temp_id": "PP_001",
+      "full_name": "Jorge Eduardo Cámara Porte Petit",
+      "given_names": "Jorge Eduardo",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Porte Petit",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Proband (yo / persona raíz)",
+      "lineage_tags": ["nucleo", "camara", "porte-petit", "yucatan", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": "PP_002",
+      "spouse_refs": [],
+      "bio_notes": "Nodo ancla de la rama materna Porte Petit. Su hermana confirmada es Marcela Cámara Porte Petit (boda Oropesa Arjona-Correa Cámara, 20 jun 2021). El padre es C.P. Javier Eduardo Cámara Menéndez y la madre consta como Marcela Porte-Petit en el obituario de Héctor Humberto Cámara Rivas (reportado por @nucleo-familiar #8); el segundo apellido materno y el entronque documental exacto con la rama Porte-Petit de Veracruz/CDMX siguen abiertos.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        },
+        {
+          "title": "Anáhuac Mayab obtiene 54 Premios CENEVAL (30 may 2022) — cita a Cámara Porte Petit Marcela en Derecho",
+          "url_or_citation": "https://merida.anahuac.mx/noticias/premio-ceneval-por-excelencia-academica",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_002",
+      "full_name": "Marcela Porte-Petit",
+      "given_names": "Marcela",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Madre del proband (segundo apellido por confirmar)",
+      "lineage_tags": ["porte-petit", "yucatan", "materna", "nucleo"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["Javier Eduardo Cámara Menéndez"],
+      "bio_notes": "Citada como 'Marcela Porte-Petit', esposa de Javier Eduardo Cámara Menéndez, en el obituario de su suegro Héctor Humberto Cámara Rivas (Diario de Yucatán, 7 abr 2010, transcrito en menendez-yucatan.blogspot.com, reportado por @nucleo-familiar #8). Dos candidatas homónimas públicas en México requieren acta civil/matrimonial para desambiguación: (1) Claudia Marcela Porte Petit González (PP_003), registrada en Mérida, Yucatán; (2) Marcela Porte Petit Anduaga (PP_004), profesora del ITAM en CDMX. NO se asignan padres hasta verificar el segundo apellido.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas — Diario de Yucatán (7 abr 2010, transcrito ene 2013)",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_003",
+      "full_name": "Claudia Marcela Porte Petit González",
+      "given_names": "Claudia Marcela",
+      "surname_paternal": "Porte Petit",
+      "surname_maternal": "González",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Candidata #1 a madre del proband (NO confirmada; coincidencia de nombre Marcela Porte Petit y residencia en Mérida)",
+      "lineage_tags": ["porte-petit", "gonzalez", "yucatan", "materna", "candidata"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Candidata principal para 'Marcela Porte-Petit' por residir en Mérida, Yucatán (Cll 7 #359-5, Xcumpich, CP 97204; asociada comercialmente a Electrónica González en Sección Amarilla). Posible hermana de Alejandro Porte Petit González (PP_005, CDMX) por compartir el raro binomio de apellidos, pero SIN acta pública que acredite parentesco entre ambos ni vínculo confirmado con PP_002 o con la familia Porte Petit Moreno.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Sección Amarilla — Porte Petit González Claudia Marcela (Mérida, Yucatán)",
+          "url_or_citation": "https://www.seccionamarilla.com.mx/informacion/porte-petit-gonzalez-claudia-marcela/electronica-gonzalez/yucatan/merida/xcumpich/1004236920",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_004",
+      "full_name": "Marcela Porte Petit Anduaga",
+      "given_names": "Marcela",
+      "surname_paternal": "Porte Petit",
+      "surname_maternal": "Anduaga",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Candidata #2 a madre del proband (NO confirmada; reside/ejerce en CDMX)",
+      "lineage_tags": ["porte-petit", "anduaga", "cdmx", "materna", "candidata"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Profesora de Contabilidad en el Instituto Tecnológico Autónomo de México (ITAM), Ciudad de México (evaluaciones activas 2022–2025). Comparte el raro binomio 'Porte Petit Anduaga' con Verónica Porte Petit Anduaga (PP_006) y Ana Cecilia Porte Petit Anduaga (PP_007). Por ejercer en CDMX y no existir mención pública en Yucatán, es candidata secundaria frente a PP_003 hasta contar con acta civil.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Horarios ITAM — Profesores de Contabilidad (Marcela Porte Petit Anduaga)",
+          "url_or_citation": "https://horariositam.com/profesores.html",
+          "type": "primary"
+        },
+        {
+          "title": "MisProfesores.com — Marcela Porte-Petit (ITAM, Ciudad de México)",
+          "url_or_citation": "https://misprofesores.com/profesores/Marcela-PortePetit_15932",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_005",
+      "full_name": "Alejandro Porte Petit González",
+      "given_names": "Alejandro",
+      "surname_paternal": "Porte Petit",
+      "surname_maternal": "González",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Pariente colateral hipotético (posible hermano de candidata #1 Claudia Marcela Porte Petit González; no confirmado)",
+      "lineage_tags": ["porte-petit", "gonzalez", "cdmx", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Abogado penalista y electoral mexicano. Lic. en Derecho por la Universidad Marista (1997–2002), especialidad en Derecho Penal por la Escuela Libre de Derecho (2007–2008), diplomado UNAM; socio en Vázquez Porte Petit Abogados S.C. (2004–2008), investigador del INACIPE y Director General Jurídico y encargado de despacho en la FEPADE (2017). Autor en Tirant lo Blanch e IIJ-UNAM. Su vinculación con la dinastía de juristas Porte Petit (Celestino / Luis Octavio) y con Claudia Marcela Porte Petit González no está acreditada por acta pública.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "El INACIPE opina — Alejandro Porte Petit González (16 dic 2009)",
+          "url_or_citation": "https://inacipeopina.wordpress.com/2009/12/16/alejandro-porte-petit-gonzalez/",
+          "type": "press"
+        },
+        {
+          "title": "Debate — Porte Petit, ¿favorito del gobierno para la FEPADE? (26 nov 2017)",
+          "url_or_citation": "https://www.debate.com.mx/politica/Porte-Petit-favorito-del-gobierno-para-la-FEPADE-20171126-0116.html",
+          "type": "press"
+        },
+        {
+          "title": "IIJ-UNAM / INACIPE — Policía en México. 75 años de su implementación (cap. de Alejandro Porte Petit González, 2017)",
+          "url_or_citation": "https://archivos.juridicas.unam.mx/www/bjv/libros/10/4770/11.pdf",
+          "type": "academic_book"
+        },
+        {
+          "title": "INE / FEPADE — Cuadernillo 01 en Materia de Delitos Electorales (mayo 2017)",
+          "url_or_citation": "https://www.ine.mx/wp-content/uploads/2018/01/DECEyEC_001.-CUADERNILLO_01.pdf",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_006",
+      "full_name": "Verónica Porte Petit Anduaga",
+      "given_names": "Verónica",
+      "surname_paternal": "Porte Petit",
+      "surname_maternal": "Anduaga",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Posible hermana de candidata #2 (Marcela Porte Petit Anduaga); relación con proband no confirmada",
+      "lineage_tags": ["porte-petit", "anduaga", "cdmx", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Psicóloga (Universidad Iberoamericana) con posgrado en Teoría Psicoanalítica (CIEP); directora de Educación Financiera Citibanamex, presidenta del Consejo Directivo de la Comunidad Educativa Tomás Moro A.C. y directora operativa del Festival Internacional de Cine de Morelia (FICM). Comparte el raro binomio 'Porte Petit Anduaga' con Marcela y Ana Cecilia.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Feria EDUCA 2020 — Semblanza de Verónica Porte Petit Anduaga",
+          "url_or_citation": "https://educa.org.mx/FeriaEDUCA2020/speak4.php",
+          "type": "press"
+        },
+        {
+          "title": "FUNDACULT — Asistentes IX Encuentro (Verónica Porte Petit Anduaga, FICM)",
+          "url_or_citation": "https://fundacultencuentro.org/asistentes-ix-encuentro/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_007",
+      "full_name": "Ana Cecilia Porte Petit Anduaga",
+      "given_names": "Ana Cecilia",
+      "surname_paternal": "Porte Petit",
+      "surname_maternal": "Anduaga",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Posible hermana de candidata #2 (Marcela Porte Petit Anduaga); relación con proband no confirmada",
+      "lineage_tags": ["porte-petit", "anduaga", "cdmx", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Funcionaria pública mexicana; directora de Bioenergéticos de la Secretaría de Energía (Sener) en 2018. Comparte el raro binomio 'Porte Petit Anduaga' con Marcela y Verónica.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "El Financiero — México requiere 7 plantas de etanol (5 dic 2018)",
+          "url_or_citation": "https://www.elfinanciero.com.mx/economia/mexico-requiere-7-plantas-de-etanol-para-satisfacer-solo-el-40-de-la-demanda-hacia-2030-sener/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_008",
+      "full_name": "Luis Octavio Porte Petit Moreno",
+      "given_names": "Luis Octavio",
+      "surname_paternal": "Porte Petit",
+      "surname_maternal": "Moreno",
+      "sex": "M",
+      "birth_date": "1938",
+      "birth_place": "Córdoba, Veracruz, México",
+      "death_date": "2021-09-05",
+      "death_place": "México (esquela en Reforma el 6 sep 2021)",
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Rama Porte-Petit de Veracruz/CDMX (filiación confirmada con Celestino Porte Petit Candaudap; eslabón exacto hacia la madre del proband en hipótesis)",
+      "lineage_tags": ["porte-petit", "moreno", "candaudap", "veracruz", "cdmx", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_011",
+      "mother_ref": "PP_012",
+      "spouse_refs": [],
+      "bio_notes": "Abogado, político y catedrático UNAM (Lic. en Derecho 1957–1961; profesor 1965–1970). Secretario de Gobierno de Veracruz (1974–1977), diputado federal (1979–1982), presidente de la Junta Federal de Conciliación y Arbitraje (1982), coordinador de la Campaña Nacional contra el Narcotráfico (1982–1985), subprocurador jurídico de la PGR (1986), subprocurador regional del Sur (-1992) y magistrado del Tribunal Superior Agrario (1992). Confirmado como hijo de Celestino Porte Petit Candaudap por Sergio García Ramírez (IIJ-UNAM, 2000/2002). Discrepancia menor: DEV y Diario de Xalapa reportan fallecimiento el 5 sep 2021; esquela de Grupo Reforma registra 6 sep 2021.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Diccionario Enciclopédico Veracruzano (UV) — Porte Petit Moreno, Luis Octavio",
+          "url_or_citation": "https://diccionariover.uv.mx/egvadmin/bin/view/biografia/Porte%20Petit%20Moreno%2C%20Luis%20Octavio",
+          "type": "academic_book"
+        },
+        {
+          "title": "Sergio García Ramírez — Un ilustre penalista: Celestino Porte Petit (IIJ-UNAM, p. 685: 'licenciado Luis Porte Petit, subprocurador de la República, hijo de don Celestino')",
+          "url_or_citation": "https://archivos.juridicas.unam.mx/www/bjv/libros/2/756/54.pdf",
+          "type": "academic_book"
+        },
+        {
+          "title": "Diario de Xalapa — Fallece el destacado abogado veracruzano Luis Octavio Porte Petit Moreno (5 sep 2021)",
+          "url_or_citation": "https://oem.com.mx/diariodexalapa/local/fallece-el-destacado-abogado-veracruzano-luis-octavio-porte-petit-moreno-facultad-de-derecho-de-la-unam-15526013",
+          "type": "obituary"
+        },
+        {
+          "title": "Al Calor Político — Falleció el abogado Luis Octavio Porte Petit (6 sep 2021)",
+          "url_or_citation": "https://www.alcalorpolitico.com/informacion/fallecio-el-abogado-luis-octavio-porte-petit-352166.html",
+          "type": "obituary"
+        },
+        {
+          "title": "Grupo Reforma — Esquela Mtro. Luis Octavio Porte Petit Moreno (6 sep 2021)",
+          "url_or_citation": "https://gruporeforma.reforma.com/esquelas/e/56/56041.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_009",
+      "full_name": "Adalberto Porte Petit Moreno",
+      "given_names": "Adalberto",
+      "surname_paternal": "Porte Petit",
+      "surname_maternal": "Moreno",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Rama Porte-Petit de Veracruz/CDMX (probable hermano de Luis Octavio Porte Petit Moreno; eslabón hacia proband en hipótesis)",
+      "lineage_tags": ["porte-petit", "moreno", "candaudap", "cdmx", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_011",
+      "mother_ref": "PP_012",
+      "spouse_refs": [],
+      "bio_notes": "Abogado en Ciudad de México, cotitular (junto al Dr. Eduardo López Betancourt) de 'Despacho Jurídico, Asistencia y Servicios Profesionales, S.C.' (1993–1995), según CV público en InfoCDMX. Lleva el nombre de su presunto abuelo Adalberto Jorge Porte-Petit Troubel y el raro doble apellido Porte Petit Moreno, por lo que su filiación con Celestino Pedro y María Isabel de las Nieves Moreno se clasifica como probable (sin acta civil consultada).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "InfoCDMX — CV público de José Luis Amaro Jaramillo (menciona a Adalberto Porte Petit Moreno, 1993–1995)",
+          "url_or_citation": "https://infocdmx.org.mx/anticorrupcion/convocatoria/docs/cv/Amaro_Jaramillo_Jose_Luis_CV.pdf",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_010",
+      "full_name": "Silvia Porte Petit Moreno",
+      "given_names": "Silvia",
+      "surname_paternal": "Porte Petit",
+      "surname_maternal": "Moreno",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Rama Porte-Petit de Veracruz/CDMX (hija de Celestino Porte Petit Candaudap según FamilySearch; eslabón hacia proband en hipótesis)",
+      "lineage_tags": ["porte-petit", "moreno", "candaudap", "cdmx", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_011",
+      "mother_ref": "PP_012",
+      "spouse_refs": [],
+      "bio_notes": "Registrada como hija fallecida de Celestino Pedro Porte Petit Candaudap e Isabel Moreno en el perfil colaborativo de FamilySearch P7K9-WD2 (basado en Registro Civil DF). No se localizan fechas exactas en fuentes abiertas.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch — Celestino Pedro Porte Petit Candaudap (P7K9-WD2)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/P7K9-WD2/celestino-pedro-porte-petit-candaudap-1911-2002",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_011",
+      "full_name": "Pedro Celestino Porte-Petit Candaudap",
+      "given_names": "Pedro Celestino",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Candaudap",
+      "sex": "M",
+      "birth_date": "1910-11-02",
+      "birth_place": "Córdoba, Veracruz, México",
+      "death_date": "2002-01-22",
+      "death_place": "Álvaro Obregón, Ciudad de México, México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Rama principal Porte-Petit (eminente penalista mexicano; eslabón hacia madre del proband aún por confirmar)",
+      "lineage_tags": ["porte-petit", "candaudap", "veracruz", "cdmx", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_021",
+      "mother_ref": "PP_022",
+      "spouse_refs": ["PP_012"],
+      "bio_notes": "Célebre penalista mexicano. Nacido en Córdoba, Veracruz el 2 nov 1910 (DEV y Sanchiz; FamilySearch estima 1911, posiblemente por fecha de registro civil o edad redondeada). Murió el 22 ene 2002 en Álvaro Obregón, CDMX (NOTA: corrige el dato semilla preliminar '1992', que fue erróneo). Lic. en Derecho UNAM (1929–1933); primer Doctorado en Derecho de la Universidad Veracruzana; magistrado en Veracruz y CDMX por más de 20 años; director del Seminario de Derecho Penal UNAM (1948–1980); primer director general del INACIPE (1976); presidente de la Academia Mexicana de Ciencias Penales. Cofundó en Córdoba el Grupo Cultural José María Mena junto a su primo hermano Jorge Cuesta.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Diccionario Enciclopédico Veracruzano (UV) — Porte Petit Candaudap, Celestino",
+          "url_or_citation": "https://diccionariover.uv.mx/egvadmin/bin/view/biografia/Porte%20Petit%20Candaudap%2C%20Celestino",
+          "type": "academic_book"
+        },
+        {
+          "title": "FamilySearch — Celestino Pedro Porte Petit Candaudap (P7K9-WD2, cita Registro Civil DF)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/P7K9-WD2/celestino-pedro-porte-petit-candaudap-1911-2002",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — Adalberto Jorge Porte-Petit Troubel",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+troubel&p=adalberto+jorge",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Sergio García Ramírez — Un ilustre penalista: Celestino Porte Petit (IIJ-UNAM, 2000/2002)",
+          "url_or_citation": "https://archivos.juridicas.unam.mx/www/bjv/libros/2/756/54.pdf",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_012",
+      "full_name": "María Isabel de las Nieves Moreno",
+      "given_names": "María Isabel de las Nieves",
+      "surname_paternal": "Moreno",
+      "surname_maternal": "",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Esposa de Celestino Pedro Porte-Petit Candaudap (rama principal Porte-Petit)",
+      "lineage_tags": ["moreno", "porte-petit", "veracruz", "cdmx", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_011"],
+      "bio_notes": "Citada como 'María Isabel de las Nieves Moreno' (en snippet de Sanchiz, casada con Pedro Celestino Porte-Petit Candaudap) y como 'Isabel Moreno Porte Petit' (fallecida) en FamilySearch P7K9-WD2. Su segundo apellido materno no aparece en fuentes públicas consultadas.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch — Celestino Pedro Porte Petit Candaudap (P7K9-WD2)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/P7K9-WD2/celestino-pedro-porte-petit-candaudap-1911-2002",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — índice 'Pedro' (registro de Pedro Celestino Porte-Petit Candaudap)",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&iz=20759&m=P&v=pierre",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_013",
+      "full_name": "Delfina Porte-Petit Candaudap",
+      "given_names": "Delfina",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Candaudap",
+      "sex": "F",
+      "birth_date": "1901",
+      "birth_place": "Córdoba, Veracruz, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Hermana de Celestino Pedro Porte-Petit Candaudap (colateral)",
+      "lineage_tags": ["porte-petit", "candaudap", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_021",
+      "mother_ref": "PP_022",
+      "spouse_refs": [],
+      "bio_notes": "Hija mayor registrada en FamilySearch (1901–fallecida). El matrimonio de sus padres ocurrió el 24 ago 1900 en Córdoba, Veracruz, lo que hace plenamente coherente su nacimiento en 1901.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch — Celestino Pedro Porte Petit Candaudap (P7K9-WD2)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/P7K9-WD2/celestino-pedro-porte-petit-candaudap-1911-2002",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_014",
+      "full_name": "Elvira Porte-Petit Candaudap",
+      "given_names": "Elvira",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Candaudap",
+      "sex": "F",
+      "birth_date": "1908",
+      "birth_place": "Veracruz, México",
+      "death_date": "1970",
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Hermana de Celestino Pedro Porte-Petit Candaudap (colateral)",
+      "lineage_tags": ["porte-petit", "candaudap", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_021",
+      "mother_ref": "PP_022",
+      "spouse_refs": [],
+      "bio_notes": "Discrepancia en año de nacimiento: Sanchiz (IIH-UNAM) registra 1908–1970; FamilySearch P7K9-WD2 registra 1902–1970. Nótese que Sanchiz también sitúa a Josefina Clara en 1908 (posibles gemelas o error de transcripción en uno de los años).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — Adalberto Jorge Porte-Petit Troubel",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+troubel&p=adalberto+jorge",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch — Celestino Pedro Porte Petit Candaudap (P7K9-WD2)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/P7K9-WD2/celestino-pedro-porte-petit-candaudap-1911-2002",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_015",
+      "full_name": "Josefina Clara Porte-Petit Candaudap",
+      "given_names": "Josefina Clara",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Candaudap",
+      "sex": "F",
+      "birth_date": "1908",
+      "birth_place": "Veracruz, México",
+      "death_date": "1979",
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Hermana de Celestino Pedro Porte-Petit Candaudap (colateral)",
+      "lineage_tags": ["porte-petit", "candaudap", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_021",
+      "mother_ref": "PP_022",
+      "spouse_refs": [],
+      "bio_notes": "Hermana de Celestino Pedro Porte-Petit Candaudap; registrada en Sanchiz (1908–1979) y en FamilySearch P7K9-WD2 (sin fechas).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — Adalberto Jorge Porte-Petit Troubel",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+troubel&p=adalberto+jorge",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch — Celestino Pedro Porte Petit Candaudap (P7K9-WD2)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/P7K9-WD2/celestino-pedro-porte-petit-candaudap-1911-2002",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_016",
+      "full_name": "Jorge Mateo Cuesta Porte-Petit",
+      "given_names": "Jorge Mateo",
+      "surname_paternal": "Cuesta",
+      "surname_maternal": "Porte-Petit",
+      "sex": "M",
+      "birth_date": "1903-09-21",
+      "birth_place": "Córdoba, Veracruz, México",
+      "death_date": "1942-08-13",
+      "death_place": "Tlalpan, Ciudad de México, México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Primo hermano de Celestino Porte-Petit Candaudap (colateral ilustre de la familia Porte-Petit)",
+      "lineage_tags": ["porte-petit", "cuesta", "veracruz", "literatura", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_025",
+      "mother_ref": "PP_024",
+      "spouse_refs": ["Guadalupe Marín"],
+      "bio_notes": "Poeta, ensayista y químico mexicano, figura clave del grupo 'Los Contemporáneos' y autor de 'Canto a un dios mineral'. Bautizado el 1 dic 1903 en la parroquia La Purísima de Córdoba, Veracruz. Casó en 1928 con Guadalupe Marín (exesposa de Diego Rivera), con quien tuvo un hijo, Antonio Cuesta (n. 13 mar 1930). Falleció en el Hospital Psiquiátrico de Tlalpan (sanatorio del Dr. Lavista).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Luis Mario Schneider — Ecos de sangre: cartas familiares inéditas de Jorge Cuesta (Literatura Mexicana, X.1-2, pp. 335–354)",
+          "url_or_citation": "https://dialnet.unirioja.es/descarga/articulo/9494675.pdf",
+          "type": "academic_book"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Wikipedia (FR) — Cardesse (cita a Jorge Mateo Cuesta Porte-Petit)",
+          "url_or_citation": "https://fr.wikipedia.org/wiki/Cardesse",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_017",
+      "full_name": "Néstor Cuesta Porte-Petit",
+      "given_names": "Néstor",
+      "surname_paternal": "Cuesta",
+      "surname_maternal": "Porte-Petit",
+      "sex": "M",
+      "birth_date": "1905",
+      "birth_place": "Córdoba, Veracruz, México",
+      "death_date": "2002",
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Hermano de Jorge Cuesta Porte-Petit; primo hermano de Celestino Porte-Petit Candaudap (colateral)",
+      "lineage_tags": ["cuesta", "porte-petit", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_025",
+      "mother_ref": "PP_024",
+      "spouse_refs": [],
+      "bio_notes": "Hijo de Néstor Cuesta Ruiz y Natalia Porte-Petit Troubel, listado en FamilySearch 2H23-JLN.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch — Nestor Cuesta Ruíz (2H23-JLN)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/2H23-JLN/nestor-cuesta-ru%C3%ADz-1872-1963",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_018",
+      "full_name": "Natalia Virginia Cuesta Porte-Petit",
+      "given_names": "Natalia Virginia",
+      "surname_paternal": "Cuesta",
+      "surname_maternal": "Porte-Petit",
+      "sex": "F",
+      "birth_date": "1914",
+      "birth_place": "Córdoba, Veracruz, México",
+      "death_date": "1984",
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Hermana de Jorge Cuesta Porte-Petit; prima hermana de Celestino Porte-Petit Candaudap (colateral)",
+      "lineage_tags": ["cuesta", "porte-petit", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_025",
+      "mother_ref": "PP_024",
+      "spouse_refs": [],
+      "bio_notes": "Registrada en registros parroquiales de Veracruz (FamilySearch 2H23-JLN). En 1973 visitó Cardesse (Béarn, Francia) para reencontrar las raíces de su abuelo Jean Porte-Petit junto con su hija Lourdes ('Cucú') y nieta Lourdes ('Cuquis'), según Emigration64. Discrepancia menor: Sanchiz muestra una Cuesta Porte Petit de 1912 (posible fecha alternativa o hermana mayor homónima). Sus hermanos adicionales en FS son Víctor (n. 1907), Gustavo (n. 1911) y Juan Gustavo (1917–1994); La Jornada menciona 7 hijos en total.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch — Nestor Cuesta Ruíz (2H23-JLN, cita registros parroquiales Veracruz)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/2H23-JLN/nestor-cuesta-ru%C3%ADz-1872-1963",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_019",
+      "full_name": "[Nombre no visible en snippet] Porte-Petit Rul",
+      "given_names": "",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Rul",
+      "sex": "M",
+      "birth_date": "1915",
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Primo hermano de Celestino Porte-Petit Candaudap (rama Ernesto Porte-Petit Troubel y Trinidad Rul Chacón)",
+      "lineage_tags": ["porte-petit", "rul", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_027",
+      "mother_ref": "PP_028",
+      "spouse_refs": ["Guadalupe Fernández Bandín"],
+      "bio_notes": "Hijo de Ernesto Porte-Petit Troubel y Trinidad Rul Chacón (n. 1915); aparece en índice de Sanchiz (IIH-UNAM) con el nombre de pila truncado en el resultado de búsqueda. Casado en 1939 con Guadalupe Fernández Bandín (según snippet previo de Sanchiz).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — índice 'Ernesto' (Porte-Petit Rul 1915)",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&m=P&v=ernesto",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_020",
+      "full_name": "Pedro Raymundo Candaudap Díaz",
+      "given_names": "Pedro Raymundo",
+      "surname_paternal": "Candaudap",
+      "surname_maternal": "Díaz",
+      "sex": "M",
+      "birth_date": "1922",
+      "birth_place": "Veracruz, México",
+      "death_date": "1990-04-12",
+      "death_place": "Cuauhtémoc, Ciudad de México, México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Primo hermano de Celestino Porte-Petit Candaudap por línea materna Candaudap Batiza (colateral)",
+      "lineage_tags": ["candaudap", "diaz", "veracruz", "cdmx", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_023",
+      "mother_ref": "Jovita Díaz",
+      "spouse_refs": ["Gloria Flores Curiel"],
+      "bio_notes": "Vivió en Córdoba, Veracruz en 1930; cruzó por El Paso, Texas en 1947; casó con Gloria Flores Curiel (1924–2000). Hermana: Estela Candaudap Díaz. Hija fallecida en infancia: María del Socorro Candaudap Flores (1943–1943). Nota de auditoría: FamilySearch L2XH-RZF registra la edad de su madre Jovita Díaz como 14 años en 1922 (posible edad aproximada).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch — Pedro Raymundo Candaudap Díaz (L2XH-RZF)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/L2XH-RZF/pedro-raymundo-candaudap-d%C3%ADaz-1922-1990",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_021",
+      "full_name": "Georges Adalberto Porte-Petit Troubel",
+      "given_names": "Georges Adalberto",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Troubel",
+      "sex": "M",
+      "birth_date": "1871",
+      "birth_place": "Veracruz, México",
+      "death_date": "1949-01-26",
+      "death_place": "Ciudad de México, México",
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Padre de Celestino Porte-Petit Candaudap (tronco veracruzano de la familia Porte-Petit)",
+      "lineage_tags": ["porte-petit", "troubel", "veracruz", "cdmx", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_030",
+      "mother_ref": "PP_031",
+      "spouse_refs": ["PP_022"],
+      "bio_notes": "Llamado indistintamente 'Georges Adalberto' (genitree, FamilySearch), 'Adalberto Jorge' (Sanchiz) y 'Jorge Adalberto' (emigration64, lista del viaje a Cardesse en 1881). Casado el 24 ago 1900 en Córdoba, Veracruz, con Josefina Candaudap Batiza (acta citada por Sanchiz en Ancestry.mx, col. 60435/005047930_00348/4537510). Tuvo 4 hijos públicos (Delfina, Elvira, Josefina Clara y Pedro Celestino; Sanchiz lista además 3 entradas marcadas como 'Persona privada').",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — Adalberto Jorge Porte-Petit Troubel (cita acta matrimonio 24 ago 1900 Córdoba)",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+troubel&p=adalberto+jorge",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (árbol genitree) — PORTE-PETIT TROUBEL Georges Adalberto",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?categories_1%5Barbres%5D=arbres&categories_2%5Barbres%23utilisateur%5D=arbres%23utilisateur&go=1&nom=PORTE+PETIT+TROUBEL&sourcename%5B0%5D=genitree",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch — Celestino Pedro Porte Petit Candaudap (P7K9-WD2)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/P7K9-WD2/celestino-pedro-porte-petit-candaudap-1911-2002",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_022",
+      "full_name": "Josefina Candaudap Batiza",
+      "given_names": "Josefina",
+      "surname_paternal": "Candaudap",
+      "surname_maternal": "Batiza",
+      "sex": "F",
+      "birth_date": "1876",
+      "birth_place": "Veracruz, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Esposa de Georges Adalberto Porte-Petit Troubel; madre de Celestino Porte-Petit Candaudap",
+      "lineage_tags": ["candaudap", "batiza", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_034",
+      "mother_ref": "PP_035",
+      "spouse_refs": ["PP_021"],
+      "bio_notes": "Casada el 24 ago 1900 en Córdoba, Veracruz, con Adalberto Jorge Porte-Petit Troubel. Discrepancia menor en año de nacimiento: Sanchiz da 1876; FamilySearch da 1874 (37 años en 1911). El árbol 'genitree' en Geneanet la lista erróneamente como 'CANDAUDAP PORTE-PETIT Josefina' (confusión de apellido de casada con materno); tanto Sanchiz (con cita de acta 1900) como FamilySearch confirman que su apellido materno es Batiza.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — Adalberto Jorge Porte-Petit Troubel",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+troubel&p=adalberto+jorge",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch — Celestino Pedro Porte Petit Candaudap (P7K9-WD2)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/P7K9-WD2/celestino-pedro-porte-petit-candaudap-1911-2002",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_023",
+      "full_name": "José Pedro Lucas Candaudap Batiza",
+      "given_names": "José Pedro Lucas",
+      "surname_paternal": "Candaudap",
+      "surname_maternal": "Batiza",
+      "sex": "M",
+      "birth_date": "1888",
+      "birth_place": "Veracruz, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Hermano de Josefina Candaudap Batiza (colateral Candaudap Batiza)",
+      "lineage_tags": ["candaudap", "batiza", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_034",
+      "mother_ref": "PP_035",
+      "spouse_refs": ["Jovita Díaz"],
+      "bio_notes": "Estimación de nacimiento ~1888 a partir de FamilySearch L2XH-RZF (tenía 34 años al nacer Pedro Raymundo en 1922). Comparte el raro binomio 'Candaudap Batiza' y la ciudad de Córdoba, Veracruz, con Josefina Candaudap Batiza, por lo que se asume hermano bajo confianza 'probable'.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch — Pedro Raymundo Candaudap Díaz (L2XH-RZF)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/L2XH-RZF/pedro-raymundo-candaudap-d%C3%ADaz-1922-1990",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_024",
+      "full_name": "Natalia Rafaela Leonarda Porte-Petit Troubel",
+      "given_names": "Natalia Rafaela Leonarda",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Troubel",
+      "sex": "F",
+      "birth_date": "1876-07",
+      "birth_place": "Minatitlán / Coatzacoalcos, Veracruz, México",
+      "death_date": "1940",
+      "death_place": "Córdoba, Veracruz, México",
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Hermana de Georges Adalberto Porte-Petit Troubel; madre del poeta Jorge Cuesta (colateral)",
+      "lineage_tags": ["porte-petit", "troubel", "cuesta", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_030",
+      "mother_ref": "PP_031",
+      "spouse_refs": ["PP_025"],
+      "bio_notes": "Hija de Jean Porte-Petit Casaurang y Filomena Troubel. En carta de su padre (1876) aparece recién nacida ('11 jours', sexta o séptima criatura del matrimonio, tercera sobreviviente). Lugar de nacimiento: Minatitlán (genitree), Coatzacoalcos (Schneider 1991) o puerto de Veracruz (EcuRed) — ciudades portuarias contiguas del Istmo de Veracruz. Viajó a Francia (Cardesse/Oloron) en 1881 con sus padres y hermanos. Casó en Córdoba con Néstor Cuesta Ruiz; tuvo 6–7 hijos, entre ellos Jorge Mateo Cuesta Porte-Petit (1903–1942).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (árbol genitree) — PORTE-PETIT TROUBEL Natalia Rafaela Leonarda",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?categories_1%5Barbres%5D=arbres&categories_2%5Barbres%23utilisateur%5D=arbres%23utilisateur&go=1&nom=PORTE+PETIT+TROUBEL&sourcename%5B0%5D=genitree",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch — Nestor Cuesta Ruíz (2H23-JLN)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/2H23-JLN/nestor-cuesta-ru%C3%ADz-1872-1963",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Luis Mario Schneider — Ecos de sangre (Dialnet, p. 336)",
+          "url_or_citation": "https://dialnet.unirioja.es/descarga/articulo/9494675.pdf",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_025",
+      "full_name": "Néstor Cuesta Ruiz",
+      "given_names": "Néstor",
+      "surname_paternal": "Cuesta",
+      "surname_maternal": "Ruiz",
+      "sex": "M",
+      "birth_date": "1872",
+      "birth_place": "Tlalixcoyan, Veracruz, México",
+      "death_date": "1963",
+      "death_place": "Ciudad de México, México",
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Cuñado de Georges Adalberto Porte-Petit Troubel; padre de Jorge Cuesta (colateral)",
+      "lineage_tags": ["cuesta", "ruiz", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_036",
+      "mother_ref": "PP_037",
+      "spouse_refs": ["PP_024"],
+      "bio_notes": "Hacendado cultivador de caña de azúcar, naranja y café en Córdoba, Veracruz ('descendiente de españoles', según Schneider 1991). Censado en México en 1930. Nota de auditoría: FamilySearch 2H23-JLN trae una fecha errónea para la madre Cornelia Ruiz Portugal (mostraba edad '-7'), por lo que su nacimiento se omite.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch — Nestor Cuesta Ruíz (2H23-JLN)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/2H23-JLN/nestor-cuesta-ru%C3%ADz-1872-1963",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Luis Mario Schneider — Ecos de sangre (Dialnet, p. 336)",
+          "url_or_citation": "https://dialnet.unirioja.es/descarga/articulo/9494675.pdf",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_026",
+      "full_name": "Miguel Bernardo Porte-Petit Troubel",
+      "given_names": "Miguel Bernardo",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Troubel",
+      "sex": "M",
+      "birth_date": "1876",
+      "birth_place": "Veracruz, México",
+      "death_date": "1946-09-15",
+      "death_place": "Ciudad de México, México",
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Hermano de Georges Adalberto Porte-Petit Troubel (colateral)",
+      "lineage_tags": ["porte-petit", "troubel", "veracruz", "cdmx", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_030",
+      "mother_ref": "PP_031",
+      "spouse_refs": ["Luz Vargas Vega"],
+      "bio_notes": "Empleado; casado el 24 ene 1900 con Luz Vargas Vega (árbol genitree). Viajó a Francia (Cardesse/Oloron) en 1881 con sus padres y hermanos (emigration64.org). Nótese que su año de nacimiento (1876 en genitree) coincide con el de Natalia; podría tratarse de fecha aproximada o gemelos (requiere acta).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (árbol genitree) — PORTE-PETIT TROUBEL Miguel Bernardo",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?categories_1%5Barbres%5D=arbres&categories_2%5Barbres%23utilisateur%5D=arbres%23utilisateur&go=1&nom=PORTE+PETIT+TROUBEL&sourcename%5B0%5D=genitree",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_027",
+      "full_name": "Ernesto Porte-Petit Troubel",
+      "given_names": "Ernesto",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Troubel",
+      "sex": "M",
+      "birth_date": "1878",
+      "birth_place": "Veracruz, México",
+      "death_date": "1941",
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Hermano de Georges Adalberto Porte-Petit Troubel (colateral)",
+      "lineage_tags": ["porte-petit", "troubel", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_030",
+      "mother_ref": "PP_031",
+      "spouse_refs": ["PP_028"],
+      "bio_notes": "Nació en 1878 (Sanchiz; además viajó a Cardesse en 1881 junto a sus 4 hermanos según emigration64.org, lo cual refuta el año '1888' de genitree —probable error tipográfico de 1878). Murió en 1941. Su hijo dejó escritos sobre el viaje familiar a Francia de 1881. Casado con Trinidad Rul Chacón (2 hijos según genitree).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — índice 'Ernesto' y ficha de Jean Porte-Petit Casaurang",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+casaurang&p=jean",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (árbol genitree) — PORTE-PETIT TROUBEL Ernesto",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?categories_1%5Barbres%5D=arbres&categories_2%5Barbres%23utilisateur%5D=arbres%23utilisateur&go=1&nom=PORTE+PETIT+TROUBEL&sourcename%5B0%5D=genitree",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_028",
+      "full_name": "Trinidad Rul Chacón",
+      "given_names": "Trinidad",
+      "surname_paternal": "Rul",
+      "surname_maternal": "Chacón",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Cuñada de Georges Adalberto Porte-Petit Troubel (colateral)",
+      "lineage_tags": ["rul", "chacon", "porte-petit", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_027"],
+      "bio_notes": "Esposa de Ernesto Porte-Petit Troubel (1878–1941), madre de [?] Porte-Petit Rul (n. 1915) y otro hijo (genitree). Nombre completo confirmado en índice 'Ernesto' de Sanchiz (IIH-UNAM).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — índice 'Ernesto'",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&m=P&v=ernesto",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (árbol genitree) — PORTE-PETIT TROUBEL Ernesto",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?categories_1%5Barbres%5D=arbres&categories_2%5Barbres%23utilisateur%5D=arbres%23utilisateur&go=1&nom=PORTE+PETIT+TROUBEL&sourcename%5B0%5D=genitree",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_029",
+      "full_name": "Ricardo Porte-Petit Troubel",
+      "given_names": "Ricardo",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Troubel",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Veracruz, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Hermano de Georges Adalberto Porte-Petit Troubel (colateral)",
+      "lineage_tags": ["porte-petit", "troubel", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_030",
+      "mother_ref": "PP_031",
+      "spouse_refs": ["Rosa López López"],
+      "bio_notes": "Nacido probablemente entre 1872 y 1876 (segundo hijo sobreviviente en la lista del viaje a Cardesse de 1881). Casado con Rosa López López (1 hijo según genitree).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (árbol genitree) — PORTE-PETIT TROUBEL Ricardo",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?categories_1%5Barbres%5D=arbres&categories_2%5Barbres%23utilisateur%5D=arbres%23utilisateur&go=1&nom=PORTE+PETIT+TROUBEL&sourcename%5B0%5D=genitree",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_030",
+      "full_name": "Jean Porte-Petit Casaurang",
+      "given_names": "Jean",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Casaurang",
+      "sex": "M",
+      "birth_date": "1840-05-27",
+      "birth_place": "Cardesse, canton d'Oloron, Pyrénées-Atlantiques (Béarn), Francia",
+      "death_date": "1888",
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Inmigrante fundador de la familia Porte-Petit en México (abuelo de Celestino Porte-Petit Candaudap)",
+      "lineage_tags": ["porte-petit", "casaurang", "francia", "bearn", "cardesse", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_038",
+      "mother_ref": "PP_039",
+      "spouse_refs": ["PP_031"],
+      "bio_notes": "Nacido el 27 may 1840 (emigration64) o 26 may 1840 (Sanchiz) en la casa Porte Petit, Cardesse (Béarn). Tercero de tres hijos varones (tras Jean [1836–1858] y Jean Léon [1838]). El 20 oct 1856 (16 años) zarpó de Burdeos hacia Veracruz (54 días de travesía) para trabajar con su tío materno Joseph/'Juan' Casaurang en Minatitlán y Acayucan (maderas preciosas, café, minería). Se unió en 1869 a Filomena Troubel (luego casados); en carta de 1876 refiere 7 hijos nacidos (3 sobrevivientes entonces). En 1881 llevó a su esposa y 5 hijos a Cardesse/Oloron para educarlos en el Lycée de Pau. Tras el nacimiento de Henri Didier Troubel en mayo de 1884 (a quien Jean desconoció judicialmente), regresó a México y murió en 1888 a los 48 años.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — Jean Porte-Petit Casaurang",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+casaurang&p=jean",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012, act. 20 jul 2020)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Casaurang Joseph/Juan (5 may 2017, extractos de 30 cartas 1857–1859)",
+          "url_or_citation": "https://www.emigration64.org/2017/05/casaurang-josephjuan/",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Une émigration béarnaise au Mexique (2 ago 2014)",
+          "url_or_citation": "https://www.emigration64.org/2014/08/une-emigration-bearnaise-au-mexique/",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_031",
+      "full_name": "Filomena Troubel López",
+      "given_names": "Filomena",
+      "surname_paternal": "Troubel",
+      "surname_maternal": "López",
+      "sex": "F",
+      "birth_date": "1850",
+      "birth_place": "Veracruz, México (por confirmar)",
+      "death_date": "1895",
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Esposa de Jean Porte-Petit Casaurang (abuela de Celestino Porte-Petit Candaudap)",
+      "lineage_tags": ["troubel", "trubelle", "lopez", "francia", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_042",
+      "mother_ref": null,
+      "spouse_refs": ["PP_030"],
+      "bio_notes": "Hija de un médico francés establecido en el sur de Veracruz (Minatitlán/Acayucan; apellido escrito Troubel / Troubelle / Trubelle, posiblemente 'Jules' Trubelle) y de madre de apellido López (según genitree: 'TROUBEL LÓPEZ Filomena'). En 1869 inició unión con Jean Porte-Petit Casaurang (a quien llamó 'un ange' en carta de 1876), con quien tuvo al menos 5 hijos sobrevivientes (Georges Adalberto, Ricardo, Natalia, Miguel Bernardo y Ernesto). En mayo de 1884 dio a luz en Francia a Henri Didier Troubel (1884–1921, no reconocido por Jean). Falleció en México en 1895 a los 45 años, registrada civilmente como viuda de Jean Porte-Petit (actualización de 20 jul 2020 en Emigration64).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Emigration64 — Porte-Petit Jean (actualización 20 jul 2020 sobre defunción en México en 1895)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (árbol genitree) — TROUBEL LÓPEZ Filomena",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?categories_1%5Barbres%5D=arbres&categories_2%5Barbres%23utilisateur%5D=arbres%23utilisateur&go=1&nom=PORTE+PETIT+TROUBEL&sourcename%5B0%5D=genitree",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_032",
+      "full_name": "Jean Léon Porte-Petit Casaurang",
+      "given_names": "Jean Léon",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Casaurang",
+      "sex": "M",
+      "birth_date": "1838",
+      "birth_place": "Cardesse, Pyrénées-Atlantiques (Béarn), Francia",
+      "death_date": null,
+      "death_place": "Cardesse, Pyrénées-Atlantiques, Francia",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Hermano de Jean Porte-Petit Casaurang (rama francesa que permaneció en Cardesse; colateral)",
+      "lineage_tags": ["porte-petit", "casaurang", "francia", "bearn", "cardesse", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_038",
+      "mother_ref": "PP_039",
+      "spouse_refs": ["Marie Guilhem-Bouhaben"],
+      "bio_notes": "Segundo hijo de Joseph Porte dit Petit y Claire Casaurang. Tras fallecer su hermano mayor Jean (1836–1858), heredó la casa Porte-Petit (que funcionó como granja y posada en Cardesse). Casó en 1867 a los 28 años con Marie Guilhem-Bouhaben, de Cardesse. De él descienden las ramas francesas actuales Porte-Petit y Cassabé (Burdeos/Cardesse/Monein). El hermano mayor Jean (1836–1858) falleció a los 20–22 años sin descendencia documentada.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012 y comentarios de descendientes Cassabé y Michel Porte-Petit)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_033",
+      "full_name": "Jean Porte-Petit Casaurang (mayor)",
+      "given_names": "Jean",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Casaurang",
+      "sex": "M",
+      "birth_date": "1836",
+      "birth_place": "Cardesse, Pyrénées-Atlantiques (Béarn), Francia",
+      "death_date": "1858",
+      "death_place": "Cardesse, Pyrénées-Atlantiques, Francia",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Hermano mayor de Jean Porte-Petit Casaurang (fallecido joven; colateral)",
+      "lineage_tags": ["porte-petit", "casaurang", "francia", "bearn", "cardesse", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_038",
+      "mother_ref": "PP_039",
+      "spouse_refs": [],
+      "bio_notes": "Hijo primogénito; murió joven en 1858 (Emigration64 señala '20 ans en 1858', lo que sugiere nacimiento hacia 1837/1838 o edad aproximada). Su muerte convirtió a Jean Léon en heredero de la casa Porte-Petit de Cardesse.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_034",
+      "full_name": "Pierre Candaudap Laneglat",
+      "given_names": "Pierre",
+      "surname_paternal": "Candaudap",
+      "surname_maternal": "Laneglat",
+      "sex": "M",
+      "birth_date": "ca. 1840",
+      "birth_place": "Región de Oloron / Béarn, Francia (por confirmar)",
+      "death_date": "1910",
+      "death_place": "Veracruz, México (por confirmar)",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Padre de Josefina Candaudap Batiza; abuelo materno de Celestino Porte-Petit Candaudap",
+      "lineage_tags": ["candaudap", "laneglat", "francia", "bearn", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_043",
+      "mother_ref": "PP_044",
+      "spouse_refs": ["PP_035"],
+      "bio_notes": "Originario de la región de Oloron (emigration64.org cita que emigró a México contemporáneamente a Jean Porte-Petit y ambas familias mantuvieron estrechos lazos). Hijo de Fabien Candaudap y Catherine Laneglat según Sanchiz (IIH-UNAM). Casado con Inés Batiza.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — índice 'Pierre' (Candaudap ca 1840–1910)",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&iz=20759&m=P&v=pierre",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012, menciona a Pierre Candaudap de Oloron)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_035",
+      "full_name": "Inés Batiza",
+      "given_names": "Inés",
+      "surname_paternal": "Batiza",
+      "surname_maternal": "",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Veracruz, México (por confirmar)",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Madre de Josefina Candaudap Batiza; abuela materna de Celestino Porte-Petit Candaudap",
+      "lineage_tags": ["batiza", "candaudap", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_034"],
+      "bio_notes": "Esposa de Pierre Candaudap (ca. 1840–1910) según Sanchiz (IIH-UNAM). No se ha localizado su segundo apellido ni fechas vitales en fuentes públicas abiertas; Batiza es apellido históricamente documentado en Veracruz (cuenca de Tlacotalpan/Córdoba).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — índice 'Pierre' (Candaudap ca 1840–1910, c. Inés Batiza)",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&iz=20759&m=P&v=pierre",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_036",
+      "full_name": "Juan Cuesta Montenegro",
+      "given_names": "Juan",
+      "surname_paternal": "Cuesta",
+      "surname_maternal": "Montenegro",
+      "sex": "M",
+      "birth_date": "1850",
+      "birth_place": "Veracruz, México (por confirmar)",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Consuegro de Jean Porte-Petit Casaurang; abuelo paterno del poeta Jorge Cuesta (colateral)",
+      "lineage_tags": ["cuesta", "montenegro", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_037"],
+      "bio_notes": "Año de nacimiento estimado ~1850 (tenía 22 años al nacer Néstor en 1872 según FamilySearch 2H23-JLN).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch — Nestor Cuesta Ruíz (2H23-JLN)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/2H23-JLN/nestor-cuesta-ru%C3%ADz-1872-1963",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_037",
+      "full_name": "Cornelia Ruiz Portugal",
+      "given_names": "Cornelia",
+      "surname_paternal": "Ruiz",
+      "surname_maternal": "Portugal",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Veracruz, México (por confirmar)",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Consuegra de Jean Porte-Petit Casaurang; abuela paterna del poeta Jorge Cuesta (colateral)",
+      "lineage_tags": ["ruiz", "portugal", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_036"],
+      "bio_notes": "Registrada como madre de Néstor Cuesta Ruiz en FamilySearch 2H23-JLN (el perfil contiene un error de captura en su fecha de nacimiento, arrojando edad '-7' en 1872; se deja birth_date nulo).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch — Nestor Cuesta Ruíz (2H23-JLN)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/2H23-JLN/nestor-cuesta-ru%C3%ADz-1872-1963",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_038",
+      "full_name": "Joseph Porte dit Petit",
+      "given_names": "Joseph",
+      "surname_paternal": "Porte dit Petit",
+      "surname_maternal": "",
+      "sex": "M",
+      "birth_date": "1805",
+      "birth_place": "Cardesse, Pyrénées-Atlantiques (Béarn), Francia",
+      "death_date": "1869",
+      "death_place": "Cardesse, Pyrénées-Atlantiques, Francia",
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Padre de Jean Porte-Petit Casaurang (bisabuelo de Celestino Porte-Petit Candaudap)",
+      "lineage_tags": ["porte-petit", "laborde", "guirault", "francia", "bearn", "cardesse", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_045",
+      "mother_ref": "PP_046",
+      "spouse_refs": ["PP_039"],
+      "bio_notes": "Agricultor ('cultivateur') y posadero/propietario en la casa Porte-Petit de Cardesse. Casó el 13 nov 1834 en la alcaldía (mairie) de Sainte-Marie d'Oloron con Claire Casaurang. Nota crítica de fuentes: el post de Emigration64 de 2017 (Casaurang Joseph/Juan) lo nombra por lapsus 'Pierre Porte-Petit de Cardesse', pero tanto el acta de matrimonio de 1834 resumida en Emigration64 (2012) como Sanchiz (IIH-UNAM) confirman que se llamaba Joseph Porte dit Petit (1805–1869).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — Jean Porte-Petit Casaurang",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+casaurang&p=jean",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (resume acta de matrimonio 13 nov 1834, Ste-Marie d'Oloron)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_039",
+      "full_name": "Claire Casaurang Nouseilles",
+      "given_names": "Claire",
+      "surname_paternal": "Casaurang",
+      "surname_maternal": "Nouseilles",
+      "sex": "F",
+      "birth_date": "1807",
+      "birth_place": "Sainte-Marie d'Oloron, Pyrénées-Atlantiques (Béarn), Francia",
+      "death_date": null,
+      "death_place": "Cardesse, Pyrénées-Atlantiques, Francia (por confirmar)",
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Madre de Jean Porte-Petit Casaurang (bisabuela de Celestino Porte-Petit Candaudap)",
+      "lineage_tags": ["casaurang", "nouseilles", "francia", "bearn", "oloron", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_047",
+      "mother_ref": "PP_048",
+      "spouse_refs": ["PP_038"],
+      "bio_notes": "Ama de casa ('ménagère'), nacida en Sainte-Marie d'Oloron en 1807 (Emigration64, 4ª de los 5 hijos Casaurang-Nouseilles) o 1808 (Sanchiz). Casó el 13 nov 1834 en Sainte-Marie d'Oloron con Joseph Porte dit Petit, radicándose en Cardesse. Hermana de Joseph/'Juan' Casaurang (1810–ca. 1900), tío que recibió a Jean Porte-Petit en Veracruz/Minatitlán.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — Jean Porte-Petit Casaurang",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+casaurang&p=jean",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Casaurang Joseph/Juan (5 may 2017)",
+          "url_or_citation": "https://www.emigration64.org/2017/05/casaurang-josephjuan/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_040",
+      "full_name": "Joseph (\"Juan\") Casaurang Nouseilles",
+      "given_names": "Joseph",
+      "surname_paternal": "Casaurang",
+      "surname_maternal": "Nouseilles",
+      "sex": "M",
+      "birth_date": "1810-03-20",
+      "birth_place": "Sainte-Marie d'Oloron, Pyrénées-Atlantiques (Béarn), Francia",
+      "death_date": "ca. 1900",
+      "death_place": "Coatepec, Veracruz, México",
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Tío materno de Jean Porte-Petit Casaurang; padrino migratorio en México (colateral)",
+      "lineage_tags": ["casaurang", "nouseilles", "francia", "bearn", "oloron", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_047",
+      "mother_ref": "PP_048",
+      "spouse_refs": [],
+      "bio_notes": "Quinto hijo de Jérôme Casaurang y Jeanne Nouseilles-Géré; huérfano de padre a los 2 años. Aparece en el censo de franceses en México de 1849. Empresario de maderas preciosas y haciendas ganaderas en Minatitlán y Acayucan (empleó ~500 obreros y trajo a sus sobrinos Jean Porte-Petit y Jean y Pierre Ferran). Sus bienes fueron confiscados tras la caída de Maximiliano (1867), pero rehizo fortuna y se estableció viudo en Coatepec, Veracruz. Tuvo 5 hijos (4 mujeres). Otros hermanos en Francia: Marie Thérèse (1798, m. 1821 J.-B. Ferran), Jean Baptiste (1803, m. 1833 Anne Mauhourat) y Marie (1805, m. 1829 Joseph Cauhapé-Pennes).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Emigration64 — Casaurang Joseph/Juan (5 may 2017)",
+          "url_or_citation": "https://www.emigration64.org/2017/05/casaurang-josephjuan/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_041",
+      "full_name": "Marie Guilhem-Bouhaben",
+      "given_names": "Marie",
+      "surname_paternal": "Guilhem-Bouhaben",
+      "surname_maternal": "",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Cardesse, Pyrénées-Atlantiques (Béarn), Francia",
+      "death_date": null,
+      "death_place": "Cardesse, Pyrénées-Atlantiques, Francia",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Cuñada de Jean Porte-Petit Casaurang (esposa de Jean Léon Porte-Petit; colateral)",
+      "lineage_tags": ["guilhem-bouhaben", "porte-petit", "francia", "bearn", "cardesse", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_032"],
+      "bio_notes": "Originaria y vecina de Cardesse (apellido autóctono concentrado en Cardesse/Monein: 162 individuos en Geneanet). Casó en 1867 con Jean Léon Porte-Petit Casaurang.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_042",
+      "full_name": "\"Jules\" Troubel (Trubelle)",
+      "given_names": "Jules",
+      "surname_paternal": "Troubel",
+      "surname_maternal": "",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Francia",
+      "death_date": null,
+      "death_place": "Veracruz, México (por confirmar)",
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Suegro de Jean Porte-Petit Casaurang (padre de Filomena Troubel)",
+      "lineage_tags": ["troubel", "trubelle", "francia", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Médico francés establecido en Minatitlán/Veracruz que atendió a la familia Casaurang y a sus empleados (entre ellos al joven Jean Porte-Petit en 1857, según sus cartas citadas en Emigration64). El nombre de pila 'Jules' y la grafía francesa 'Trubelle' provienen del comentario de un descendiente (Gérard Trubelle, 26 abr 2021) en Emigration64; su esposa aparece implícitamente con apellido López en 'genitree' ('TROUBEL LÓPEZ Filomena'). Sin acta civil consultada todavía.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Emigration64 — Porte-Petit Jean (comentario de Gérard Trubelle, 26 abr 2021) y Casaurang Joseph/Juan (5 may 2017)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_043",
+      "full_name": "Fabien Candaudap",
+      "given_names": "Fabien",
+      "surname_paternal": "Candaudap",
+      "surname_maternal": "",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Francia (probablemente Béarn / Pyrénées-Atlantiques)",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Abuelo paterno de Josefina Candaudap Batiza (rama Candaudap)",
+      "lineage_tags": ["candaudap", "francia", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_044"],
+      "bio_notes": "Padre de Pierre Candaudap (ca. 1840–1910), según Sanchiz (IIH-UNAM).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — índice 'Pierre' (Candaudap ca 1840–1910, son of Fabien and Catherine Laneglat)",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&iz=20759&m=P&v=pierre",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_044",
+      "full_name": "Catherine Laneglat",
+      "given_names": "Catherine",
+      "surname_paternal": "Laneglat",
+      "surname_maternal": "",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Francia (probablemente Béarn / Pyrénées-Atlantiques)",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Abuela paterna de Josefina Candaudap Batiza (rama Candaudap)",
+      "lineage_tags": ["laneglat", "candaudap", "francia", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_043"],
+      "bio_notes": "Madre de Pierre Candaudap (ca. 1840–1910), según Sanchiz (IIH-UNAM). Sin registros parroquiales en abierto hallados todavía para confirmar grafía alternativa bearnesa.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — índice 'Pierre' (Candaudap ca 1840–1910, son of Fabien and Catherine Laneglat)",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&iz=20759&m=P&v=pierre",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_045",
+      "full_name": "Jean Laborde dit Porte",
+      "given_names": "Jean",
+      "surname_paternal": "Laborde dit Porte",
+      "surname_maternal": "",
+      "sex": "M",
+      "birth_date": "1767",
+      "birth_place": "Cardesse, Béarn, Francia (por confirmar)",
+      "death_date": null,
+      "death_place": "Cardesse, Pyrénées-Atlantiques, Francia (por confirmar)",
+      "is_living": false,
+      "generation_from_proband": 7,
+      "relationship_to_proband": "Abuelo paterno de Jean Porte-Petit Casaurang (origen del componente 'Porte' del apellido)",
+      "lineage_tags": ["laborde", "porte-petit", "francia", "bearn", "cardesse", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_046"],
+      "bio_notes": "HALLAZGO ONOMÁSTICO CLAVE (Sanchiz, IIH-UNAM): registrado como 'Jean Laborde dit Porte' (n. 1767). Conforme a la tradición bearnesa de 'nom de maison' (uso de 'dit'), su linaje paterno llevaba originalmente el apellido Laborde asociado a la casa Porte; al casar con Hélainne Guirault dite de Petit, el hijo Joseph tomó 'Porte dit Petit', origen del apellido compuesto Porte-Petit / Porte Petit en México. En Emigration64 figura abreviado como 'Jean Porte dit Petit'.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — Jean Porte-Petit Casaurang (abuelos paternos)",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+casaurang&p=jean",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (cita acta de matrimonio de 1834)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_046",
+      "full_name": "Hélainne Guirault ditte de Petit",
+      "given_names": "Hélainne",
+      "surname_paternal": "Guirault",
+      "surname_maternal": "",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Béarn, Francia",
+      "death_date": null,
+      "death_place": "Cardesse, Pyrénées-Atlantiques, Francia (por confirmar)",
+      "is_living": false,
+      "generation_from_proband": 7,
+      "relationship_to_proband": "Abuela paterna de Jean Porte-Petit Casaurang (origen del componente 'Petit' del apellido)",
+      "lineage_tags": ["guirault", "guiraud", "porte-petit", "francia", "bearn", "cardesse", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_045"],
+      "bio_notes": "Grafías en fuentes: 'Hélainne Guirault ditte de Petit' (Sanchiz) y 'Hélène Guiraud' / 'Hélène Guiraut' (Emigration64). Origen del componente 'Petit' en el apellido Porte-Petit. Notable detalle sociohistórico en el acta de matrimonio de su hijo Joseph (13 nov 1834, Ste-Marie d'Oloron): sabía firmar con escritura firme y legible, hecho sumamente raro en mujeres rurales bearnesas de su generación (n. hacia 1770–1785), prueba del buen nivel económico e instruido de la familia.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — Jean Porte-Petit Casaurang (abuelos paternos)",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+casaurang&p=jean",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (acta de matrimonio 13 nov 1834)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_047",
+      "full_name": "Jean Jérôme Casaurang Jeannet",
+      "given_names": "Jean Jérôme",
+      "surname_paternal": "Casaurang",
+      "surname_maternal": "Jeannet",
+      "sex": "M",
+      "birth_date": "1764",
+      "birth_place": "Sainte-Marie d'Oloron, Béarn, Francia",
+      "death_date": "1812",
+      "death_place": "Sainte-Marie d'Oloron, Pyrénées-Atlantiques, Francia",
+      "is_living": false,
+      "generation_from_proband": 7,
+      "relationship_to_proband": "Abuelo materno de Jean Porte-Petit Casaurang (línea Casaurang)",
+      "lineage_tags": ["casaurang", "jeannet", "francia", "bearn", "oloron", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_049",
+      "mother_ref": "PP_050",
+      "spouse_refs": ["PP_048"],
+      "bio_notes": "'Laneficier' (comerciante de lana de oveja) y 'laboureur' en Sainte-Marie d'Oloron; nació hacia 1764 (falleció en 1812 a los 48 años). Casó en 1792 en Sainte-Marie d'Oloron con Jeanne Nouseilles-Géré (en 1791 un hermano de Jérôme había casado con una hermana de Jeanne). Padres de 5 hijos entre 1798 y 1810.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Emigration64 — Casaurang Joseph/Juan (5 may 2017)",
+          "url_or_citation": "https://www.emigration64.org/2017/05/casaurang-josephjuan/",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_048",
+      "full_name": "Jeanne Nouseilles-Géré Loustau",
+      "given_names": "Jeanne",
+      "surname_paternal": "Nouseilles-Géré",
+      "surname_maternal": "Loustau",
+      "sex": "F",
+      "birth_date": "1770",
+      "birth_place": "Moumour, Béarn, Francia",
+      "death_date": "1850",
+      "death_place": "Maison Lalotte, Oloron Sainte-Marie, Pyrénées-Atlantiques, Francia",
+      "is_living": false,
+      "generation_from_proband": 7,
+      "relationship_to_proband": "Abuela materna de Jean Porte-Petit Casaurang (línea Nouseilles-Géré)",
+      "lineage_tags": ["nouseilles", "loustau", "francia", "bearn", "moumour", "oloron", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_051",
+      "mother_ref": "PP_052",
+      "spouse_refs": ["PP_047"],
+      "bio_notes": "Originaria de Moumour; nacida hacia 1770 (murió en 1850 a los 80 años en la casa Lalotte de Oloron Sainte-Marie, donde vivía con su hijo mayor). Viuda en 1812 con cinco hijos de 2 a 14 años.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Emigration64 — Casaurang Joseph/Juan (5 may 2017)",
+          "url_or_citation": "https://www.emigration64.org/2017/05/casaurang-josephjuan/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_049",
+      "full_name": "Laurent Casaurang",
+      "given_names": "Laurent",
+      "surname_paternal": "Casaurang",
+      "surname_maternal": "",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Sainte-Marie d'Oloron, Béarn, Francia (por confirmar)",
+      "death_date": "antes de 1792",
+      "death_place": "Béarn, Francia",
+      "is_living": false,
+      "generation_from_proband": 8,
+      "relationship_to_proband": "Bisabuelo materno de Jean Porte-Petit Casaurang (línea Casaurang, s. XVIII)",
+      "lineage_tags": ["casaurang", "francia", "bearn", "oloron", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_050"],
+      "bio_notes": "Citado como difunto ('feu Laurent Casaurang') en el acta de matrimonio de su hijo Jérôme en 1792 en Sainte-Marie d'Oloron (Emigration64).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Emigration64 — Casaurang Joseph/Juan (5 may 2017)",
+          "url_or_citation": "https://www.emigration64.org/2017/05/casaurang-josephjuan/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_050",
+      "full_name": "Marie Jeannet",
+      "given_names": "Marie",
+      "surname_paternal": "Jeannet",
+      "surname_maternal": "",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Béarn, Francia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 8,
+      "relationship_to_proband": "Bisabuela materna de Jean Porte-Petit Casaurang (línea Casaurang, s. XVIII)",
+      "lineage_tags": ["jeannet", "casaurang", "francia", "bearn", "oloron", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_049"],
+      "bio_notes": "Madre de Jérôme Casaurang, esposa de Laurent Casaurang según el resumen del matrimonio de 1792 en Emigration64.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Emigration64 — Casaurang Joseph/Juan (5 may 2017)",
+          "url_or_citation": "https://www.emigration64.org/2017/05/casaurang-josephjuan/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_051",
+      "full_name": "Bernard Nouseilles",
+      "given_names": "Bernard",
+      "surname_paternal": "Nouseilles",
+      "surname_maternal": "",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Moumour, Béarn, Francia (por confirmar)",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 8,
+      "relationship_to_proband": "Bisabuelo materno de Jean Porte-Petit Casaurang (línea Nouseilles, s. XVIII)",
+      "lineage_tags": ["nouseilles", "francia", "bearn", "moumour", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_052"],
+      "bio_notes": "Padre de Jeanne Nouseilles-Géré (m. 1792). Cuidado con no confundir con el homónimo Bernard Nouseilles hijo de Jacques Nouseilles (1733–1800) en Geneanet 'ladymille' hasta verificar actas (imposible cronológicamente ser padre de Jeanne n. ~1770 si el padre nació en 1733 y además casó con Marie Saint Martin dit Bouchet, no Marie Loustau).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Emigration64 — Casaurang Joseph/Juan (5 may 2017)",
+          "url_or_citation": "https://www.emigration64.org/2017/05/casaurang-josephjuan/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_052",
+      "full_name": "Marie Loustau (Lostal) Laurence",
+      "given_names": "Marie",
+      "surname_paternal": "Loustau",
+      "surname_maternal": "Laurence",
+      "sex": "F",
+      "birth_date": "1738",
+      "birth_place": "Moumour, Béarn, Francia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 8,
+      "relationship_to_proband": "Bisabuela materna de Jean Porte-Petit Casaurang (línea Loustau/Lostal, s. XVIII)",
+      "lineage_tags": ["loustau", "lostal", "laurence", "francia", "bearn", "moumour", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "PP_053",
+      "mother_ref": "PP_054",
+      "spouse_refs": ["PP_051"],
+      "bio_notes": "Nacida en Moumour en 1738 (respuesta de la investigadora Christiane Bidot-Naude en Emigration64, 23 ago 2023). Edad ~32 años al nacer su hija Jeanne (~1770). En Bearn 'Lostal' es forma gascona/bearnesa de 'Loustau'.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Emigration64 — Casaurang Joseph/Juan (comentario de Christiane, autora del artículo, 23 ago 2023)",
+          "url_or_citation": "https://www.emigration64.org/2017/05/casaurang-josephjuan/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_053",
+      "full_name": "Pierre Lostal",
+      "given_names": "Pierre",
+      "surname_paternal": "Lostal",
+      "surname_maternal": "",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Moumour, Béarn, Francia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 9,
+      "relationship_to_proband": "Tatarabuelo de Jean Porte-Petit Casaurang (ancestro más antiguo documentado de la rama Porte-Petit, inicios s. XVIII)",
+      "lineage_tags": ["lostal", "loustau", "francia", "bearn", "moumour", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_054"],
+      "bio_notes": "De Moumour, casado antes de 1718 con Marie Laurence/Lorence de Urdos (respuesta de Christiane Bidot-Naude en Emigration64, 23 ago 2023). Ancestro más antiguo alcanzado en esta rama (matrimonio antes de 1718 → nacido ca. 1690–1698). Requiere consulta directa a los registros parroquiales digitalizados de Pyrénées-Atlantiques (AD64, Moumour / Urdos) para pasar de 'probable' a 'confirmed'.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Emigration64 — Casaurang Joseph/Juan (comentario de Christiane, autora del artículo, 23 ago 2023)",
+          "url_or_citation": "https://www.emigration64.org/2017/05/casaurang-josephjuan/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "PP_054",
+      "full_name": "Marie Laurence (Lorence)",
+      "given_names": "Marie",
+      "surname_paternal": "Laurence",
+      "surname_maternal": "",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Urdos, vallée d'Aspe, Béarn, Francia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 9,
+      "relationship_to_proband": "Tatarabuela de Jean Porte-Petit Casaurang (ancestra más antigua documentada de la rama Porte-Petit, inicios s. XVIII)",
+      "lineage_tags": ["laurence", "lorence", "francia", "bearn", "urdos", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["PP_053"],
+      "bio_notes": "De Urdos (valle de Aspe, Béarn), casada antes de 1718 con Pierre Lostal de Moumour (si nació ~1696–1700, tendría ~38–42 años al nacer Marie en 1738, cronológicamente plausible).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Emigration64 — Casaurang Joseph/Juan (comentario de Christiane, autora del artículo, 23 ago 2023)",
+          "url_or_citation": "https://www.emigration64.org/2017/05/casaurang-josephjuan/",
+          "type": "genealogy_db"
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "BRECHA CRÍTICA (Gen 1 -> Gen 2/3): Confirmar mediante acta civil o nota social de Mérida/CDMX el segundo apellido exacto de Marcela Porte-Petit (esposa de C.P. Javier Eduardo Cámara Menéndez): ¿es Claudia Marcela Porte Petit González (Mérida, Sección Amarilla Xcumpich), Marcela Porte Petit Anduaga (ITAM, CDMX), u otra homónima? Tampoco existe aún documento público que pruebe quiénes son sus padres exactos ni cómo entroncan con Celestino Pedro Porte-Petit Candaudap (1910–2002), Miguel Bernardo, Ernesto o Ricardo Porte-Petit Troubel.",
+    "Relación exacta entre Alejandro Porte Petit González (CDMX, Univ. Marista 1997–2002) y Claudia Marcela Porte Petit González (Mérida, Yucatán), y sus padres (¿hijos de Luis Octavio Porte Petit Moreno, de Adalberto Porte Petit Moreno, o de otra rama?).",
+    "Identidad de los padres de las hermanas Marcela, Verónica y Ana Cecilia Porte Petit Anduaga (CDMX).",
+    "Nombre de pila completo de '[?] Porte-Petit Rul' (n. 1915, hijo de Ernesto Porte-Petit Troubel y Trinidad Rul Chacón, casado en 1939 con Guadalupe Fernández Bandín), truncado en el snippet de Sanchiz.",
+    "Identidad y origen de las 3 entradas 'Persona privada' listadas por Sanchiz entre la descendencia de Adalberto Jorge Porte-Petit Troubel y Josefina Candaudap Batiza (una probablemente corresponde a Delfina Porte Petit Candaudap, n. 1901).",
+    "Comprobación de fechas en actas originales (AD64, Pyrénées-Atlantiques): acta de nacimiento de Jean Porte-Petit (26 vs 27 may 1840, Cardesse), acta de matrimonio de Joseph Porte dit Petit y Claire Casaurang (13 nov 1834, Ste-Marie d'Oloron), actas de bautismo de Jean Laborde dit Porte (1767) y Hélainne Guirault ditte de Petit, y registros parroquiales de Moumour/Urdos para Pierre Lostal y Marie Laurence (antes de 1718).",
+    "Origen exacto en Francia de Fabien Candaudap y Catherine Laneglat (padres de Pierre Candaudap, ca. 1840–1910) y del médico francés 'Jules' Troubel/Trubelle y su esposa de apellido López (padres de Filomena Troubel López, ca. 1850–1895).",
+    "Segundo apellido y ascendencia veracruzana de Inés Batiza (esposa de Pierre Candaudap) y de María Isabel de las Nieves Moreno (esposa de Celestino Pedro Porte-Petit Candaudap)."
+  ]
+}
