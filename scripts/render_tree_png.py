@@ -317,14 +317,14 @@ def main():
             ("Joseph Porte dit Petit (1805–1869) × Claire Casaurang", "Gen 6 · Cardesse & Ste-Marie d'Oloron (AD64)", C_PORTE, "confirmed", False),
             ("Jean Laborde dit Porte (1767) × Hélainne Guirault", "Gen 7–9 · Sistema católico bearnés 'nom de maison' (<1718)", C_PORTE, "confirmed", False),
         ]),
-        ("PILAR 4 · GONZÁLEZ AZUELA (COAHUILA → JALISCO) & SEFARDÍ", C_SEFARDI, [
+        ("PILAR 4 · GONZÁLEZ AZUELA (COAHUILA → JALISCO → NAVARRA)", C_SEFARDI, [
             ("Marcela González Azuela (Gen 2, 1949–fallecida)", "FamilySearch KK1G-SV8 · Hna. de Óscar González Azuela", C_SEFARDI, "confirmed", False),
             ("Dr. Antonio González Cárdenas × Mª Luz Azuela Rivera", "Gen 3 · Coahuila (1908–1977) × Lagos (1911–1998)", C_SEFARDI, "confirmed", False),
-            ("José Ramón González Cárdenas × Josefa Cárdenas Rdz.", "Gen 4 · Coahuila (1873–1958 × 1880–1972) · S. XIX", C_SEFARDI, "confirmed", False),
             ("Dr. Mariano Azuela González × Carmen Rivera Torre", "Gen 4 · Autor de 'Los de abajo' (1873–1952 · Lagos)", C_SEFARDI, "confirmed", False),
-            ("Evaristo Azuela × Paulina González Romo de Vivar", "Gen 5–7 · Lagos · Tello de Orozco · Martín del Campo", C_SEFARDI, "confirmed", False),
-            ("Agustín Tello de Orozco (1661) & Diego Romo de Vivar (1589)", "Gen 8–12 · Nueva Galicia colonial · Toledo → Los Altos", C_SEFARDI, "probable", False),
-            ("Ruta Sefardí: Coahuila/Saltillo · Nueva Galicia · Veracruz", "Cotejo documental AGN Inquisición / Sagrada Mitra / CDIJUM", C_SEFARDI, "hypothesis", True),
+            ("Evaristo Azuela × Paulina González Romo de Vivar", "Gen 5–9 · Lagos · Tello de Orozco · Cristóbal Romo (1710)", C_SEFARDI, "confirmed", False),
+            ("Cap. Diego Romo de Vivar (1589) × Mª Rangel (1602)", "Gen 11–13 · Toledo → Aguascalientes (Ahnentafel continuo)", C_SEFARDI, "confirmed", False),
+            ("Lope Ruiz de Esparza (1569) × Francisca Gabay (1577)", "Gen 12–14 · Pamplona (Navarra) · Triana (Sevilla) · Petronila", C_SEFARDI, "confirmed", False),
+            ("Hipótesis Moctezuma II (Gen 15–18) & Ruta Sefardí", "Petronila de Moctezuma (deb.) | Coahuila/Mitra/CDIJUM", C_SEFARDI, "hypothesis", True),
         ]),
     ]
 

@@ -14,15 +14,15 @@ python3 scripts/validate_tree.py
 ```
 
 - **Código de salida:** `0` (`OK`)
-- **Individuos:** `341`
-- **Familias:** `140`
-- **Fuentes únicas:** `234`
+- **Individuos:** `376`
+- **Familias:** `159`
+- **Fuentes únicas:** `251`
 - **Rango generacional:** `Gen 0 → Gen 45` (`s. VI → s. XXI`)
-- **Ahnentafel conectados:** `45`
+- **Ahnentafel conectados:** `111`
 - **Distribución por nivel de confianza:**
-  - `confirmed`: `159`
-  - `probable`: `170`
-  - `hypothesis`: `12`
+  - `confirmed`: `187`
+  - `probable`: `171`
+  - `hypothesis`: `18`
 - **Errores fatales:** `0`
 - **Advertencias cronológicas menores:** `2`
   - `[WARN] Edad madre >52 (54 años): María de Orozco (1344) -> Catalina Suárez de Figueroa (1398)`

@@ -1069,10 +1069,10 @@
       "relationship_to_proband": "6° abuelo materno",
       "lineage_tags": ["gonzalez_azuela", "romo_de_vivar", "nueva_galicia", "sefaradi"],
       "is_sephardic_ancestry_line": true,
-      "father_ref": null,
-      "mother_ref": null,
+      "father_ref": "GAZ_043",
+      "mother_ref": "GAZ_044",
       "spouse_refs": ["GAZ_037"],
-      "bio_notes": "Descendiente del linaje fundacional Romo de Vivar de Los Altos de Jalisco (Capitán Diego Romo de Vivar Pérez, 1589-1659). Casado en segundas nupcias con Ana María Cenobia Martín del Campo Pérez.",
+      "bio_notes": "Hijo de José Salvador Romo de Vivar Gallardo y María del Carmen Trinidad Aranda Moreno (Sanchiz IIH-UNAM). Casado en segundas nupcias con Ana María Cenobia Martín del Campo Pérez; conecta directamente con el Capitán Diego Romo de Vivar (1589-1659) y los linajes fundadores de Aguascalientes.",
       "confidence": "confirmed",
       "sources": [
         {
@@ -1240,19 +1240,1039 @@
       "death_place": "Santa María del Río Florido, Parral, Nueva Vizcaya",
       "is_living": false,
       "generation_from_proband": 12,
-      "relationship_to_proband": "Patriarca colonial del linaje Romo de Vivar (ancla Gen 12)",
+      "relationship_to_proband": "11° abuelo materno (Capitán Diego Romo de Vivar)",
       "lineage_tags": ["gonzalez_azuela", "romo_de_vivar", "nueva_galicia", "toledo", "sefaradi"],
       "is_sephardic_ancestry_line": true,
-      "father_ref": null,
-      "mother_ref": null,
-      "spouse_refs": [],
-      "bio_notes": "Capitán Diego Romo de Vivar y Pérez (1589-1659), originario de Rielves, Toledo, y casado con María Rangel Peguero (1602-1659). Patriarca del linaje Romo de Vivar de Los Altos de Jalisco y Aguascalientes del que desciende Ignacio Romo de Vivar Aranda (Gen 7). Se registra como ancla generacional probable sin enlaces intermedios inventados.",
-      "confidence": "probable",
+      "father_ref": "GAZ_060",
+      "mother_ref": "GAZ_061",
+      "spouse_refs": ["GAZ_057"],
+      "bio_notes": "Capitán Diego Romo de Vivar y Pérez (1589-1659), originario de Rielves, Toledo, y casado con María Rangel Peguero Ortiz (1602-1659). Patriarca del linaje Romo de Vivar de Los Altos de Jalisco y Aguascalientes, conectado de forma continua con Ignacio Romo de Vivar Aranda (Gen 7) a través de Cristóbal Romo de Vivar Lomelín.",
+      "confidence": "confirmed",
       "sources": [
         {
           "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Diego Romo de Vivar Pérez",
           "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+rangel+peguero&p=diego",
           "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_043",
+      "full_name": "José Salvador Romo de Vivar Gallardo",
+      "given_names": "José Salvador",
+      "surname_paternal": "Romo de Vivar",
+      "surname_maternal": "Gallardo",
+      "sex": "M",
+      "birth_date": "1752",
+      "birth_place": "Encarnación de Díaz / Los Altos de Jalisco, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 8,
+      "relationship_to_proband": "7° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "romo_de_vivar", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_045",
+      "mother_ref": "GAZ_046",
+      "spouse_refs": ["GAZ_044"],
+      "bio_notes": "Padre de Ignacio Romo de Vivar Aranda y de José Ángel Romo de Vivar Aranda (1791).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — José Ángel Romo de Vivar Aranda",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=romo+de+vivar+aranda&p=jose+angel",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_044",
+      "full_name": "María del Carmen Trinidad Aranda Moreno",
+      "given_names": "María del Carmen Trinidad",
+      "surname_paternal": "Aranda",
+      "surname_maternal": "Moreno",
+      "sex": "F",
+      "birth_date": "1761",
+      "birth_place": "Los Altos de Jalisco, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 8,
+      "relationship_to_proband": "7ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "aranda", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_047",
+      "mother_ref": "GAZ_048",
+      "spouse_refs": ["GAZ_043"],
+      "bio_notes": "Hija de José Aranda Martín de Sotomayor y Luisa Bernarda Moreno de Ortega Guerra Valadez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — José Ángel Romo de Vivar Aranda",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=romo+de+vivar+aranda&p=jose+angel",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_045",
+      "full_name": "Cristóbal Romo de Vivar Lomelín",
+      "given_names": "Cristóbal",
+      "surname_paternal": "Romo de Vivar",
+      "surname_maternal": "Lomelín",
+      "sex": "M",
+      "birth_date": "1710-01-02",
+      "birth_place": "Lagos de Moreno, Jalisco, México",
+      "death_date": "1800-04-25",
+      "death_place": "Jalisco, México",
+      "is_living": false,
+      "generation_from_proband": 9,
+      "relationship_to_proband": "8° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "romo_de_vivar", "lomelin", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_049",
+      "mother_ref": "GAZ_050",
+      "spouse_refs": ["GAZ_046"],
+      "bio_notes": "Casado el 1 de marzo de 1734 en San Juan de los Lagos con Nicolasa Gallardo Sánchez de Porras.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Cristóbal Romo de Vivar Lomelín",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+lomelin&p=cristobal",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_046",
+      "full_name": "Nicolasa Gallardo Sánchez de Porras",
+      "given_names": "Nicolasa",
+      "surname_paternal": "Gallardo",
+      "surname_maternal": "Sánchez de Porras",
+      "sex": "F",
+      "birth_date": "1717",
+      "birth_place": "Nueva Galicia",
+      "death_date": "1759",
+      "death_place": "Nueva Galicia",
+      "is_living": false,
+      "generation_from_proband": 9,
+      "relationship_to_proband": "8ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "gallardo", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_045"],
+      "bio_notes": "Casada en 1734 en San Juan de los Lagos con Cristóbal Romo de Vivar Lomelín.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Cristóbal Romo de Vivar Lomelín",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+lomelin&p=cristobal",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_047",
+      "full_name": "José Aranda Martín de Sotomayor",
+      "given_names": "José",
+      "surname_paternal": "Aranda",
+      "surname_maternal": "Martín de Sotomayor",
+      "sex": "M",
+      "birth_date": "1726",
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 9,
+      "relationship_to_proband": "8° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "aranda", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_048"],
+      "bio_notes": "Casado en 1756 con Luisa Bernarda Moreno de Ortega Guerra Valadez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — José Ángel Romo de Vivar Aranda",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=romo+de+vivar+aranda&p=jose+angel",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_048",
+      "full_name": "Luisa Bernarda Moreno de Ortega Guerra Valadez",
+      "given_names": "Luisa Bernarda",
+      "surname_paternal": "Moreno de Ortega",
+      "surname_maternal": "Guerra Valadez",
+      "sex": "F",
+      "birth_date": "1732",
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 9,
+      "relationship_to_proband": "8ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "moreno_de_ortega", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_051",
+      "mother_ref": "GAZ_052",
+      "spouse_refs": ["GAZ_047"],
+      "bio_notes": "Hija de Juan José Moreno de Ortega Alcalá (1705) y Josefa Joaquina Guerra Valadez (1709).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Juan José Moreno de Ortega Alcalá",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&p=juan+jose&n=moreno+de+ortega+alcala",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_049",
+      "full_name": "José Romo de Vivar Ruiz de Esparza",
+      "given_names": "José",
+      "surname_paternal": "Romo de Vivar",
+      "surname_maternal": "Ruiz de Esparza",
+      "sex": "M",
+      "birth_date": "1677",
+      "birth_place": "Aguascalientes, Nueva Galicia",
+      "death_date": "1744",
+      "death_place": "Nueva Galicia",
+      "is_living": false,
+      "generation_from_proband": 10,
+      "relationship_to_proband": "9° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "romo_de_vivar", "ruiz_de_esparza", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_053",
+      "mother_ref": "GAZ_054",
+      "spouse_refs": ["GAZ_050"],
+      "bio_notes": "Hijo del Capitán Pedro Romo de Vivar Rangel-Peguero y Lorenza Ruiz de Esparza (Tiscareño).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Cristóbal Romo de Vivar Lomelín",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+lomelin&p=cristobal",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_050",
+      "full_name": "Matiana Lomelín Pedroza",
+      "given_names": "Matiana",
+      "surname_paternal": "Lomelín",
+      "surname_maternal": "Pedroza",
+      "sex": "F",
+      "birth_date": "1683",
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 10,
+      "relationship_to_proband": "9ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "lomelin", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_055",
+      "mother_ref": "GAZ_056",
+      "spouse_refs": ["GAZ_049"],
+      "bio_notes": "Hija de Nicolás Lomelín Mendoza y Juana Pedrosa Villalobos.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Cristóbal Romo de Vivar Lomelín",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+lomelin&p=cristobal",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_051",
+      "full_name": "Juan José Moreno de Ortega Alcalá",
+      "given_names": "Juan José",
+      "surname_paternal": "Moreno de Ortega",
+      "surname_maternal": "Alcalá",
+      "sex": "M",
+      "birth_date": "1705",
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 10,
+      "relationship_to_proband": "9° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "moreno_de_ortega", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_052"],
+      "bio_notes": "Nacido en 1705; casado con Josefa Joaquina Guerra Valadez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Juan José Moreno de Ortega Alcalá",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&p=juan+jose&n=moreno+de+ortega+alcala",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_052",
+      "full_name": "Josefa Joaquina Guerra Valadez",
+      "given_names": "Josefa Joaquina",
+      "surname_paternal": "Guerra",
+      "surname_maternal": "Valadez",
+      "sex": "F",
+      "birth_date": "1709",
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 10,
+      "relationship_to_proband": "9ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "guerra_valadez", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_051"],
+      "bio_notes": "Nacida en 1709; esposa de Juan José Moreno de Ortega Alcalá.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Juan José Moreno de Ortega Alcalá",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&p=juan+jose&n=moreno+de+ortega+alcala",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_053",
+      "full_name": "Pedro Romo de Vivar Rangel-Peguero",
+      "given_names": "Pedro",
+      "surname_paternal": "Romo de Vivar",
+      "surname_maternal": "Rangel-Peguero",
+      "sex": "M",
+      "birth_date": "1634",
+      "birth_place": "San José del Parral, Chihuahua, Nueva Vizcaya",
+      "death_date": "1691-12-18",
+      "death_place": "Aguascalientes, Nueva Galicia",
+      "is_living": false,
+      "generation_from_proband": 11,
+      "relationship_to_proband": "10° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "romo_de_vivar", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_042",
+      "mother_ref": "GAZ_057",
+      "spouse_refs": ["GAZ_054"],
+      "bio_notes": "Capitán; dueño en Rincón de Romos. Casado el 5 de mayo de 1658 en la Hacienda de los Tiscareños, Aguascalientes, con Lorenza Ruiz de Esparza.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Pedro Romo de Vivar Rangel-Peguero",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+rangel+peguero&p=pedro",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_054",
+      "full_name": "Lorenza Ruiz de Esparza",
+      "given_names": "Lorenza",
+      "surname_paternal": "Ruiz de Esparza",
+      "surname_maternal": "Tiscareño",
+      "sex": "F",
+      "birth_date": "1636-09-26",
+      "birth_place": "Aguascalientes, Nueva Galicia",
+      "death_date": "1692-02-14",
+      "death_place": "Aguascalientes, Nueva Galicia",
+      "is_living": false,
+      "generation_from_proband": 11,
+      "relationship_to_proband": "10ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "ruiz_de_esparza", "tiscareno", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_058",
+      "mother_ref": "GAZ_059",
+      "spouse_refs": ["GAZ_053"],
+      "bio_notes": "Bautizada el 26 de septiembre de 1636 y sepultada el 14 de febrero de 1692 en Aguascalientes; hija de Luis Tiscareño de Molina y Lorenza Ruiz de Esparza (Navarro de Gabay).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "WikiTree / FamilySearch (Bautismo, matrimonio y defunción Aguascalientes) — Lorenza Ruiz de Esparza (1636-1692)",
+          "url_or_citation": "https://www.wikitree.com/wiki/Ruiz_de_Esparza-13",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_055",
+      "full_name": "Nicolás Lomelín Mendoza",
+      "given_names": "Nicolás",
+      "surname_paternal": "Lomelín",
+      "surname_maternal": "Mendoza",
+      "sex": "M",
+      "birth_date": "1656",
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 11,
+      "relationship_to_proband": "10° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "lomelin", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_056"],
+      "bio_notes": "Linaje Lomelín (Lomellini) en Nueva Galicia; casado en 1682 con Juana Pedrosa Villalobos.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Cristóbal Romo de Vivar Lomelín",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+lomelin&p=cristobal",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_056",
+      "full_name": "Juana Pedrosa Villalobos",
+      "given_names": "Juana",
+      "surname_paternal": "Pedrosa",
+      "surname_maternal": "Villalobos",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 11,
+      "relationship_to_proband": "10ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "pedrosa", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_055"],
+      "bio_notes": "Esposa de Nicolás Lomelín Mendoza (m. 1682).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Cristóbal Romo de Vivar Lomelín",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+lomelin&p=cristobal",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_057",
+      "full_name": "María Rangel Peguero Ortiz",
+      "given_names": "María",
+      "surname_paternal": "Rangel Peguero",
+      "surname_maternal": "Ortiz",
+      "sex": "F",
+      "birth_date": "1602",
+      "birth_place": "Zacatecas, Nueva Galicia",
+      "death_date": "1659",
+      "death_place": "Santa María del Río Florido, Parral, Nueva Vizcaya",
+      "is_living": false,
+      "generation_from_proband": 12,
+      "relationship_to_proband": "11ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "rangel_peguero", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_062",
+      "mother_ref": "GAZ_063",
+      "spouse_refs": ["GAZ_042"],
+      "bio_notes": "Hija de Diego Peguero Rangel y Juana Ortiz; esposa del Capitán Diego Romo de Vivar y Pérez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Pedro Romo de Vivar Rangel-Peguero",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+rangel+peguero&p=pedro",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_058",
+      "full_name": "Luis Tiscareño de Molina",
+      "given_names": "Luis",
+      "surname_paternal": "Tiscareño de Molina",
+      "surname_maternal": "Márquez",
+      "sex": "M",
+      "birth_date": "1600",
+      "birth_place": "Triana, Sevilla, Castilla, España",
+      "death_date": "1660-02-20",
+      "death_place": "Aguascalientes, Nueva Galicia",
+      "is_living": false,
+      "generation_from_proband": 12,
+      "relationship_to_proband": "11° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "tiscareno", "sevilla", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_064",
+      "mother_ref": "GAZ_065",
+      "spouse_refs": ["GAZ_059"],
+      "bio_notes": "Natural de Triana, Sevilla; casado el 16 de mayo de 1623 en la Estancia de Morcenique, Aguascalientes, con Lorenza Ruiz de Esparza Navarro de Gabay.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "WikiTree / FamilySearch (Acta de matrimonio 1623 y defunción 1660 Aguascalientes) — Luis Tiscareño de Molina",
+          "url_or_citation": "https://www.wikitree.com/wiki/Tiscare%C3%B1o_de_Molina-1",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_059",
+      "full_name": "Lorenza Ruiz de Esparza Navarro de Gabay",
+      "given_names": "Lorenza",
+      "surname_paternal": "Ruiz de Esparza",
+      "surname_maternal": "Navarro de Gabay",
+      "sex": "F",
+      "birth_date": "1605",
+      "birth_place": "Aguascalientes, Nueva Galicia",
+      "death_date": "1690-06-03",
+      "death_place": "Aguascalientes, Nueva Galicia",
+      "is_living": false,
+      "generation_from_proband": 12,
+      "relationship_to_proband": "11ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "ruiz_de_esparza", "gabay", "moctezuma", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_066",
+      "mother_ref": "GAZ_067",
+      "spouse_refs": ["GAZ_058"],
+      "bio_notes": "Hija legítima de Lope Ruiz de Esparza y Ana Francisca Gabay Navarro de Moctezuma.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Lorenza Ruiz de Esparza Navarro de Gabay",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=ruiz+de+esparza+navarro+de+gabay&p=lorenza",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_060",
+      "full_name": "Diego Romo de Vivar Ponce de León",
+      "given_names": "Diego",
+      "surname_paternal": "Romo de Vivar",
+      "surname_maternal": "Ponce de León",
+      "sex": "M",
+      "birth_date": "1550",
+      "birth_place": "Rielves, Toledo, Castilla, España",
+      "death_date": null,
+      "death_place": "España",
+      "is_living": false,
+      "generation_from_proband": 13,
+      "relationship_to_proband": "12° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "romo_de_vivar", "toledo"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_061"],
+      "bio_notes": "Padre del Capitán Diego Romo de Vivar y Pérez (Rielves, Toledo).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Pedro Romo de Vivar Rangel-Peguero",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+rangel+peguero&p=pedro",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_061",
+      "full_name": "Catalina Pérez de Utiel",
+      "given_names": "Catalina",
+      "surname_paternal": "Pérez",
+      "surname_maternal": "de Utiel",
+      "sex": "F",
+      "birth_date": "1564",
+      "birth_place": "Toledo, Castilla, España",
+      "death_date": null,
+      "death_place": "España",
+      "is_living": false,
+      "generation_from_proband": 13,
+      "relationship_to_proband": "12ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "toledo"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_060"],
+      "bio_notes": "Madre del Capitán Diego Romo de Vivar y Pérez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Pedro Romo de Vivar Rangel-Peguero",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+rangel+peguero&p=pedro",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_062",
+      "full_name": "Diego Peguero Rangel",
+      "given_names": "Diego",
+      "surname_paternal": "Peguero",
+      "surname_maternal": "Rangel",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 13,
+      "relationship_to_proband": "12° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "rangel_peguero", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_063"],
+      "bio_notes": "Padre de María Rangel Peguero Ortiz.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Pedro Romo de Vivar Rangel-Peguero",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+rangel+peguero&p=pedro",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_063",
+      "full_name": "Juana Ortiz",
+      "given_names": "Juana",
+      "surname_paternal": "Ortiz",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 13,
+      "relationship_to_proband": "12ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_062"],
+      "bio_notes": "Madre de María Rangel Peguero Ortiz.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Pedro Romo de Vivar Rangel-Peguero",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+rangel+peguero&p=pedro",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_064",
+      "full_name": "Juan Tiscareño",
+      "given_names": "Juan",
+      "surname_paternal": "Tiscareño",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "1575",
+      "birth_place": "Triana, Sevilla, Castilla, España",
+      "death_date": null,
+      "death_place": "España",
+      "is_living": false,
+      "generation_from_proband": 13,
+      "relationship_to_proband": "12° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "tiscareno", "sevilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_065"],
+      "bio_notes": "Natural de Triana, Sevilla; citado en el acta matrimonial de su hijo Luis Tiscareño de Molina (1623).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "WikiTree / FamilySearch (Acta 1623) — Luis Tiscareño de Molina",
+          "url_or_citation": "https://www.wikitree.com/wiki/Tiscare%C3%B1o_de_Molina-1",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_065",
+      "full_name": "Elvira Márquez",
+      "given_names": "Elvira",
+      "surname_paternal": "Márquez",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": "1577",
+      "birth_place": "Triana, Sevilla, Castilla, España",
+      "death_date": null,
+      "death_place": "España",
+      "is_living": false,
+      "generation_from_proband": 13,
+      "relationship_to_proband": "12ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "tiscareno", "sevilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_064"],
+      "bio_notes": "Natural de Triana, Sevilla; madre de Luis Tiscareño de Molina.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "WikiTree / FamilySearch (Acta 1623) — Luis Tiscareño de Molina",
+          "url_or_citation": "https://www.wikitree.com/wiki/Tiscare%C3%B1o_de_Molina-1",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_066",
+      "full_name": "Lope Ruiz de Esparza Eguinoa",
+      "given_names": "Lope",
+      "surname_paternal": "Ruiz de Esparza",
+      "surname_maternal": "Eguinoa",
+      "sex": "M",
+      "birth_date": "1569",
+      "birth_place": "Pamplona, Navarra, España",
+      "death_date": "1651-08-14",
+      "death_place": "Aguascalientes, Nueva Galicia",
+      "is_living": false,
+      "generation_from_proband": 13,
+      "relationship_to_proband": "12° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "ruiz_de_esparza", "navarra", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_068",
+      "mother_ref": "GAZ_069",
+      "spouse_refs": ["GAZ_067"],
+      "bio_notes": "Hidalgo navarro embarcado a Nueva España en 1593; patriarca del linaje Ruiz de Esparza en Aguascalientes.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Lope Ruiz de Esparza Eguinoa",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=ruiz+de+esparza+eguinoa&p=lope",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_067",
+      "full_name": "Ana Francisca Gabay Navarro de Moctezuma",
+      "given_names": "Ana Francisca",
+      "surname_paternal": "Gabay",
+      "surname_maternal": "Navarro de Moctezuma",
+      "sex": "F",
+      "birth_date": "1577",
+      "birth_place": "México",
+      "death_date": "1652-03-30",
+      "death_place": "Aguascalientes, Nueva Galicia",
+      "is_living": false,
+      "generation_from_proband": 13,
+      "relationship_to_proband": "12ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "gabay", "moctezuma", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_070",
+      "mother_ref": "GAZ_071",
+      "spouse_refs": ["GAZ_066"],
+      "bio_notes": "Sepultada el 30 de marzo de 1652 en Aguascalientes como 'Ana de Gabay, mujer de Lope Ruiz de Esparza'. Hija de Martín Navarro de Gabay y Petronila de Moctezuma.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Martín Gabay",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=gabay&p=martin",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_068",
+      "full_name": "Lope Ruiz de Esparza (Señor de Esparza de Galar)",
+      "given_names": "Lope",
+      "surname_paternal": "Ruiz de Esparza",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "1520",
+      "birth_place": "Pamplona, Navarra, España",
+      "death_date": "1595",
+      "death_place": "Navarra, España",
+      "is_living": false,
+      "generation_from_proband": 14,
+      "relationship_to_proband": "13° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "ruiz_de_esparza", "navarra"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_069"],
+      "bio_notes": "Señor de Esparza de Galar y Zariquiegui en Navarra; padre de Lope Ruiz de Esparza Eguinoa.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch LRS3-71L — Lope Ruiz de Esparza y Díaz",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LRS3-71L/lope-ru%C3%ADz-de-esparza-y-d%C3%ADaz-1569-1651",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_069",
+      "full_name": "Ana Díaz de Eguino",
+      "given_names": "Ana",
+      "surname_paternal": "Díaz",
+      "surname_maternal": "de Eguino",
+      "sex": "F",
+      "birth_date": "1533",
+      "birth_place": "Pamplona, Navarra, España",
+      "death_date": null,
+      "death_place": "Navarra, España",
+      "is_living": false,
+      "generation_from_proband": 14,
+      "relationship_to_proband": "13ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "navarra"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_068"],
+      "bio_notes": "Madre de Lope Ruiz de Esparza Eguinoa.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch LRS3-71L — Ana Díaz de Eguino",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LRS3-71L/lope-ru%C3%ADz-de-esparza-y-d%C3%ADaz-1569-1651",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_070",
+      "full_name": "Martín Navarro de Gabay",
+      "given_names": "Martín",
+      "surname_paternal": "Navarro",
+      "surname_maternal": "de Gabay",
+      "sex": "M",
+      "birth_date": "1550",
+      "birth_place": "Valle de Roncal, Navarra, España",
+      "death_date": null,
+      "death_place": "Nueva Galicia",
+      "is_living": false,
+      "generation_from_proband": 14,
+      "relationship_to_proband": "13° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "gabay", "navarra", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_071"],
+      "bio_notes": "Hidalgo originario del Valle de Roncal, Navarra (Casas de Navarro y Gabadi); esposo de Petronila de Moctezuma.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Martín Gabay",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=gabay&p=martin",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_071",
+      "full_name": "Petronila de Moctezuma",
+      "given_names": "Petronila",
+      "surname_paternal": "Moctezuma",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": "1555",
+      "birth_place": "Nueva España",
+      "death_date": "1628",
+      "death_place": "Nueva Galicia",
+      "is_living": false,
+      "generation_from_proband": 14,
+      "relationship_to_proband": "13ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "moctezuma", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_072",
+      "mother_ref": "GAZ_073",
+      "spouse_refs": ["GAZ_070"],
+      "bio_notes": "Esposa de Martín Navarro de Gabay. Nota historiográfica crítica: las probanzas coloniales de Nueva Galicia (como la de su yerno Lope Ruiz de Esparza) la citan como nieta de Moctezuma II vía Leonor de Valderrama y Moctezuma × Diego Arias de Sotelo; sin embargo, historiadores contemporáneos (Escobar y Olmedo; Reynoso Márquez) señalan ausencia de mención en los testamentos Sotelo/Pedro de Moctezuma, por lo que su enlace ascendente hacia Moctezuma II se mantiene estrictamente como 'hypothesis'.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Petronila Sotelo de Moctezuma",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=gabay&p=martin",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Wikipedia — Petronila de Moctezuma (análisis historiográfico)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Petronila_de_Moctezuma",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_072",
+      "full_name": "Diego Arias de Sotelo",
+      "given_names": "Diego",
+      "surname_paternal": "Arias",
+      "surname_maternal": "de Sotelo",
+      "sex": "M",
+      "birth_date": "1526",
+      "birth_place": "Zamora, Castilla, España",
+      "death_date": "1566-07-07",
+      "death_place": "Nueva España",
+      "is_living": false,
+      "generation_from_proband": 15,
+      "relationship_to_proband": "Posible 14° abuelo materno (hipótesis Sotelo-Moctezuma)",
+      "lineage_tags": ["gonzalez_azuela", "moctezuma", "hipotesis"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_073"],
+      "bio_notes": "Encomendero de Tarímbaro y Ecatepec; casado con Leonor de Valderrama y Moctezuma. Su filiación como padre de Petronila de Moctezuma es una hipótesis historiográfica clásica debatida.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Wikipedia — Petronila de Moctezuma (hipótesis Sotelo)",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Petronila_de_Moctezuma",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_073",
+      "full_name": "Leonor de Valderrama y Moctezuma",
+      "given_names": "Leonor",
+      "surname_paternal": "de Valderrama",
+      "surname_maternal": "y Moctezuma",
+      "sex": "F",
+      "birth_date": "1532",
+      "birth_place": "México, Nueva España",
+      "death_date": "1562",
+      "death_place": "Nueva España",
+      "is_living": false,
+      "generation_from_proband": 15,
+      "relationship_to_proband": "Posible 14ª abuela materna (hipótesis Sotelo-Moctezuma)",
+      "lineage_tags": ["gonzalez_azuela", "moctezuma", "hipotesis"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_074",
+      "mother_ref": "GAZ_075",
+      "spouse_refs": ["GAZ_072"],
+      "bio_notes": "Hija única de Cristóbal de Valderrama y Mariana Leonor Moctezuma; su maternidad respecto a Petronila de Moctezuma se mantiene como hipótesis abierta.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Indigenous Mexico — Moctezuma's Descendants in Aguascalientes",
+          "url_or_citation": "https://www.indigenousmexico.org/articles/moctezumas-descendants-in-aguascalientes",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_074",
+      "full_name": "Cristóbal de Valderrama",
+      "given_names": "Cristóbal",
+      "surname_paternal": "de Valderrama",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Burgos, Castilla, España",
+      "death_date": "1537-11",
+      "death_place": "Nueva España",
+      "is_living": false,
+      "generation_from_proband": 16,
+      "relationship_to_proband": "Posible 15° abuelo materno (vía hipótesis Petronila de Moctezuma)",
+      "lineage_tags": ["gonzalez_azuela", "moctezuma", "hipotesis"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_075"],
+      "bio_notes": "Conquistador originario de Burgos y encomendero de Tarímbaro y Ecatepec; casado en 1531 con Mariana Leonor Moctezuma.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Indigenous Mexico — Moctezuma's Descendants in Aguascalientes",
+          "url_or_citation": "https://www.indigenousmexico.org/articles/moctezumas-descendants-in-aguascalientes",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_075",
+      "full_name": "Mariana Leonor Moctezuma",
+      "given_names": "Mariana Leonor",
+      "surname_paternal": "Moctezuma",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": "1505",
+      "birth_place": "México-Tenochtitlan",
+      "death_date": "1562",
+      "death_place": "Nueva España",
+      "is_living": false,
+      "generation_from_proband": 16,
+      "relationship_to_proband": "Posible 15ª abuela materna (vía hipótesis Petronila de Moctezuma)",
+      "lineage_tags": ["gonzalez_azuela", "moctezuma", "tenochtitlan", "hipotesis"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_076",
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_074"],
+      "bio_notes": "Hija de Moctezuma II Xocoyotzin; enlace sujeto a la hipótesis historiográfica sobre el origen exacto de Petronila de Moctezuma.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Indigenous Mexico — Moctezuma's Descendants in Aguascalientes",
+          "url_or_citation": "https://www.indigenousmexico.org/articles/moctezumas-descendants-in-aguascalientes",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_076",
+      "full_name": "Moctezuma II Xocoyotzin",
+      "given_names": "Moctezuma II Xocoyotzin",
+      "surname_paternal": "Mexica",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "1466",
+      "birth_place": "México-Tenochtitlan",
+      "death_date": "1520-06-29",
+      "death_place": "México-Tenochtitlan",
+      "is_living": false,
+      "generation_from_proband": 17,
+      "relationship_to_proband": "Posible 16° abuelo materno (Huey Tlatoani de Tenochtitlan; vía hipótesis Petronila de Moctezuma)",
+      "lineage_tags": ["gonzalez_azuela", "moctezuma", "tenochtitlan", "hipotesis"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_077",
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Noveno Huey Tlatoani de México-Tenochtitlan (1502-1520). Incluido en la rama materna a través de la tradición documental de Nueva Galicia sobre Petronila de Moctezuma (en nivel 'hypothesis' hasta resolver su filiación primaria).",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Wikipedia — Petronila de Moctezuma",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Petronila_de_Moctezuma",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_077",
+      "full_name": "Axayácatl",
+      "given_names": "Axayácatl",
+      "surname_paternal": "Mexica",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "1450",
+      "birth_place": "México-Tenochtitlan",
+      "death_date": "1481",
+      "death_place": "México-Tenochtitlan",
+      "is_living": false,
+      "generation_from_proband": 18,
+      "relationship_to_proband": "Posible 17° abuelo materno (Huey Tlatoani de Tenochtitlan; vía hipótesis Moctezuma II)",
+      "lineage_tags": ["gonzalez_azuela", "moctezuma", "tenochtitlan", "hipotesis"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Sexto Huey Tlatoani de México-Tenochtitlan (1469-1481), padre de Moctezuma II.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Wikipedia — Petronila de Moctezuma",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Petronila_de_Moctezuma",
+          "type": "academic_book"
         }
       ]
     }
