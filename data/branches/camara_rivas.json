@@ -1,0 +1,865 @@
+{
+  "branch_id": "camara_rivas",
+  "owner_worker": "investigador-paterno",
+  "updated_at": "2026-12-28",
+  "persons": [
+    {
+      "temp_id": "CAM_001",
+      "full_name": "Héctor Humberto Cámara Rivas",
+      "given_names": "Héctor Humberto",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Rivas",
+      "sex": "M",
+      "birth_date": "ca. 1925",
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": "2010-04-04",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Abuelo paterno",
+      "lineage_tags": ["camara", "rivas", "gomez", "encalada"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_007",
+      "mother_ref": "CAM_008",
+      "spouse_refs": ["Berta Noemí Menéndez Navarrete"],
+      "bio_notes": "Abuelo paterno. Segundo de los cinco hijos de Carlos Cámara Gómez y María Isabel Rivas Encalada. Contralor general durante 30 años de Compañía Tipográfica Yucateca (editora de Diario de Yucatán). Casado el 1 de diciembre de 1956 en la Iglesia de Santa Ana, Mérida, con Berta Noemí Menéndez Navarrete. Falleció el 4 de abril de 2010 a los 84 años.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "La muerte de Héctor Humberto Cámara Rivas (Diario de Yucatán, 7 abr 2010, transcrito en Los Menéndez en Yucatán)",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        },
+        {
+          "title": "FamilySearch Ancestors - Carlos Cámara Gómez (LVJQ-CL7)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LVJQ-CL7/carlos-c%C3%A1mara-g%C3%B3mez-1893-1968",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_002",
+      "full_name": "Carlos Cámara Rivas",
+      "given_names": "Carlos",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Rivas",
+      "sex": "M",
+      "birth_date": "1917",
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": "1990",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tío abuelo paterno (hermano de Héctor Humberto Cámara Rivas)",
+      "lineage_tags": ["camara", "rivas"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_007",
+      "mother_ref": "CAM_008",
+      "spouse_refs": ["Olga Luján Gurrutia"],
+      "bio_notes": "Abogado y notario público en Mérida (vocal del Consejo de Notarios de Yucatán en 1971). Primogénito de Carlos Cámara Gómez y María Isabel Rivas Encalada. Casado con Olga ('Olguita') Luján Gurrutia.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "LICENCIADO CARLOS CÁMARA RIVAS Y SU FAMILIA (Mérida de Yucatán)",
+          "url_or_citation": "https://www.meridadeyucatan.com/licenciado-carlos-camara-rivas-y-su-familia/",
+          "type": "press"
+        },
+        {
+          "title": "FamilySearch Ancestors - Carlos Cámara Gómez (LVJQ-CL7)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LVJQ-CL7/carlos-c%C3%A1mara-g%C3%B3mez-1893-1968",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_003",
+      "full_name": "Efraín Cámara Rivas",
+      "given_names": "Efraín",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Rivas",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tío abuelo paterno (hermano de Héctor Humberto Cámara Rivas)",
+      "lineage_tags": ["camara", "rivas"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_007",
+      "mother_ref": "CAM_008",
+      "spouse_refs": [],
+      "bio_notes": "Hijo de Carlos Cámara Gómez y María Isabel Rivas Encalada, registrado en FamilySearch.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors - Carlos Cámara Gómez (LVJQ-CL7)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LVJQ-CL7/carlos-c%C3%A1mara-g%C3%B3mez-1893-1968",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_004",
+      "full_name": "José Wilberth Cámara Rivas",
+      "given_names": "José Wilberth",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Rivas",
+      "sex": "M",
+      "birth_date": "1923",
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": "before 2010",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tío abuelo paterno (hermano de Héctor Humberto Cámara Rivas)",
+      "lineage_tags": ["camara", "rivas"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_007",
+      "mother_ref": "CAM_008",
+      "spouse_refs": ["María Esther Puerto"],
+      "bio_notes": "Hijo de Carlos Cámara Gómez y María Isabel Rivas Encalada. Casado con María Esther Puerto.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors - Carlos Cámara Gómez (LVJQ-CL7)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LVJQ-CL7/carlos-c%C3%A1mara-g%C3%B3mez-1893-1968",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Obituario Héctor Humberto Cámara Rivas (Diario de Yucatán, 7 abr 2010)",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_005",
+      "full_name": "María Teresa Isabel Cámara Rivas",
+      "given_names": "María Teresa Isabel",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Rivas",
+      "sex": "F",
+      "birth_date": "1925",
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": "1991",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tía abuela paterna (hermana de Héctor Humberto Cámara Rivas)",
+      "lineage_tags": ["camara", "rivas"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_007",
+      "mother_ref": "CAM_008",
+      "spouse_refs": ["Mario Arturo López Novelo"],
+      "bio_notes": "Hija de Carlos Cámara Gómez y María Isabel Rivas Encalada. Casada con Mario Arturo López Novelo.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors - Carlos Cámara Gómez (LVJQ-CL7)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LVJQ-CL7/carlos-c%C3%A1mara-g%C3%B3mez-1893-1968",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Obituario Héctor Humberto Cámara Rivas (Diario de Yucatán, 7 abr 2010)",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_006",
+      "full_name": "Fernando Roger Cámara Rivas",
+      "given_names": "Fernando Roger",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Rivas",
+      "sex": "M",
+      "birth_date": "1929",
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tío abuelo paterno (hermano de Héctor Humberto Cámara Rivas)",
+      "lineage_tags": ["camara", "rivas"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_007",
+      "mother_ref": "CAM_008",
+      "spouse_refs": ["Lucy Barragán Tenreiro"],
+      "bio_notes": "Hijo de Carlos Cámara Gómez y María Isabel Rivas Encalada. Casado con Lucy Barragán Tenreiro; residía en la Ciudad de México en 2010.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors - Carlos Cámara Gómez (LVJQ-CL7)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LVJQ-CL7/carlos-c%C3%A1mara-g%C3%B3mez-1893-1968",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Obituario Héctor Humberto Cámara Rivas (Diario de Yucatán, 7 abr 2010)",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_007",
+      "full_name": "Carlos Cámara Gómez",
+      "given_names": "Carlos",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Gómez",
+      "sex": "M",
+      "birth_date": "1893-01-02",
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": "1968-10-03",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Bisabuelo paterno",
+      "lineage_tags": ["camara", "gomez", "avila", "bolio"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_009",
+      "mother_ref": "CAM_010",
+      "spouse_refs": ["CAM_008"],
+      "bio_notes": "Abogado yucateco, pionero del panismo en Yucatán y candidato a senador de la República frente a Ernesto Novelo Torres. Casado el 8 de julio de 1916 en Mérida con María Isabel Rivas Encalada.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors - Carlos Cámara Gómez (LVJQ-CL7)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LVJQ-CL7/carlos-c%C3%A1mara-g%C3%B3mez-1893-1968",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "ALBUM DE FAMILIA: LIC. CARLOS CÁMARA GÓMEZ (Mérida de Yucatán)",
+          "url_or_citation": "https://www.meridadeyucatan.com/album-de-familia-lic-carlos-camara-gomez/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_008",
+      "full_name": "María Isabel Rivas Encalada",
+      "given_names": "María Isabel",
+      "surname_paternal": "Rivas",
+      "surname_maternal": "Encalada",
+      "sex": "F",
+      "birth_date": "1891",
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Bisabuela paterna",
+      "lineage_tags": ["rivas", "encalada", "camara", "gutierrez"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_011",
+      "mother_ref": "CAM_012",
+      "spouse_refs": ["CAM_007"],
+      "bio_notes": "Hija de Porfirio Antonio Rivas Cámara y María Leonor Encalada Gutiérrez. Contrajo matrimonio el 8 de julio de 1916 en Mérida con el abogado Carlos Cámara Gómez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors - Carlos Cámara Gómez (LVJQ-CL7)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LVJQ-CL7/carlos-c%C3%A1mara-g%C3%B3mez-1893-1968",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geni.com - Porfirio Rivas Cámara (hija Isabel Rivas, n. 1891 Mérida)",
+          "url_or_citation": "https://www.geni.com/people/Porfirio-Rivas-C%C3%A1mara/388803175380011581",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch Ancestors - María del Carmen Rivas Encalada (9F96-YPV)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/9F96-YPV/maria-del-carmen-rivas-encalada-1897-1996",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_009",
+      "full_name": "Pablo Cámara Ávila",
+      "given_names": "Pablo",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Ávila",
+      "sex": "M",
+      "birth_date": "1862",
+      "birth_place": "Yucatán, México",
+      "death_date": "1943",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Tatarabuelo paterno",
+      "lineage_tags": ["camara", "avila"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["CAM_010"],
+      "bio_notes": "Padre de Carlos Cámara Gómez (n. 1893 cuando Pablo tenía 30 años) y de al menos otros 12 hijos registrados en FamilySearch (LVJQ-CL7). Puente pendiente del siglo XIX hacia la rama colonial de Juan de la Cámara.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors - Carlos Cámara Gómez (LVJQ-CL7)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LVJQ-CL7/carlos-c%C3%A1mara-g%C3%B3mez-1893-1968",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_010",
+      "full_name": "Leopoldina Gómez Bolio",
+      "given_names": "Leopoldina",
+      "surname_paternal": "Gómez",
+      "surname_maternal": "Bolio",
+      "sex": "F",
+      "birth_date": "1864",
+      "birth_place": "Yucatán, México",
+      "death_date": "1935",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Tatarabuela paterna",
+      "lineage_tags": ["gomez", "bolio"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["CAM_009"],
+      "bio_notes": "Madre de Carlos Cámara Gómez (n. 1893 cuando Leopoldina tenía 30 años). El apellido Bolio sugiere probable entronque con el linaje yucateco-genovés de Santiago Bolio Justiniani (pendiente de acta parroquial).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors - Carlos Cámara Gómez (LVJQ-CL7)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LVJQ-CL7/carlos-c%C3%A1mara-g%C3%B3mez-1893-1968",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_011",
+      "full_name": "Porfirio Antonio Rivas Cámara",
+      "given_names": "Porfirio Antonio",
+      "surname_paternal": "Rivas",
+      "surname_maternal": "Cámara",
+      "sex": "M",
+      "birth_date": "1866",
+      "birth_place": "Yucatán, México",
+      "death_date": "1944",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Tatarabuelo paterno",
+      "lineage_tags": ["rivas", "camara"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_014",
+      "mother_ref": "CAM_015",
+      "spouse_refs": ["CAM_012"],
+      "bio_notes": "Conocido familiarmente como 'Papabuelo'. Hijo de Lorenzo Rivas y Martina Cámara. Casado con María Leonor Encalada Gutiérrez; padre de al menos 13 hijos (entre ellos María Isabel y María del Carmen Rivas Encalada).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geni.com - Porfirio Rivas Cámara (1866–1944)",
+          "url_or_citation": "https://www.geni.com/people/Porfirio-Rivas-C%C3%A1mara/388803175380011581",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch Ancestors - María del Carmen Rivas Encalada (9F96-YPV)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/9F96-YPV/maria-del-carmen-rivas-encalada-1897-1996",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_012",
+      "full_name": "María Leonor Encalada Gutiérrez",
+      "given_names": "María Leonor",
+      "surname_paternal": "Encalada",
+      "surname_maternal": "Gutiérrez",
+      "sex": "F",
+      "birth_date": "ca. 1876",
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Tatarabuela paterna",
+      "lineage_tags": ["encalada", "gutierrez"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["CAM_011"],
+      "bio_notes": "Esposa de Porfirio Antonio Rivas Cámara. Tenía 21 años al nacer su hija María del Carmen el 31 de julio de 1897 en Mérida.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors - María del Carmen Rivas Encalada (9F96-YPV)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/9F96-YPV/maria-del-carmen-rivas-encalada-1897-1996",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geni.com - Porfirio Rivas Cámara (1866–1944)",
+          "url_or_citation": "https://www.geni.com/people/Porfirio-Rivas-C%C3%A1mara/388803175380011581",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_013",
+      "full_name": "María del Carmen Rivas Encalada",
+      "given_names": "María del Carmen",
+      "surname_paternal": "Rivas",
+      "surname_maternal": "Encalada",
+      "sex": "F",
+      "birth_date": "1897-07-31",
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": "1996-04-11",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Tía bisabuela paterna (hermana de María Isabel Rivas Encalada)",
+      "lineage_tags": ["rivas", "encalada"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_011",
+      "mother_ref": "CAM_012",
+      "spouse_refs": ["Delio Félix Eduardo Alonso Novelo"],
+      "bio_notes": "Hermana de María Isabel Rivas Encalada. Casada el 8 de enero de 1916 en Mérida con Delio Félix Eduardo Alonso Novelo (1892–1988); tuvieron 7 hijos (entre ellos Delio Raúl Alonzo Rivas, 1924–2004, casado con Nina Beatriz Cámara Ríos).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch Ancestors - María del Carmen Rivas Encalada (9F96-YPV)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/9F96-YPV/maria-del-carmen-rivas-encalada-1897-1996",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch Ancestors - Delio Raul Alonzo Rivas (9F96-YPX)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/9F96-YPX/raul-alonzo-rivas-1924-2004",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_014",
+      "full_name": "Lorenzo Rivas",
+      "given_names": "Lorenzo",
+      "surname_paternal": "Rivas",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Trastatarabuelo paterno",
+      "lineage_tags": ["rivas"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["CAM_015"],
+      "bio_notes": "Padre de Porfirio Antonio Rivas Cámara.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geni.com - Porfirio Rivas Cámara (1866–1944)",
+          "url_or_citation": "https://www.geni.com/people/Porfirio-Rivas-C%C3%A1mara/388803175380011581",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_015",
+      "full_name": "Martina Cámara",
+      "given_names": "Martina",
+      "surname_paternal": "Cámara",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Trastatarabuela paterna (2ª rama Cámara)",
+      "lineage_tags": ["camara"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["CAM_014"],
+      "bio_notes": "Madre de Porfirio Antonio Rivas Cámara. Representa la segunda entrada del apellido Cámara en la ascendencia paterna.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geni.com - Porfirio Rivas Cámara (1866–1944)",
+          "url_or_citation": "https://www.geni.com/people/Porfirio-Rivas-C%C3%A1mara/388803175380011581",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_016",
+      "full_name": "Antonio Cámara Osorio",
+      "given_names": "Antonio",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Osorio",
+      "sex": "M",
+      "birth_date": "1652-07-19",
+      "birth_place": "Mérida, Yucatán, Nueva España",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 10,
+      "relationship_to_proband": "Antepasado colonial (tronco Cámara-Solís, enlace siglo XIX hipotético)",
+      "lineage_tags": ["camara", "osorio", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_017",
+      "mother_ref": "Ana Osorio Paredes",
+      "spouse_refs": ["María Solís Casanova"],
+      "bio_notes": "Bautizado el 19 de julio de 1652 en Mérida. Casado el 28 de abril de 1688 en el Sagrario de Mérida con María Solís Casanova (n. 1666). Padres de Juan Antonio Cámara Solís (1692, alcalde de Mérida en 1753). El entronque exacto entre los Cámara coloniales del s. XVIII y Pablo Cámara Ávila / Martina Cámara en el s. XIX permanece como hipótesis pendiente de actas.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Antonio Cámara Osorio",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=camara+osorio&p=antonio",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Wikipedia - Familia de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Familia_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_017",
+      "full_name": "Juan Cámara Aldana",
+      "given_names": "Juan",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Aldana",
+      "sex": "M",
+      "birth_date": "1598",
+      "birth_place": "Mérida, Yucatán, Nueva España",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 11,
+      "relationship_to_proband": "Antepasado colonial (hijo de Juan Cámara Sandoval)",
+      "lineage_tags": ["camara", "aldana", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_018",
+      "mother_ref": "María Aldana Santa Cruz",
+      "spouse_refs": ["Ana Osorio Paredes"],
+      "bio_notes": "Nacido en 1598 en Mérida. Casado con Ana Osorio Paredes (n. 1624, hija de Antonio Osorio Palomo y María Chávez Arbieto).",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Juana Cámara Osorio (padres y abuelos)",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&p=juana&n=camara+osorio",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "WikiTree - Juan de la Cámara (abt. 1565)",
+          "url_or_citation": "https://www.wikitree.com/wiki/De_la_C%C3%A1mara-10",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_018",
+      "full_name": "Juan de la Cámara y Sandoval",
+      "given_names": "Juan",
+      "surname_paternal": "de la Cámara",
+      "surname_maternal": "Sandoval",
+      "sex": "M",
+      "birth_date": "1565-05-14",
+      "birth_place": "Mérida, Yucatán, Nueva España",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 12,
+      "relationship_to_proband": "Antepasado colonial (alcalde de Mérida 1609 y 1613)",
+      "lineage_tags": ["camara", "sandoval", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_019",
+      "mother_ref": "CAM_020",
+      "spouse_refs": ["María Aldana Santa Cruz"],
+      "bio_notes": "Bautizado el 14 de mayo de 1565 en el Sagrario de Mérida. Alcalde ordinario de Mérida en 1609 y 1613. Casado con María Aldana Santa Cruz (n. 1574).",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Juan Cámara Sandoval",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=camara+sandoval&p=juan",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "WikiTree - Juan de la Cámara (abt. 1565)",
+          "url_or_citation": "https://www.wikitree.com/wiki/De_la_C%C3%A1mara-10",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_019",
+      "full_name": "Juan de la Cámara",
+      "given_names": "Juan",
+      "surname_paternal": "de la Cámara",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "1525",
+      "birth_place": "Alcalá de Henares, Corona de Castilla, España",
+      "death_date": "1602",
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 13,
+      "relationship_to_proband": "Patriarca conquistador de Yucatán (fundador de Mérida 1542)",
+      "lineage_tags": ["camara", "colonial", "conquistador"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_021",
+      "mother_ref": null,
+      "spouse_refs": ["CAM_020"],
+      "bio_notes": "Juan Juárez (o Gómez Ruiz) de la Cámara. Hidalgo castellano nacido en Alcalá de Henares (1525), llegó a Nueva España en 1539, cofundador de Mérida (1542), alguacil mayor del primer cabildo y alcalde de Mérida en 1565. Casado en 1563 con Francisca de Sandoval y Méndez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Wikipedia - Juan de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Juan_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        },
+        {
+          "title": "Geneanet (elginarcila) - Beatriz de la Cámara y Sandoval",
+          "url_or_citation": "https://gw.geneanet.org/elginarcila?lang=en&n=de+la+camara+y+sandoval&p=beatriz",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_020",
+      "full_name": "Francisca de Sandoval y Méndez de Soto",
+      "given_names": "Francisca",
+      "surname_paternal": "Sandoval",
+      "surname_maternal": "Méndez de Soto",
+      "sex": "F",
+      "birth_date": "ca. 1540",
+      "birth_place": "España / Nueva España",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 13,
+      "relationship_to_proband": "Antepasada colonial (esposa del conquistador Juan de la Cámara)",
+      "lineage_tags": ["sandoval", "mendez", "colonial", "conquistador"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "Gonzalo Méndez de Soto",
+      "mother_ref": "Ana de Sandoval Acosta",
+      "spouse_refs": ["CAM_019"],
+      "bio_notes": "Casada en 1563 con Juan de la Cámara. Hija del conquistador Gonzalo Méndez de Soto y Ana de Sandoval Acosta (en WikiTree aparece la variante Francisco Sandoval × Isabel Acosta de la Vega); sobrina de Hernando de Soto y hermana de Catalina de Sandoval, esposa del gobernador Guillén de las Casas.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Wikipedia - Juan de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Juan_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        },
+        {
+          "title": "Geneanet (elginarcila) - Beatriz de la Cámara y Sandoval",
+          "url_or_citation": "https://gw.geneanet.org/elginarcila?lang=en&n=de+la+camara+y+sandoval&p=beatriz",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_021",
+      "full_name": "Juan de la Cámara (padre)",
+      "given_names": "Juan",
+      "surname_paternal": "de la Cámara",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 1500",
+      "birth_place": "Alcalá de Henares, Corona de Castilla",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 14,
+      "relationship_to_proband": "Antepasado castellano (padre del conquistador Juan de la Cámara)",
+      "lineage_tags": ["camara", "castilla"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_022",
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Padre del conquistador Juan de la Cámara según WikiTree (de la Cámara-10).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree - Juan de la Cámara (abt. 1565) - Ancestors",
+          "url_or_citation": "https://www.wikitree.com/wiki/De_la_C%C3%A1mara-10",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_022",
+      "full_name": "Bernardino de la Cámara",
+      "given_names": "Bernardino",
+      "surname_paternal": "de la Cámara",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 1475",
+      "birth_place": "Corona de Castilla",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 15,
+      "relationship_to_proband": "Antepasado castellano (abuelo del conquistador)",
+      "lineage_tags": ["camara", "castilla", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_023",
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Hijo de Alfonso Ruiz de la Cámara según WikiTree y Valdés Acosta (A través de las centurias).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree - Juan de la Cámara (abt. 1565) - Ancestors",
+          "url_or_citation": "https://www.wikitree.com/wiki/De_la_C%C3%A1mara-10",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Wikipedia - Familia de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Familia_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_023",
+      "full_name": "Alfonso Ruiz de la Cámara",
+      "given_names": "Alfonso",
+      "surname_paternal": "Ruiz de la Cámara",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 1450",
+      "birth_place": "Corona de Castilla",
+      "death_date": "after 1505",
+      "death_place": "Corona de Castilla",
+      "is_living": false,
+      "generation_from_proband": 16,
+      "relationship_to_proband": "Antepasado medieval castellano (Caballero de Espuelas Doradas, 1487)",
+      "lineage_tags": ["camara", "castilla", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_024",
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Tesorero de las cofradías de Castilla y León y de Medina del Campo. Armado Caballero de la Orden de Espuelas Doradas en el Sitio de Málaga (1487) por los Reyes Católicos; sirvió en la Guerra de Granada (1492) y sus armas fueron confirmadas en 1505 por la reina Juana I de Castilla.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Juan de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Juan_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        },
+        {
+          "title": "Wikipedia - Familia de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Familia_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        },
+        {
+          "title": "WikiTree - Juan de la Cámara (abt. 1565) - Ancestors",
+          "url_or_citation": "https://www.wikitree.com/wiki/De_la_C%C3%A1mara-10",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_024",
+      "full_name": "Alfonso Gómez Fernández de la Cámara",
+      "given_names": "Alfonso",
+      "surname_paternal": "Gómez Fernández de la Cámara",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 1420",
+      "birth_place": "Corona de Castilla",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 17,
+      "relationship_to_proband": "Antepasado medieval castellano (secretario de Juan II de Castilla, 1453)",
+      "lineage_tags": ["camara", "castilla", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_025",
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Secretario, real escriba y notario mayor del reino por decreto de Juan II de Castilla el 9 de marzo de 1453 (Valdés Acosta, A través de las centurias).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Familia de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Familia_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_025",
+      "full_name": "Fernando Alonso Gómez Ruiz de la Cámara",
+      "given_names": "Fernando Alonso",
+      "surname_paternal": "Gómez Ruiz de la Cámara",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 1365",
+      "birth_place": "Galicia / Corona de Castilla",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 18,
+      "relationship_to_proband": "Antepasado medieval castellano (mayordomo mayor de Enrique III, 1393)",
+      "lineage_tags": ["camara", "castilla", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "CAM_026",
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Originario de Galicia. En 1393 Enrique III de Castilla le otorgó el título de Señor de la Cámara / mayordomo mayor y concertó su matrimonio con una dama inglesa de la reina Catalina de Lancaster.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Familia de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Familia_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "CAM_026",
+      "full_name": "Gonzalo de la Cámara",
+      "given_names": "Gonzalo",
+      "surname_paternal": "de la Cámara",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": "ca. 1200",
+      "birth_place": "Alcalá de Henares, Reino de Castilla",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 22,
+      "relationship_to_proband": "Tronco medieval fundador de la Casa de la Cámara (Baeza, 1227)",
+      "lineage_tags": ["camara", "castilla", "medieval"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Caballero vecino de Alcalá de Henares ennoblecido en 1227 por el rey Fernando III el Santo por su participación en la defensa y toma de Baeza, recibiendo el escudo de armas (torre sobre roca y dos lobos) documentado en las probanzas de 1581.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Wikipedia - Familia de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Familia_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        },
+        {
+          "title": "Wikipedia - Juan de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Juan_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Cerrar el puente documental del siglo XVIII-XIX (1750–1862) entre la descendencia colonial de Antonio Cámara Osorio (1652) / Juan Antonio Cámara Solís (1692) y Pablo Cámara Ávila (1862–1943) así como Martina Cámara (madre de Porfirio Antonio Rivas Cámara).",
+    "Localizar actas de nacimiento y matrimonio de Pablo Cámara Ávila, Leopoldina Gómez Bolio (posible entronque con el linaje Bolio de Yucatán), Lorenzo Rivas, Martina Cámara y María Leonor Encalada Gutiérrez en los libros parroquiales del Sagrario/Santa Ana de Mérida."
+  ]
+}

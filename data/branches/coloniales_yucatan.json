@@ -1,0 +1,570 @@
+{
+  "branch_id": "coloniales_yucatan",
+  "owner_worker": "investigador-paterno",
+  "updated_at": "2026-12-28",
+  "persons": [
+    {
+      "temp_id": "COL_001",
+      "full_name": "Gonzalo Méndez de Soto",
+      "given_names": "Gonzalo",
+      "surname_paternal": "Méndez",
+      "surname_maternal": "de Soto",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "España",
+      "death_date": null,
+      "death_place": "Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 14,
+      "relationship_to_proband": "Antepasado conquistador colonial (suegro de Juan de la Cámara)",
+      "lineage_tags": ["mendez", "de_soto", "colonial", "conquistador"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["COL_002"],
+      "bio_notes": "Conquistador español, padre de Francisca de Sandoval y Méndez de Soto (esposa de Juan de la Cámara) y de Catalina de Sandoval y Méndez (esposa del gobernador Guillén de las Casas). En WikiTree (De_la_Cámara-10) se registra la variante alternativa 'Francisco Sandoval' como padre de Francisca.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila) - Beatriz de la Cámara y Sandoval",
+          "url_or_citation": "https://gw.geneanet.org/elginarcila?lang=en&n=de+la+camara+y+sandoval&p=beatriz",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Wikipedia - Juan de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Juan_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_002",
+      "full_name": "Ana de Sandoval Acosta",
+      "given_names": "Ana",
+      "surname_paternal": "de Sandoval",
+      "surname_maternal": "Acosta",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "España",
+      "death_date": null,
+      "death_place": "Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 14,
+      "relationship_to_proband": "Antepasada colonial (suegra de Juan de la Cámara)",
+      "lineage_tags": ["sandoval", "acosta", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["COL_001"],
+      "bio_notes": "Madre de Francisca de Sandoval y Méndez de Soto. En WikiTree (De_la_Cámara-10) aparece con la variante Isabel Acosta de la Vega (ca. 1520).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila) - Beatriz de la Cámara y Sandoval",
+          "url_or_citation": "https://gw.geneanet.org/elginarcila?lang=en&n=de+la+camara+y+sandoval&p=beatriz",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (sanchiz) - Juan Cámara Sandoval",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=camara+sandoval&p=juan",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_003",
+      "full_name": "Catalina de Sandoval y Méndez",
+      "given_names": "Catalina",
+      "surname_paternal": "Sandoval",
+      "surname_maternal": "Méndez",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "España / Nueva España",
+      "death_date": null,
+      "death_place": "Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 13,
+      "relationship_to_proband": "Tía colateral colonial (hermana de Francisca de Sandoval y Méndez)",
+      "lineage_tags": ["sandoval", "mendez", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "COL_001",
+      "mother_ref": "COL_002",
+      "spouse_refs": ["Guillén de las Casas"],
+      "bio_notes": "Hermana de Francisca de Sandoval y Méndez. Casada en 1582 (o antes) con Guillén de las Casas, gobernador de Yucatán (1577–1582).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Wikipedia - Juan de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Juan_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        },
+        {
+          "title": "Geneanet (sanchiz) - Juan Cámara Sandoval",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=camara+sandoval&p=juan",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_004",
+      "full_name": "Beatriz de la Cámara y Sandoval",
+      "given_names": "Beatriz",
+      "surname_paternal": "de la Cámara",
+      "surname_maternal": "Sandoval",
+      "sex": "F",
+      "birth_date": "1564-06-08",
+      "birth_place": "Mérida, Yucatán, Nueva España",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 12,
+      "relationship_to_proband": "Tía colateral colonial (hija primogénita de Juan de la Cámara)",
+      "lineage_tags": ["camara", "sandoval", "magana", "pacheco", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "Juan de la Cámara",
+      "mother_ref": "Francisca de Sandoval y Méndez de Soto",
+      "spouse_refs": ["COL_005"],
+      "bio_notes": "Bautizada el 8 de junio de 1564 en Mérida. Casada el 17 de febrero de 1597 en el Sagrario de Mérida con Juan de Dorantes Magaña y Pacheco (n. 1577); tuvieron 11 hijos de apellido Magaña Cámara.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (elginarcila) - Beatriz de la Cámara y Sandoval",
+          "url_or_citation": "https://gw.geneanet.org/elginarcila?lang=en&n=de+la+camara+y+sandoval&p=beatriz",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (sanchiz) - Francisco Magaña Cámara",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=magana+camara&p=francisco",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_005",
+      "full_name": "Juan de Dorantes Magaña y Pacheco",
+      "given_names": "Juan",
+      "surname_paternal": "Dorantes Magaña",
+      "surname_maternal": "Pacheco",
+      "sex": "M",
+      "birth_date": "1577",
+      "birth_place": "Mérida, Yucatán, Nueva España",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 12,
+      "relationship_to_proband": "Cónyuge de Beatriz de la Cámara y Sandoval (entronque Magaña-Pacheco-Dorantes)",
+      "lineage_tags": ["magana", "pacheco", "dorantes", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "Diego Magaña Aldana",
+      "mother_ref": "Mariana Dorantes Pacheco",
+      "spouse_refs": ["COL_004"],
+      "bio_notes": "Hijo de Diego Magaña Aldana y Mariana Dorantes Pacheco (n. ca. 1557). Enlaza el linaje Cámara con los conquistadores Magaña, Pacheco y Andrés Dorantes de Carranza.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Francisco Magaña Cámara",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=magana+camara&p=francisco",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (elginarcila) - Beatriz de la Cámara y Sandoval",
+          "url_or_citation": "https://gw.geneanet.org/elginarcila?lang=en&n=de+la+camara+y+sandoval&p=beatriz",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_006",
+      "full_name": "Mariana de la Cámara y Sandoval",
+      "given_names": "Mariana",
+      "surname_paternal": "de la Cámara",
+      "surname_maternal": "Sandoval",
+      "sex": "F",
+      "birth_date": "1575",
+      "birth_place": "Mérida, Yucatán, Nueva España",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 12,
+      "relationship_to_proband": "Tía colateral colonial (hija de Juan de la Cámara)",
+      "lineage_tags": ["camara", "sandoval", "montejo", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "Juan de la Cámara",
+      "mother_ref": "Francisca de Sandoval y Méndez de Soto",
+      "spouse_refs": ["Francisco de Montejo y Maldonado"],
+      "bio_notes": "Nacida en 1575 en Mérida. Casada en 1593 con Francisco de Montejo y Maldonado, nieto del Adelantado Francisco de Montejo.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Wikipedia - Juan de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Juan_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        },
+        {
+          "title": "Geneanet (sanchiz) - Francisco Magaña Cámara",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=magana+camara&p=francisco",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_007",
+      "full_name": "María Aldana Santa Cruz",
+      "given_names": "María",
+      "surname_paternal": "Aldana",
+      "surname_maternal": "Santa Cruz",
+      "sex": "F",
+      "birth_date": "1574",
+      "birth_place": "Yucatán, Nueva España",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 12,
+      "relationship_to_proband": "Antepasada colonial (esposa de Juan de la Cámara y Sandoval)",
+      "lineage_tags": ["aldana", "santa_cruz", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["Juan de la Cámara y Sandoval"],
+      "bio_notes": "Esposa de Juan de la Cámara y Sandoval (1565–). Madre de Juan, Luis, Ana y Francisca Cámara Aldana.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Juan Cámara Sandoval",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=camara+sandoval&p=juan",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_008",
+      "full_name": "Ana Osorio Paredes",
+      "given_names": "Ana",
+      "surname_paternal": "Osorio",
+      "surname_maternal": "Paredes",
+      "sex": "F",
+      "birth_date": "1624",
+      "birth_place": "Mérida, Yucatán, Nueva España",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 11,
+      "relationship_to_proband": "Antepasada colonial (esposa de Juan Cámara Aldana)",
+      "lineage_tags": ["osorio", "paredes", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "COL_009",
+      "mother_ref": "COL_010",
+      "spouse_refs": ["Juan Cámara Aldana"],
+      "bio_notes": "Nacida en 1624. Esposa de Juan Cámara Aldana (1598–); madre de Juan, María Ignacia, Antonio (1652), María Josefa y Juana Cámara Osorio (1656).",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Juana Cámara Osorio",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&p=juana&n=camara+osorio",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_009",
+      "full_name": "Antonio Osorio Palomo",
+      "given_names": "Antonio",
+      "surname_paternal": "Osorio",
+      "surname_maternal": "Palomo",
+      "sex": "M",
+      "birth_date": "1589",
+      "birth_place": "Yucatán, Nueva España",
+      "death_date": null,
+      "death_place": "Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 12,
+      "relationship_to_proband": "Antepasado colonial (abuelo materno de Antonio Cámara Osorio)",
+      "lineage_tags": ["osorio", "palomo", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["COL_010"],
+      "bio_notes": "Casado en 1620 con María Chávez Arbieto.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Antonio Cámara Osorio",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=camara+osorio&p=antonio",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_010",
+      "full_name": "María Chávez Arbieto",
+      "given_names": "María",
+      "surname_paternal": "Chávez",
+      "surname_maternal": "Arbieto",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Yucatán, Nueva España",
+      "death_date": null,
+      "death_place": "Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 12,
+      "relationship_to_proband": "Antepasada colonial (abuela materna de Antonio Cámara Osorio)",
+      "lineage_tags": ["chavez", "arbieto", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["COL_009"],
+      "bio_notes": "Casada en 1620 con Antonio Osorio Palomo.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Antonio Cámara Osorio",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=camara+osorio&p=antonio",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_011",
+      "full_name": "María Solís Casanova",
+      "given_names": "María",
+      "surname_paternal": "Solís",
+      "surname_maternal": "Casanova",
+      "sex": "F",
+      "birth_date": "1666",
+      "birth_place": "Mérida, Yucatán, Nueva España",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 10,
+      "relationship_to_proband": "Antepasada colonial (esposa de Antonio Cámara Osorio)",
+      "lineage_tags": ["solis", "casanova", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["Antonio Cámara Osorio"],
+      "bio_notes": "Nacida en 1666. Casada el 28 de abril de 1688 en el Sagrario de Mérida con Antonio Cámara Osorio. Enlaza la Casa de la Cámara con los linajes Solís, Arellano, Montejo y Mendoza.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Antonio Cámara Osorio",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=camara+osorio&p=antonio",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Wikipedia - Familia de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Familia_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_012",
+      "full_name": "Juan Antonio Cámara Solís",
+      "given_names": "Juan Antonio",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Solís",
+      "sex": "M",
+      "birth_date": "1692",
+      "birth_place": "Mérida, Yucatán, Nueva España",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 9,
+      "relationship_to_proband": "Antepasado colonial (alcalde de Mérida en 1753)",
+      "lineage_tags": ["camara", "solis", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "Antonio Cámara Osorio",
+      "mother_ref": "COL_011",
+      "spouse_refs": [],
+      "bio_notes": "Nacido en 1692 en Mérida. Hijo de Antonio Cámara Osorio y María Solís Casanova; alcalde de Mérida en 1753.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Antonio Cámara Osorio",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=camara+osorio&p=antonio",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Wikipedia - Juan de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Juan_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_013",
+      "full_name": "Diego Solís Osorio",
+      "given_names": "Diego",
+      "surname_paternal": "Solís",
+      "surname_maternal": "Osorio",
+      "sex": "M",
+      "birth_date": "ca. 1559",
+      "birth_place": "Yucatán, Nueva España",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 13,
+      "relationship_to_proband": "Tronco colonial Solís-Arellano-Montejo en Yucatán",
+      "lineage_tags": ["solis", "osorio", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "Francisco Solís Paz",
+      "mother_ref": "Catalina Álvarez de Osorio",
+      "spouse_refs": ["COL_014"],
+      "bio_notes": "Hijo de Francisco Solís Paz (†1599) y Catalina Álvarez de Osorio. Casado en 1583 con Catalina Arellano Montejo.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Catalina Solís Arellano",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=solis+arellano&p=catalina",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Wikipedia - Familia de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Familia_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_014",
+      "full_name": "Catalina Arellano Montejo",
+      "given_names": "Catalina",
+      "surname_paternal": "Arellano",
+      "surname_maternal": "Montejo",
+      "sex": "F",
+      "birth_date": "1566",
+      "birth_place": "Mérida, Yucatán, Nueva España",
+      "death_date": "1650",
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 13,
+      "relationship_to_proband": "Tronco colonial Arellano-Montejo-Mendoza en Yucatán",
+      "lineage_tags": ["arellano", "montejo", "castillo", "mendoza", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "COL_015",
+      "mother_ref": "COL_016",
+      "spouse_refs": ["COL_013"],
+      "bio_notes": "Hija de Carlos Arellano Ruelas y Francisca Montejo y Castillo; nieta del conquistador Francisco de Montejo y bisnieta de Diego Hurtado de Mendoza, I duque del Infantado.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Catalina Solís Arellano",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=solis+arellano&p=catalina",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Wikipedia - Familia de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Familia_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_015",
+      "full_name": "Carlos Arellano Ruelas",
+      "given_names": "Carlos",
+      "surname_paternal": "Arellano",
+      "surname_maternal": "Ruelas",
+      "sex": "M",
+      "birth_date": "ca. 1536",
+      "birth_place": "España",
+      "death_date": null,
+      "death_place": "Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 14,
+      "relationship_to_proband": "Antepasado colonial Arellano-Mendoza (nieto del I duque del Infantado)",
+      "lineage_tags": ["arellano", "mendoza", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["COL_016"],
+      "bio_notes": "Capitán de caballería, nieto de Diego Hurtado de Mendoza (I duque del Infantado, 1417–1479). Casado en 1562 con Francisca Montejo y Castillo.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Catalina Solís Arellano",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=solis+arellano&p=catalina",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Wikipedia - Familia de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Familia_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_016",
+      "full_name": "Francisca Montejo y Castillo",
+      "given_names": "Francisca",
+      "surname_paternal": "Montejo",
+      "surname_maternal": "Castillo",
+      "sex": "F",
+      "birth_date": "1545",
+      "birth_place": "Nueva España",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 14,
+      "relationship_to_proband": "Hija del Adelantado Francisco de Montejo (entronque Montejo-Castillo)",
+      "lineage_tags": ["montejo", "castillo", "colonial", "conquistador"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "Francisco de Montejo",
+      "mother_ref": null,
+      "spouse_refs": ["COL_015"],
+      "bio_notes": "Única hija del conquistador Francisco de Montejo (en Geneanet aparece también como Francisca Castillo). Casada en 1562 con Carlos Arellano Ruelas.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Catalina Solís Arellano",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=solis+arellano&p=catalina",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Wikipedia - Familia de la Cámara",
+          "url_or_citation": "https://es.wikipedia.org/wiki/Familia_de_la_C%C3%A1mara",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "COL_017",
+      "full_name": "Santiago Bolio Justiniani",
+      "given_names": "Santiago",
+      "surname_paternal": "Bolio",
+      "surname_maternal": "Justiniani",
+      "sex": "M",
+      "birth_date": "ca. 1635",
+      "birth_place": "Sestri Ponente, Génova, Italia",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, Nueva España",
+      "is_living": false,
+      "generation_from_proband": 10,
+      "relationship_to_proband": "Fundador del linaje Bolio en Yucatán (hipótesis de entronque con Leopoldina Gómez Bolio)",
+      "lineage_tags": ["bolio", "justiniani", "genova", "colonial"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "Antonio Santiago Bolio",
+      "mother_ref": "María Rapallo Justiniani",
+      "spouse_refs": ["Felipa Ojeda Fuente"],
+      "bio_notes": "Natural de Sestri Ponente (Génova, Italia), hijo de Antonio Santiago Bolio y María Rapallo Justiniani. Casado en Yucatán con Felipa Ojeda Fuente. Su descendencia incluye a Manuel Bolio Ojeda (1666) × Antonia Petrona Solís Casanova (1676). El vínculo exacto hasta Leopoldina Gómez Bolio (1864–1935) requiere confirmación documental.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Geneanet (sanchiz) - Santiago Bolio Justiniani",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=bolio+justiniani&p=santiago",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (sanchiz) - Manuel Bolio Ojeda",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=bolio+ojeda&p=manuel",
+          "type": "genealogy_db"
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Confirmar con actas parroquiales del siglo XIX el entronque de Leopoldina Gómez Bolio (1864–1935) con la descendencia yucateca de Santiago Bolio Justiniani (Sestri Ponente, Génova).",
+    "Localizar en registros cubanos (La Habana / Remedios) o asturianos (Gijón) a los padres de Ángela Rosalía González-Benítez y Serrano (1844–1918), Francisco Antonio Menéndez del Toral (ca. 1769) y José Antonio de la Peña y Múgica (nodos ya registrados en menendez_navarrete.json).",
+    "Localizar en registros parroquiales de Yucatán a los padres de Felipe Neri Navarrete López/Tejero (1882–1950), Ana Gabriela Ruz Ruz (1887–1952), José Dolores Romero y Florencia Rodríguez Martínez (ya registrados en menendez_navarrete.json)."
+  ]
+}

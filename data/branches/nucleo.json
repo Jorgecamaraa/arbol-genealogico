@@ -1,0 +1,1344 @@
+{
+  "branch_id": "nucleo",
+  "owner_worker": "investigador-materno",
+  "updated_at": "2026-12-28",
+  "persons": [
+    {
+      "temp_id": "NUC_001",
+      "full_name": "Jorge Eduardo Cámara Porte Petit",
+      "given_names": "Jorge Eduardo",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Porte Petit",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Probando",
+      "lineage_tags": ["nucleo", "camara", "porte-petit", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_003",
+      "mother_ref": "NUC_004",
+      "spouse_refs": [],
+      "bio_notes": "Probando del árbol genealógico, hijo de Javier Eduardo Cámara Menéndez y Claudia Marcela Porte Petit González.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas (nieto Cámara Porte-Petit)",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_002",
+      "full_name": "Marcela Cámara Porte Petit",
+      "given_names": "Marcela",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Porte Petit",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Hermana",
+      "lineage_tags": ["nucleo", "camara", "porte-petit", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_003",
+      "mother_ref": "NUC_004",
+      "spouse_refs": [],
+      "bio_notes": "Hermana del probando. Licenciada en Derecho (Premio CENEVAL Anáhuac Mayab 2022, intercambio en Universidad de Sevilla 2020, certificado WIPO xFYa6BMMf8). Citada en boda Oropesa Arjona-Correa Cámara (jun 2021).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        },
+        {
+          "title": "Certificado WIPO",
+          "url_or_citation": "https://welc.wipo.int/lms/verify/index.php?q=xFYa6BMMf8&lang=mn",
+          "type": "primary"
+        },
+        {
+          "title": "Anáhuac Mayab — Premio CENEVAL (30 may 2022)",
+          "url_or_citation": "https://merida.anahuac.mx/noticias/premio-ceneval-por-excelencia-academica",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_003",
+      "full_name": "Javier Eduardo Cámara Menéndez",
+      "given_names": "Javier Eduardo",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Menéndez",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Padre",
+      "lineage_tags": ["nucleo", "camara", "menendez", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_006",
+      "mother_ref": "NUC_007",
+      "spouse_refs": ["NUC_004"],
+      "bio_notes": "Contador Público. Funcionario en SEGEY (CADIDO 2020) y propuesto en terna AIPEY ante el Congreso de Yucatán.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "SEGEY CADIDO 2020",
+          "url_or_citation": "https://educacion.yucatan.gob.mx/transparencia/sia/CADIDO_2020.pdf",
+          "type": "primary"
+        },
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_004",
+      "full_name": "Claudia Marcela Porte Petit González",
+      "given_names": "Claudia Marcela",
+      "surname_paternal": "Porte Petit",
+      "surname_maternal": "González",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Madre",
+      "lineage_tags": ["nucleo", "porte-petit", "gonzalez", "yucatan", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["NUC_003"],
+      "bio_notes": "Madre del probando (confirmada por el usuario; citada como Marcela Porte-Petit en obituario 2010). Asociada a Electrónica González en Xcumpich, Mérida (Calle 7 #359-5, CP 97204).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Sección Amarilla — Porte Petit González Claudia Marcela (Xcumpich, Mérida)",
+          "url_or_citation": "https://www.seccionamarilla.com.mx/informacion/porte-petit-gonzalez-claudia-marcela/electronica-gonzalez/yucatan/merida/xcumpich/1004236920",
+          "type": "primary"
+        },
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_005",
+      "full_name": "Alejandro Porte Petit González",
+      "given_names": "Alejandro",
+      "surname_paternal": "Porte Petit",
+      "surname_maternal": "González",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Posible tío materno (hermano de Claudia Marcela Porte Petit González)",
+      "lineage_tags": ["nucleo", "porte-petit", "gonzalez", "cdmx"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Lic. en Derecho por la Universidad Marista (1997–2002), Maestro en Derecho Penal por el INACIPE, ex Director General Jurídico de la FEPADE (2017), autor en UNAM IIJ y Tirant Lo Blanch. Comparte el raro binomio de apellidos con Claudia Marcela.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "IIJ-UNAM / INACIPE — Policía en México (Alejandro Porte Petit González, 2017)",
+          "url_or_citation": "https://archivos.juridicas.unam.mx/www/bjv/libros/10/4770/11.pdf",
+          "type": "academic_book"
+        },
+        {
+          "title": "Editorial Tirant Lo Blanch — Alejandro Porte Petit González",
+          "url_or_citation": "https://editorial.tirant.com/mex/autorList/alejandro-porte-petit-gonzalez-916342",
+          "type": "press"
+        },
+        {
+          "title": "INE / FEPADE — Cuadernillo 02 en Materia de Delitos Electorales (mayo 2017)",
+          "url_or_citation": "https://www.ine.mx/wp-content/uploads/2018/01/DECEyEC_002.-CUADERNILLO-02.pdf",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_006",
+      "full_name": "Héctor Humberto Cámara Rivas",
+      "given_names": "Héctor Humberto",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Rivas",
+      "sex": "M",
+      "birth_date": "1925",
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": "2010-04-04",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Abuelo paterno",
+      "lineage_tags": ["nucleo", "camara", "rivas", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_008",
+      "mother_ref": "NUC_009",
+      "spouse_refs": ["NUC_007"],
+      "bio_notes": "Segundo de cinco hijos de Carlos Cámara Gómez e Isabel Rivas Encalada. Casó el 1 dic 1956 en la Iglesia de Santa Ana, Mérida, con Berta Noemí Menéndez Navarrete. Contralor general por 30 años de Compañía Tipográfica Yucateca (Diario de Yucatán). Falleció a los 84 años el 4 abr 2010.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario Diario de Yucatán (7 abr 2010)",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_007",
+      "full_name": "Berta Noemí Menéndez Navarrete",
+      "given_names": "Berta Noemí",
+      "surname_paternal": "Menéndez",
+      "surname_maternal": "Navarrete",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Abuela paterna",
+      "lineage_tags": ["nucleo", "menendez", "navarrete", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "Abel Menéndez Romero",
+      "mother_ref": "María Navarrete Ruz",
+      "spouse_refs": ["NUC_006"],
+      "bio_notes": "Hija de Abel Menéndez Romero y María Navarrete Ruz. Viva en abril de 2026 según el obituario de su hermano Abel Ricardo Menéndez Navarrete.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Abel Ricardo Menéndez Navarrete — Diario de Yucatán (17 abr 2026)",
+          "url_or_citation": "https://www.yucatan.com.mx/obituarios/2026/04/17/fallece-en-merida-el-senor-abel-ricardo-menendez-navarrete.html",
+          "type": "obituary"
+        },
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_008",
+      "full_name": "Carlos Cámara Gómez",
+      "given_names": "Carlos",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Gómez",
+      "sex": "M",
+      "birth_date": "1893",
+      "birth_place": "Yucatán, México",
+      "death_date": "1968",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Bisabuelo paterno",
+      "lineage_tags": ["nucleo", "camara", "gomez", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["NUC_009"],
+      "bio_notes": "Abogado. Padre de los cinco hermanos Cámara Rivas (Carlos, Héctor Humberto, María Isabel, Wilberth y Fernando).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch — Carlos Cámara Gómez (1893–1968)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LVJQ-CL7/carlos-c%C3%A1mara-g%C3%B3mez-1893-1968",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_009",
+      "full_name": "Isabel Rivas Encalada",
+      "given_names": "Isabel",
+      "surname_paternal": "Rivas",
+      "surname_maternal": "Encalada",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Bisabuela paterna",
+      "lineage_tags": ["nucleo", "rivas", "encalada", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["NUC_008"],
+      "bio_notes": "Esposa de Carlos Cámara Gómez (casados el 8 jul 1916); madre de los cinco hermanos Cámara Rivas.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        },
+        {
+          "title": "FamilySearch — Carlos Cámara Gómez",
+          "url_or_citation": "https://ancestors.familysearch.org/es/LVJQ-CL7/carlos-c%C3%A1mara-g%C3%B3mez-1893-1968",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_010",
+      "full_name": "Carlos Cámara Rivas",
+      "given_names": "Carlos",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Rivas",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tío abuelo paterno",
+      "lineage_tags": ["nucleo", "camara", "rivas", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_008",
+      "mother_ref": "NUC_009",
+      "spouse_refs": [],
+      "bio_notes": "Abogado. Hijo de Carlos Cámara Gómez e Isabel Rivas Encalada; fallecido antes de abril de 2010.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_011",
+      "full_name": "María Isabel Cámara Rivas",
+      "given_names": "María Isabel",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Rivas",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tía abuela paterna",
+      "lineage_tags": ["nucleo", "camara", "rivas", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_008",
+      "mother_ref": "NUC_009",
+      "spouse_refs": ["NUC_012"],
+      "bio_notes": "Hija de Carlos Cámara Gómez e Isabel Rivas Encalada; esposa de Mario Arturo López Novelo. Fallecida antes de abril de 2010.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_012",
+      "full_name": "Mario Arturo López Novelo",
+      "given_names": "Mario Arturo",
+      "surname_paternal": "López",
+      "surname_maternal": "Novelo",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tío abuelo político paterno",
+      "lineage_tags": ["nucleo", "lopez", "novelo", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["NUC_011"],
+      "bio_notes": "Esposo de María Isabel Cámara Rivas; mencionado como hermano político en el obituario de Héctor Humberto Cámara Rivas (2010).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_013",
+      "full_name": "Wilberth Cámara Rivas",
+      "given_names": "Wilberth",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Rivas",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tío abuelo paterno",
+      "lineage_tags": ["nucleo", "camara", "rivas", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_008",
+      "mother_ref": "NUC_009",
+      "spouse_refs": [],
+      "bio_notes": "Hijo de Carlos Cámara Gómez e Isabel Rivas Encalada; fallecido antes de abril de 2010.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_014",
+      "full_name": "Fernando Cámara Rivas",
+      "given_names": "Fernando",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Rivas",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tío abuelo paterno",
+      "lineage_tags": ["nucleo", "camara", "rivas", "cdmx"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_008",
+      "mother_ref": "NUC_009",
+      "spouse_refs": [],
+      "bio_notes": "Único hermano Cámara Rivas sobreviviente en abril de 2010, residente en Ciudad de México.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_015",
+      "full_name": "María Esther Puerto",
+      "given_names": "María Esther",
+      "surname_paternal": "Puerto",
+      "surname_maternal": "",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tía abuela política paterna (cuñada de Héctor Humberto Cámara Rivas)",
+      "lineage_tags": ["nucleo", "puerto", "camara", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Citada como hermana política en el obituario de Héctor Humberto Cámara Rivas (2010); esposa de uno de los hermanos Cámara Rivas.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_016",
+      "full_name": "Lucy Barragán Tenreiro",
+      "given_names": "Lucy",
+      "surname_paternal": "Barragán",
+      "surname_maternal": "Tenreiro",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tía abuela política paterna (cuñada de Héctor Humberto Cámara Rivas)",
+      "lineage_tags": ["nucleo", "barragan", "tenreiro", "camara", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Citada como hermana política en el obituario de Héctor Humberto Cámara Rivas (2010); esposa de uno de los hermanos Cámara Rivas.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_017",
+      "full_name": "Ana María Cámara Menéndez",
+      "given_names": "Ana María",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Menéndez",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tía paterna (Religiosa)",
+      "lineage_tags": ["nucleo", "camara", "menendez", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_006",
+      "mother_ref": "NUC_007",
+      "spouse_refs": [],
+      "bio_notes": "Religiosa (R.M. Ana María). Madrina en la boda de su sobrina Rosalía Correa Cámara en junio de 2021.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        },
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_018",
+      "full_name": "Carlos Humberto Cámara Menéndez",
+      "given_names": "Carlos Humberto",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Menéndez",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tío paterno",
+      "lineage_tags": ["nucleo", "camara", "menendez", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_006",
+      "mother_ref": "NUC_007",
+      "spouse_refs": ["NUC_019"],
+      "bio_notes": "Hijo de Héctor Humberto Cámara Rivas y Berta Noemí Menéndez Navarrete; casado con Olga Fernández-Montilla Cervera.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_019",
+      "full_name": "Olga Fernández-Montilla Cervera",
+      "given_names": "Olga",
+      "surname_paternal": "Fernández-Montilla",
+      "surname_maternal": "Cervera",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tía política paterna",
+      "lineage_tags": ["nucleo", "fernandez-montilla", "cervera", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["NUC_018"],
+      "bio_notes": "Esposa de Carlos Humberto Cámara Menéndez; hija de Olga Cervera Cooper de Fernández-Montilla.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_020",
+      "full_name": "Berta Noemí Cámara Menéndez",
+      "given_names": "Berta Noemí",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Menéndez",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tía paterna",
+      "lineage_tags": ["nucleo", "camara", "menendez", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_006",
+      "mother_ref": "NUC_007",
+      "spouse_refs": ["NUC_021"],
+      "bio_notes": "Hija de Héctor Humberto Cámara Rivas y Berta Noemí Menéndez Navarrete; casada con Carlos Bassol Perea.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_021",
+      "full_name": "Carlos Bassol Perea",
+      "given_names": "Carlos",
+      "surname_paternal": "Bassol",
+      "surname_maternal": "Perea",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tío político paterno",
+      "lineage_tags": ["nucleo", "bassol", "perea", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["NUC_020"],
+      "bio_notes": "Esposo de Berta Noemí Cámara Menéndez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_022",
+      "full_name": "Gloria Cámara Menéndez",
+      "given_names": "Gloria",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Menéndez",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tía paterna",
+      "lineage_tags": ["nucleo", "camara", "menendez", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_006",
+      "mother_ref": "NUC_007",
+      "spouse_refs": ["NUC_023"],
+      "bio_notes": "Hija de Héctor Humberto Cámara Rivas y Berta Noemí Menéndez Navarrete; casada con Guillermo Puerto Gutiérrez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_023",
+      "full_name": "Guillermo Puerto Gutiérrez",
+      "given_names": "Guillermo",
+      "surname_paternal": "Puerto",
+      "surname_maternal": "Gutiérrez",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tío político paterno",
+      "lineage_tags": ["nucleo", "puerto", "gutierrez", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["NUC_022"],
+      "bio_notes": "Esposo de Gloria Cámara Menéndez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_024",
+      "full_name": "María Eugenia Cámara Menéndez",
+      "given_names": "María Eugenia",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Menéndez",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tía paterna",
+      "lineage_tags": ["nucleo", "camara", "menendez", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_006",
+      "mother_ref": "NUC_007",
+      "spouse_refs": ["NUC_025"],
+      "bio_notes": "Hija de Héctor Humberto Cámara Rivas y Berta Noemí Menéndez Navarrete; casada con Mauricio Patrón Nocetti.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_025",
+      "full_name": "Mauricio Patrón Nocetti",
+      "given_names": "Mauricio",
+      "surname_paternal": "Patrón",
+      "surname_maternal": "Nocetti",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": "2018-07",
+      "death_place": "Mérida, Yucatán, México",
+      "is_living": false,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tío político paterno",
+      "lineage_tags": ["nucleo", "patron", "nocetti", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["NUC_024"],
+      "bio_notes": "Esposo de María Eugenia Cámara Menéndez; fallecido en julio de 2018 (obituario Diario de Yucatán, 28 jul 2018).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        },
+        {
+          "title": "Obituario: Mauricio Patrón Nocetti — Diario de Yucatán (28 jul 2018)",
+          "url_or_citation": "https://www.yucatan.com.mx/obituarios/2018/07/28/mauricio-patron-nocetti.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_026",
+      "full_name": "Rosalía Cámara Menéndez",
+      "given_names": "Rosalía",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Menéndez",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tía paterna",
+      "lineage_tags": ["nucleo", "camara", "menendez", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_006",
+      "mother_ref": "NUC_007",
+      "spouse_refs": ["NUC_027"],
+      "bio_notes": "Hija de Héctor Humberto Cámara Rivas y Berta Noemí Menéndez Navarrete; casada con el Dr. Patricio José Correa Millet.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        },
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_027",
+      "full_name": "Patricio José Correa Millet",
+      "given_names": "Patricio José",
+      "surname_paternal": "Correa",
+      "surname_maternal": "Millet",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tío político paterno",
+      "lineage_tags": ["nucleo", "correa", "millet", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["NUC_026"],
+      "bio_notes": "Doctor. Esposo de Rosalía Cámara Menéndez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        },
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_028",
+      "full_name": "Ana Cecilia Cámara Menéndez",
+      "given_names": "Ana Cecilia",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Menéndez",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tía paterna",
+      "lineage_tags": ["nucleo", "camara", "menendez", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_006",
+      "mother_ref": "NUC_007",
+      "spouse_refs": [],
+      "bio_notes": "Hija de Héctor Humberto Cámara Rivas y Berta Noemí Menéndez Navarrete; madre de Ana Cecilia Briceño Cámara.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_029",
+      "full_name": "Carlos Alberto Cámara Menéndez",
+      "given_names": "Carlos Alberto",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Menéndez",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tío paterno",
+      "lineage_tags": ["nucleo", "camara", "menendez", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_006",
+      "mother_ref": "NUC_007",
+      "spouse_refs": ["NUC_030"],
+      "bio_notes": "Hijo de Héctor Humberto Cámara Rivas y Berta Noemí Menéndez Navarrete; casado con Ileana Oropeza Ancona.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_030",
+      "full_name": "Ileana Oropeza Ancona",
+      "given_names": "Ileana",
+      "surname_paternal": "Oropeza",
+      "surname_maternal": "Ancona",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Tía política paterna",
+      "lineage_tags": ["nucleo", "oropeza", "ancona", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["NUC_029"],
+      "bio_notes": "Esposa de Carlos Alberto Cámara Menéndez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_031",
+      "full_name": "Ana Bassol Cámara",
+      "given_names": "Ana",
+      "surname_paternal": "Bassol",
+      "surname_maternal": "Cámara",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Prima hermana paterna",
+      "lineage_tags": ["nucleo", "bassol", "camara", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_021",
+      "mother_ref": "NUC_020",
+      "spouse_refs": [],
+      "bio_notes": "Citada como 'Ana Bassol Cámara de Gómez' en la nota de boda Oropesa Arjona-Correa Cámara (jun 2021).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_032",
+      "full_name": "Paolina Bassol Cámara",
+      "given_names": "Paolina",
+      "surname_paternal": "Bassol",
+      "surname_maternal": "Cámara",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Prima hermana paterna",
+      "lineage_tags": ["nucleo", "bassol", "camara", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_021",
+      "mother_ref": "NUC_020",
+      "spouse_refs": [],
+      "bio_notes": "Citada en la nota de boda Oropesa Arjona-Correa Cámara (jun 2021).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_033",
+      "full_name": "Ana Carolina Bassol Cámara",
+      "given_names": "Ana Carolina",
+      "surname_paternal": "Bassol",
+      "surname_maternal": "Cámara",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Prima hermana paterna",
+      "lineage_tags": ["nucleo", "bassol", "camara", "yucatan", "quintana-roo"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_021",
+      "mother_ref": "NUC_020",
+      "spouse_refs": [],
+      "bio_notes": "Dra. Ana Carolina Bassol Cámara, Neumóloga Clínica en Hospital Galenia, Cancún (Cédula 11522421); citada como 'Carolina Bassol Cámara de Vargas' en la nota de boda (jun 2021).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        },
+        {
+          "title": "Hospital Galenia — Dra. Ana Carolina Bassol Cámara",
+          "url_or_citation": "https://hospitalgalenia.com/directorio/dra-ana-carolina-bassol-camara/",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_034",
+      "full_name": "Ileana Cámara Oropeza",
+      "given_names": "Ileana",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Oropeza",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Prima hermana paterna",
+      "lineage_tags": ["nucleo", "camara", "oropeza", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_029",
+      "mother_ref": "NUC_030",
+      "spouse_refs": [],
+      "bio_notes": "Hija de Carlos Alberto Cámara Menéndez e Ileana Oropeza Ancona.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_035",
+      "full_name": "Ana Cecilia Briceño Cámara",
+      "given_names": "Ana Cecilia",
+      "surname_paternal": "Briceño",
+      "surname_maternal": "Cámara",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Prima hermana paterna",
+      "lineage_tags": ["nucleo", "briceno", "camara", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": "NUC_028",
+      "spouse_refs": [],
+      "bio_notes": "Hija de Ana Cecilia Cámara Menéndez; testigo en el enlace civil Correa-Cámara (8 feb 2020) y citada en la boda religiosa (jun 2021).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_036",
+      "full_name": "Ana María Patrón Cámara",
+      "given_names": "Ana María",
+      "surname_paternal": "Patrón",
+      "surname_maternal": "Cámara",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Prima hermana paterna",
+      "lineage_tags": ["nucleo", "patron", "camara", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_025",
+      "mother_ref": "NUC_024",
+      "spouse_refs": [],
+      "bio_notes": "Hija de Mauricio Patrón Nocetti y María Eugenia Cámara Menéndez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_037",
+      "full_name": "Mariana Puerto Cámara",
+      "given_names": "Mariana",
+      "surname_paternal": "Puerto",
+      "surname_maternal": "Cámara",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Prima hermana paterna",
+      "lineage_tags": ["nucleo", "puerto", "camara", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_023",
+      "mother_ref": "NUC_022",
+      "spouse_refs": [],
+      "bio_notes": "Dra. Mariana Puerto Cámara, Oftalmóloga y especialista en Retina (Anáhuac Mayab / UNAM), Hospital Ángeles Pedregal y Lomas.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        },
+        {
+          "title": "Hospital Ángeles — Dra. Mariana Puerto Cámara",
+          "url_or_citation": "https://hospitalangeles.com/medico/mariana-puerto-camara",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_038",
+      "full_name": "María José Puerto Cámara",
+      "given_names": "María José",
+      "surname_paternal": "Puerto",
+      "surname_maternal": "Cámara",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Prima hermana paterna",
+      "lineage_tags": ["nucleo", "puerto", "camara", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_023",
+      "mother_ref": "NUC_022",
+      "spouse_refs": [],
+      "bio_notes": "Hija de Guillermo Puerto Gutiérrez y Gloria Cámara Menéndez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_039",
+      "full_name": "José Patricio Puerto Cámara",
+      "given_names": "José Patricio",
+      "surname_paternal": "Puerto",
+      "surname_maternal": "Cámara",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Primo hermano paterno (probable)",
+      "lineage_tags": ["nucleo", "puerto", "camara", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_023",
+      "mother_ref": "NUC_022",
+      "spouse_refs": [],
+      "bio_notes": "Profesionista con cédula 8534855; mencionado en notas sociales de Diario de Yucatán (29 nov 2025). Nota de cautela: en el obituario de María del Carmen Eugenia Puerto Peón (17 nov 2021) figura un José Patricio Puerto Cámara como sobrino junto a Víctor Edmundo Puerto Cámara (posible hijo de Víctor José Puerto Peón y Patricia Ileana Cámara Marrufo, o homónimo en la familia Puerto Cámara); se marca como probable hasta confirmar padres.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Diario de Yucatán — Celebra 99 años de vida (29 nov 2025)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2025/11/29/celebra-99-anos-de-vida.html",
+          "type": "press"
+        },
+        {
+          "title": "LatamVerify — José Patricio Puerto Cámara (Cédula 8534855)",
+          "url_or_citation": "https://latamverify.com/profile/mx/pro/jose-patricio-puerto-camara-4175684.html",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_040",
+      "full_name": "Alejandro José Correa Cámara",
+      "given_names": "Alejandro José",
+      "surname_paternal": "Correa",
+      "surname_maternal": "Cámara",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Primo hermano paterno",
+      "lineage_tags": ["nucleo", "correa", "camara", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_027",
+      "mother_ref": "NUC_026",
+      "spouse_refs": [],
+      "bio_notes": "Hijo del Dr. Patricio José Correa Millet y Rosalía Cámara Menéndez; testigo en el enlace civil de su hermana Rosalía (8 feb 2020).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_041",
+      "full_name": "Patricio José Correa Cámara",
+      "given_names": "Patricio José",
+      "surname_paternal": "Correa",
+      "surname_maternal": "Cámara",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Primo hermano paterno",
+      "lineage_tags": ["nucleo", "correa", "camara", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_027",
+      "mother_ref": "NUC_026",
+      "spouse_refs": [],
+      "bio_notes": "Hijo del Dr. Patricio José Correa Millet y Rosalía Cámara Menéndez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_042",
+      "full_name": "Rosalía Correa Cámara",
+      "given_names": "Rosalía",
+      "surname_paternal": "Correa",
+      "surname_maternal": "Cámara",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Prima hermana paterna",
+      "lineage_tags": ["nucleo", "correa", "camara", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_027",
+      "mother_ref": "NUC_026",
+      "spouse_refs": ["Juan Carlos Oropesa Arjona"],
+      "bio_notes": "Hija del Dr. Patricio José Correa Millet y Rosalía Cámara Menéndez. Casada civilmente el 8 feb 2020 y religiosamente el 5 jun 2021 (Iglesia de Nuestra Señora del Líbano, Mérida) con Juan Carlos Oropesa Arjona.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Boda Oropesa Arjona-Correa Cámara — Diario de Yucatán (20 jun 2021)",
+          "url_or_citation": "https://www.yucatan.com.mx/sociales/2021/06/20/boda-oropesa-arjona-correa-camara.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "NUC_043",
+      "full_name": "Mauricio Cámara Fernández-Montilla",
+      "given_names": "Mauricio",
+      "surname_paternal": "Cámara",
+      "surname_maternal": "Fernández-Montilla",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Mérida, Yucatán, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 0,
+      "relationship_to_proband": "Primo hermano paterno",
+      "lineage_tags": ["nucleo", "camara", "fernandez-montilla", "yucatan"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "NUC_018",
+      "mother_ref": "NUC_019",
+      "spouse_refs": [],
+      "bio_notes": "Dr. Mauricio Cámara Fernández-Montilla, Ortopedista y Traumatólogo (Cirugía de Pie y Tobillo) en Mérida; egresado de Universidad Marista de Mérida (2019) y UNAM (2024), Cédula 14087128.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Doctoralia — Dr. Mauricio Cámara Fernández-Montilla",
+          "url_or_citation": "https://www.doctoralia.com.mx/perfil/mauricio-camara-fernandez-montilla",
+          "type": "primary"
+        },
+        {
+          "title": "Revista Aló Febrero 2022 (mención social)",
+          "url_or_citation": "https://issuu.com/grupocorme/docs/alo_209_febrero_web",
+          "type": "press"
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "¿Quiénes son los padres exactos de Claudia Marcela Porte Petit González y Alejandro Porte Petit González?",
+    "¿Cuál es el nombre de pila del esposo de Ana Cecilia Cámara Menéndez (padre de Ana Cecilia Briceño Cámara)?",
+    "¿Existen otros hijos en los matrimonios Cámara Fernández-Montilla y Cámara Oropeza no documentados en prensa abierta?"
+  ]
+}

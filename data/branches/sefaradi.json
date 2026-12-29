@@ -1,0 +1,314 @@
+{
+  "branch_id": "sefaradi",
+  "owner_worker": "investigador-materno",
+  "updated_at": "2026-12-28",
+  "persons": [
+    {
+      "temp_id": "SEF_001",
+      "full_name": "Claudia Marcela Porte Petit González",
+      "given_names": "Claudia Marcela",
+      "surname_paternal": "Porte Petit",
+      "surname_maternal": "González",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Madre (puerta de entrada a la línea materna y tradición sefardí)",
+      "lineage_tags": ["sefaradi", "porte-petit", "gonzalez", "materna", "yucatan"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["Javier Eduardo Cámara Menéndez"],
+      "bio_notes": "Madre del probando (confirmada por el usuario). Asociada a Electrónica González en Xcumpich, Mérida. Su línea materna (González) es el vector principal a investigar para validar o descartar la tradición familiar sefardí mediante acta de nacimiento en el Registro Civil.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Sección Amarilla — Porte Petit González Claudia Marcela (Xcumpich, Mérida)",
+          "url_or_citation": "https://www.seccionamarilla.com.mx/informacion/porte-petit-gonzalez-claudia-marcela/electronica-gonzalez/yucatan/merida/xcumpich/1004236920",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "SEF_002",
+      "full_name": "Alejandro Porte Petit González",
+      "given_names": "Alejandro",
+      "surname_paternal": "Porte Petit",
+      "surname_maternal": "González",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 1,
+      "relationship_to_proband": "Posible tío materno (colateral Porte Petit González)",
+      "lineage_tags": ["sefaradi", "porte-petit", "gonzalez", "materna", "cdmx"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Lic. Derecho Univ. Marista (1997–2002), Mtro. INACIPE, ex Director Jurídico FEPADE, autor UNAM IIJ y Tirant Lo Blanch. Comparte el raro binomio de apellidos con Claudia Marcela; sus publicaciones abiertas no revelan los nombres de sus padres.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "IIJ-UNAM / INACIPE — Policía en México (Alejandro Porte Petit González, 2017)",
+          "url_or_citation": "https://archivos.juridicas.unam.mx/www/bjv/libros/10/4770/11.pdf",
+          "type": "academic_book"
+        },
+        {
+          "title": "Editorial Tirant Lo Blanch — Alejandro Porte Petit González",
+          "url_or_citation": "https://editorial.tirant.com/mex/autorList/alejandro-porte-petit-gonzalez-916342",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "SEF_003",
+      "full_name": "María Isabel de las Nieves Moreno",
+      "given_names": "María Isabel de las Nieves",
+      "surname_paternal": "Moreno",
+      "surname_maternal": "",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Esposa de Pedro Celestino Porte-Petit Candaudap (hipótesis de enlace hacia Gen 1)",
+      "lineage_tags": ["moreno", "porte-petit", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["Pedro Celestino Porte-Petit Candaudap"],
+      "bio_notes": "Citada como María Isabel de las Nieves Moreno (Sanchiz) e Isabel Moreno (FamilySearch P7K9-WD2). Sin segundo apellido ni evidencia sefardí en fuentes abiertas.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "FamilySearch — Celestino Pedro Porte Petit Candaudap (P7K9-WD2)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/P7K9-WD2/celestino-pedro-porte-petit-candaudap-1911-2002",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — índice 'Pedro'",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&iz=20759&m=P&v=pierre",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "SEF_004",
+      "full_name": "Josefina Candaudap Batiza",
+      "given_names": "Josefina",
+      "surname_paternal": "Candaudap",
+      "surname_maternal": "Batiza",
+      "sex": "F",
+      "birth_date": "1876",
+      "birth_place": "Veracruz, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Madre de Pedro Celestino Porte-Petit Candaudap (rama materna Porte-Petit)",
+      "lineage_tags": ["candaudap", "batiza", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "SEF_005",
+      "mother_ref": "SEF_006",
+      "spouse_refs": ["Georges Adalberto Porte-Petit Troubel"],
+      "bio_notes": "Casada el 24 ago 1900 en Córdoba, Veracruz, con Georges Adalberto Porte-Petit Troubel. Su apellido materno Batiza proviene de Veracruz; sin evidencia documental sefardí en CDIJUM/AGN.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — Adalberto Jorge Porte-Petit Troubel",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+troubel&p=adalberto+jorge",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch — Celestino Pedro Porte Petit Candaudap (P7K9-WD2)",
+          "url_or_citation": "https://ancestors.familysearch.org/en/P7K9-WD2/celestino-pedro-porte-petit-candaudap-1911-2002",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "SEF_005",
+      "full_name": "Pierre Candaudap Laneglat",
+      "given_names": "Pierre",
+      "surname_paternal": "Candaudap",
+      "surname_maternal": "Laneglat",
+      "sex": "M",
+      "birth_date": "ca. 1840",
+      "birth_place": "Región de Oloron / Béarn, Francia",
+      "death_date": "1910",
+      "death_place": "Veracruz, México",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Abuelo materno de Pedro Celestino Porte-Petit Candaudap (rama materna Porte-Petit)",
+      "lineage_tags": ["candaudap", "laneglat", "bearn", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "Fabien Candaudap",
+      "mother_ref": "Catherine Laneglat",
+      "spouse_refs": ["SEF_006"],
+      "bio_notes": "Originario de la región de Oloron (Béarn); emigró a México contemporáneamente a Jean Porte-Petit. Sin vínculo archivístico documentado con la 'Nation Portugaise' de Bayona/Saint-Esprit.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — índice 'Pierre' (Candaudap ca 1840–1910)",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&iz=20759&m=P&v=pierre",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "SEF_006",
+      "full_name": "Inés Batiza",
+      "given_names": "Inés",
+      "surname_paternal": "Batiza",
+      "surname_maternal": "",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Veracruz, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Abuela materna de Pedro Celestino Porte-Petit Candaudap (rama materna Porte-Petit)",
+      "lineage_tags": ["batiza", "candaudap", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["SEF_005"],
+      "bio_notes": "Esposa de Pierre Candaudap Laneglat. El apellido Batiza está documentado en Veracruz (p. ej. Batiza Ramírez en Sanchiz); línea abierta a investigar en archivos parroquiales de Córdoba/Tlacotalpan y AGN Inquisición para descartar o confirmar raíz conversa.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — índice 'Pierre' (Candaudap c. Inés Batiza)",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&iz=20759&m=P&v=pierre",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — Batiza Ramírez",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&m=P&v=ignacio",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "SEF_007",
+      "full_name": "Jean Porte-Petit Casaurang",
+      "given_names": "Jean",
+      "surname_paternal": "Porte-Petit",
+      "surname_maternal": "Casaurang",
+      "sex": "M",
+      "birth_date": "1840-05-27",
+      "birth_place": "Cardesse, canton d'Oloron, Pyrénées-Atlantiques (Béarn), Francia",
+      "death_date": "1888",
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Inmigrante fundador Porte-Petit en México (rama materna)",
+      "lineage_tags": ["porte-petit", "casaurang", "bearn", "cardesse", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "Joseph Porte dit Petit",
+      "mother_ref": "Claire Casaurang Nouseilles",
+      "spouse_refs": ["SEF_008"],
+      "bio_notes": "Nacido en Cardesse (Béarn) el 27 may 1840; emigró a Veracruz en 1856 y falleció en México en 1888 a los 48 años. Sus antepasados bearneses (Laborde dit Porte, Guirault ditte de Petit, Casaurang, Nouseilles, Loustau) responden a tradiciones católicas rurales de Cardesse y Oloron, sin evidencia de vínculo con la 'Nation Portugaise' de Bayona/Saint-Esprit.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Emigration64 — Porte-Petit Jean (20 oct 2012, act. 20 jul 2020)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (Sanchiz, IIH-UNAM) — Jean Porte-Petit Casaurang",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+casaurang&p=jean",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Histoire des Juifs dits portugais en France — contraste geográfico (Bordeaux/Saint-Esprit/Bidache/Peyrehorade)",
+          "url_or_citation": "https://fr.wikipedia.org/wiki/Histoire_des_Juifs_dits_portugais_en_France",
+          "type": "academic_book"
+        }
+      ]
+    },
+    {
+      "temp_id": "SEF_008",
+      "full_name": "Filomena Troubel López",
+      "given_names": "Filomena",
+      "surname_paternal": "Troubel",
+      "surname_maternal": "López",
+      "sex": "F",
+      "birth_date": "1850",
+      "birth_place": "Veracruz, México",
+      "death_date": "1895",
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Esposa de Jean Porte-Petit Casaurang (rama materna)",
+      "lineage_tags": ["troubel", "trubelle", "lopez", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "SEF_009",
+      "mother_ref": null,
+      "spouse_refs": ["SEF_007"],
+      "bio_notes": "Hija del médico francés 'Jules' Troubel (Trubelle) en Minatitlán/Acayucan y madre de apellido López; fallecida en México en 1895 a los 45 años. Sin evidencia de ascendencia sefardí en fuentes públicas.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Emigration64 — Porte-Petit Jean (actualización 20 jul 2020)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Geneanet (árbol genitree) — TROUBEL LÓPEZ Filomena",
+          "url_or_citation": "https://es.geneanet.org/fonds/individus/?categories_1%5Barbres%5D=arbres&categories_2%5Barbres%23utilisateur%5D=arbres%23utilisateur&go=1&nom=PORTE+PETIT+TROUBEL&sourcename%5B0%5D=genitree",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "SEF_009",
+      "full_name": "\"Jules\" Troubel (Trubelle)",
+      "given_names": "Jules",
+      "surname_paternal": "Troubel",
+      "surname_maternal": "",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Francia",
+      "death_date": null,
+      "death_place": "Veracruz, México",
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "Suegro de Jean Porte-Petit Casaurang (rama materna)",
+      "lineage_tags": ["troubel", "trubelle", "francia", "veracruz", "materna"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Médico francés en Minatitlán/Acayucan (1857); nombre 'Jules' y grafía 'Trubelle' aportados por el descendiente Gérard Trubelle en Emigration64 (26 abr 2021). Sin evidencia de vínculo con comunidades judías francesas.",
+      "confidence": "hypothesis",
+      "sources": [
+        {
+          "title": "Emigration64 — Porte-Petit Jean (comentario de Gérard Trubelle, 26 abr 2021)",
+          "url_or_citation": "https://www.emigration64.org/2012/10/porte-petit-jean/",
+          "type": "genealogy_db"
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Obtener el acta de nacimiento de Claudia Marcela Porte Petit González (Registro Civil de Yucatán/CDMX/Veracruz) para conocer los nombres de sus padres y abuelos maternos (familia González).",
+    "Verificar en CDIJUM, Comunidad Sefaradí de México y AGN Inquisición los nombres de los abuelos maternos González una vez obtenidos del Registro Civil.",
+    "Consultar archivos parroquiales de Córdoba/Tlacotalpan (Veracruz) sobre Inés Batiza y María Isabel de las Nieves Moreno.",
+    "Consultar AD64 (Pau, Francia) sobre los linajes Laborde dit Porte, Guirault, Casaurang y Nouseilles en Cardesse/Oloron/Moumour."
+  ]
+}
