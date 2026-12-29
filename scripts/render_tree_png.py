@@ -127,7 +127,7 @@ def main():
     draw.text((52, 38), "Árbol Genealógico — Jorge Eduardo Cámara Porte Petit", fill=INK, font=fonts["h1"])
     draw.text(
         (52, 94),
-        "Compilación documental unificada (Yucatán · Cuba · Asturias · Veracruz · Béarn · Castilla/Europa) | Estándar de prueba genealógica",
+        "Compilación documental unificada (Yucatán · Coahuila · Jalisco · Veracruz · Cuba · Béarn · Castilla/Europa) | Estándar de prueba genealógica",
         fill=MUTED,
         font=fonts["h3"],
     )
@@ -187,17 +187,17 @@ def main():
     draw_card(draw, 1000, 455, 410, 68, "Berta Noemí Menéndez Navarrete",
               "Abuela paterna · ca. 1935 – viva", "Vda. de Cámara · Mérida, Yucatán",
               accent=C_MENENDEZ, conf="confirmed", fonts=fonts)
-    draw_card(draw, 1520, 455, 440, 68, "[?] Porte Petit [?]",
-              "Abuelo materno · Gen 2 (privacidad civil)", "Posible enlace: Luis Octavio Porte Petit Moreno",
-              accent=C_PORTE, conf="hypothesis", dashed=True, fonts=fonts)
-    draw_card(draw, 2000, 455, 450, 68, "[?] González [?]",
-              "Abuela materna · Gen 2 (privacidad civil)", "Línea abierta prioritaria para ascendencia sefardí",
-              accent=C_SEFARDI, conf="hypothesis", dashed=True, fonts=fonts)
+    draw_card(draw, 1520, 455, 440, 68, "Adalberto Porte Petit González",
+              "Abuelo materno · Gen 2 · Confirmado", "Enlace exacto con Gen 3 Porte-Petit en revisión civil",
+              accent=C_PORTE, conf="confirmed", dashed=False, fonts=fonts)
+    draw_card(draw, 2000, 455, 450, 68, "Marcela González Azuela",
+              "Abuela materna · Gen 2 · 1949 – fallecida", "FamilySearch KK1G-SV8 · Coahuila / Lagos de Moreno",
+              accent=C_SEFARDI, conf="confirmed", dashed=False, fonts=fonts)
 
     ortho_connect(draw, (1155, 413), (745, 455), C_CAMARA)
     ortho_connect(draw, (1155, 413), (1205, 455), C_MENENDEZ)
-    ortho_connect(draw, (1750, 413), (1740, 455), C_PORTE, dashed=True)
-    ortho_connect(draw, (1750, 413), (2225, 455), C_SEFARDI, dashed=True)
+    ortho_connect(draw, (1750, 413), (1740, 455), C_PORTE, dashed=False)
+    ortho_connect(draw, (1750, 413), (2225, 455), C_SEFARDI, dashed=False)
 
     # Gen 3 (y=570)
     draw_card(draw, 140, 570, 360, 68, "Carlos Cámara Gómez",
@@ -215,16 +215,16 @@ def main():
     draw_card(draw, 1740, 570, 420, 68, "Pedro Celestino Porte-Petit Candaudap",
               "Contexto Gen 3 · 1910 – 2002 · Veracruz/CDMX", "c. María Isabel de las Nieves Moreno",
               accent=C_PORTE, conf="probable", dashed=True, fonts=fonts)
-    draw_card(draw, 2200, 570, 460, 68, "Clúster Materno González (Mérida / Veracruz)",
-              "Objetivo documental: Acta civil post-1950", "Cotejo futuro: CDIJUM / AGN Inquisición",
-              accent=C_SEFARDI, conf="hypothesis", dashed=True, fonts=fonts)
+    draw_card(draw, 2200, 570, 510, 68, "Dr. Antonio González Cárdenas × Mª Luz Azuela",
+              "Bisabuelos Gen 3 · 1908–1977 (Coah.) × 1911–1998 (Jal.)", "→ Dr. Mariano Azuela (1873–1952) × Carmen Rivera",
+              accent=C_SEFARDI, conf="confirmed", dashed=False, fonts=fonts)
 
     ortho_connect(draw, (745, 523), (320, 570), C_CAMARA)
     ortho_connect(draw, (745, 523), (700, 570), C_CAMARA)
     ortho_connect(draw, (1205, 523), (1110, 570), C_MENENDEZ)
     ortho_connect(draw, (1205, 523), (1510, 570), C_MENENDEZ)
     ortho_connect(draw, (1740, 523), (1950, 570), C_PORTE, dashed=True)
-    ortho_connect(draw, (2225, 523), (2430, 570), C_SEFARDI, dashed=True)
+    ortho_connect(draw, (2225, 523), (2455, 570), C_SEFARDI, dashed=False)
 
     # Gen 4 (y=690) — 8 tarjetas de 355px de ancho (paso 382px)
     gen4_cards = [
@@ -309,22 +309,22 @@ def main():
             ("Red familiar Navarrete–Ruz–Peniche–Millet", "Gen 2–5 · 45 individuos verificados en Yucatán/Cuba", C_MENENDEZ, "probable", False),
         ]),
         ("PILAR 3 · PORTE-PETIT–BÉARN (VERACRUZ → FRANCIA <1718)", C_PORTE, [
-            ("Claudia Marcela Porte Petit González (Gen 1)", "Madre del probando · Mérida, Yucatán", C_PORTE, "confirmed", False),
-            ("Brecha civil post-1950 (Porte Petit × González)", "Pendiente acta de nacimiento en Mérida / CDMX / Veracruz", C_PORTE, "hypothesis", True),
+            ("Claudia Marcela Porte Petit González (Gen 1)", "Hija de Adalberto Porte Petit González × Marcela González A.", C_PORTE, "confirmed", False),
+            ("Brecha civil Gen 2 → Gen 3 (Adalberto Porte Petit G.)", "Pendiente acta civil que enlace con la gen. 1900–1915", C_PORTE, "hypothesis", True),
             ("Pedro Celestino Porte-Petit Candaudap (1910–2002)", "Gen 3 · Jurista · Córdoba, Veracruz / CDMX", C_PORTE, "probable", False),
             ("Georges A. Porte-Petit Troubel (1871–1949) × J. Candaudap", "Gen 4 · Córdoba, Veracruz (m. 24 ago 1900)", C_PORTE, "confirmed", False),
             ("Jean Porte-Petit Casaurang (1840–1888) × Filomena Troubel", "Gen 5 · Cardesse (Béarn) → Minatitlán/Veracruz", C_PORTE, "confirmed", False),
             ("Joseph Porte dit Petit (1805–1869) × Claire Casaurang", "Gen 6 · Cardesse & Ste-Marie d'Oloron (AD64)", C_PORTE, "confirmed", False),
             ("Jean Laborde dit Porte (1767) × Hélainne Guirault", "Gen 7–9 · Sistema católico bearnés 'nom de maison' (<1718)", C_PORTE, "confirmed", False),
         ]),
-        ("PILAR 4 · RUTA SEFARDÍ MATERNA & HOJA DE RUTA ARCHIVÍSTICA", C_SEFARDI, [
-            ("Meta del probando: ascendencia judía sefardí materna", "Criterio estricto: cero listas de apellidos como prueba", C_SEFARDI, "hypothesis", True),
-            ("Línea González (Mérida / CDMX / Veracruz)", "Ruta abierta más plausible tras levantar reserva civil", C_SEFARDI, "hypothesis", True),
-            ("Contraste Béarn vs. Nation Portugaise (Francia)", "Cardesse/Oloron ≠ sinagogas de Bayona/Saint-Esprit/Burdeos", C_PORTE, "confirmed", False),
-            ("Paso 1: Acta civil de Claudia Marcela & matrimonio", "Registro Civil Mérida / CDMX / Veracruz (nombres abuelos)", C_SEFARDI, "hypothesis", False),
-            ("Paso 2: CDIJUM & Comunidad Sefaradí de México", "Cotejo de inmigración sefardí/levantina s. XIX–XX", C_SEFARDI, "hypothesis", False),
-            ("Paso 3: AGN Ramo Inquisición & bibliografía crítica", "Liebman, Hordes, Garmendia Leal, Palmerín (ss. XVI–XVIII)", C_SEFARDI, "hypothesis", False),
-            ("Paso 4: AD64 Pau & archivos de Veracruz (Batiza/Troubel)", "Verificación definitiva de ramas francesas y cordobesas", C_SEFARDI, "hypothesis", False),
+        ("PILAR 4 · GONZÁLEZ AZUELA (COAHUILA → JALISCO) & SEFARDÍ", C_SEFARDI, [
+            ("Marcela González Azuela (Gen 2, 1949–fallecida)", "FamilySearch KK1G-SV8 · Hna. de Óscar González Azuela", C_SEFARDI, "confirmed", False),
+            ("Dr. Antonio González Cárdenas × Mª Luz Azuela Rivera", "Gen 3 · Coahuila (1908–1977) × Lagos (1911–1998)", C_SEFARDI, "confirmed", False),
+            ("José Ramón González Cárdenas × Josefa Cárdenas Rdz.", "Gen 4 · Coahuila (1873–1958 × 1880–1972) · S. XIX", C_SEFARDI, "confirmed", False),
+            ("Dr. Mariano Azuela González × Carmen Rivera Torre", "Gen 4 · Autor de 'Los de abajo' (1873–1952 · Lagos)", C_SEFARDI, "confirmed", False),
+            ("Evaristo Azuela × Paulina González Romo de Vivar", "Gen 5–7 · Lagos · Tello de Orozco · Martín del Campo", C_SEFARDI, "confirmed", False),
+            ("Agustín Tello de Orozco (1661) & Diego Romo de Vivar (1589)", "Gen 8–12 · Nueva Galicia colonial · Toledo → Los Altos", C_SEFARDI, "probable", False),
+            ("Ruta Sefardí: Coahuila/Saltillo · Nueva Galicia · Veracruz", "Cotejo documental AGN Inquisición / Sagrada Mitra / CDIJUM", C_SEFARDI, "hypothesis", True),
         ]),
     ]
 

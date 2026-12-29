@@ -3,7 +3,7 @@
 **Probando (Gen 0):** Jorge Eduardo Cámara Porte Petit  
 **Auditor:** `@auditor-fuentes`  
 **Fecha:** 2026-12-29  
-**Alcance:** 8 archivos JSON en `data/branches/*.json` (326 registros totales) y sus 8 informes en `research/01..08*.md`.
+**Alcance:** 8 archivos JSON base en `data/branches/*.json` + 9ª rama añadida en Fase 4 (`gonzalez_azuela.json`, 42 nodos, y su informe `research/09_rama_gonzalez_azuela.md`), compilados en `341` individuos, `140` familias y `234` fuentes únicas (`0` errores fatales en `validate_tree.py`).
 
 ---
 

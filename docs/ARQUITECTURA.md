@@ -1,7 +1,7 @@
 # Arquitectura Técnica del Árbol Genealógico
 
 ## 1. Modelo de datos unificado (`data/arbol_completo.json`)
-El sistema parte de 8 archivos fuente modulares en `data/branches/*.json` y los compila en un único grafo normalizado (`data/arbol_completo.json`), diseñado para evitar colisiones de identificadores temporales (`temp_id`) y preservar la trazabilidad completa de fuentes y niveles de confianza.
+El sistema parte de 9 archivos fuente modulares en `data/branches/*.json` y los compila en un único grafo normalizado (`data/arbol_completo.json`), diseñado para evitar colisiones de identificadores temporales (`temp_id`) y preservar la trazabilidad completa de fuentes y niveles de confianza.
 
 ### Estructura raíz de `data/arbol_completo.json`
 - `metadata`: Fecha de compilación, versión del esquema, probando (`I0001`), archivos fuente procesados y reglas aplicadas.
@@ -26,7 +26,7 @@ El sistema parte de 8 archivos fuente modulares en `data/branches/*.json` y los 
    - Se normalizan los nombres eliminando diacríticos, signos de puntuación y espacios redundantes, aplicando además un diccionario explícito de alias documentados (por ejemplo, `Lorenzo Rivas` ↔ `José Lorenzo Rivas Meneses`; `Martina Cámara` ↔ `Martina Cámara y Pérez`; `Juan de la Cámara` ↔ `Juan Gómez Ruiz de la Cámara`; `Francisco de Montejo` ↔ `Francisco de Montejo el Mozo`).
    - Se valida compatibilidad cronológica y generacional antes de fusionar dos nodos en una misma entidad canónica.
 3. **Fusión con prioridad editorial:**
-   - Al fusionar dos o más registros, se aplica un orden de prioridad por rama (`nucleo` > `menendez_navarrete` > `porte_petit` > `camara_rivas` > `puentes_profundos` > `coloniales_yucatan` > `medieval_antiguo` > `sefaradi`) para seleccionar campos escalares cuando existen múltiples valores, prefiriendo además fechas completas (`YYYY-MM-DD`) sobre años aproximados (`ca. YYYY`) o nulos.
+   - Al fusionar dos o más registros, se aplica un orden de prioridad por rama (`nucleo` > `gonzalez_azuela` > `menendez_navarrete` > `porte_petit` > `camara_rivas` > `puentes_profundos` > `coloniales_yucatan` > `medieval_antiguo` > `sefaradi`) para seleccionar campos escalares cuando existen múltiples valores, prefiriendo además fechas completas (`YYYY-MM-DD`) sobre años aproximados (`ca. YYYY`) o nulos.
    - `sources`, `lineage_tags`, `spouse_refs` y `bio_notes` se combinan sin duplicados.
    - Para `confidence`, prevalece el nivel de mayor respaldo documental cuando la fusión proviene de una rama verificada, respetando las degradaciones explícitas de auditoría (ej. puente s. XVIII–XIX o línea materna abierta).
 4. **Puentes inter-rama explícitos:**

@@ -32,7 +32,7 @@ Este documento recoge la investigación genealógica verificada en fuentes públ
 
 ### Padres
 - **C.P. Javier Eduardo Cámara Menéndez** (Padre) — Contador Público, funcionario en SEGEY (CADIDO 2020) y propuesto en terna AIPEY ante el Congreso de Yucatán. *Confirmed*.
-- **Claudia Marcela Porte Petit González** (Madre) — Confirmada por el usuario; registrada en Mérida, Yucatán (Calle 7 #359-5, Xcumpich, CP 97204; asociada a Electrónica González en Sección Amarilla). *Confirmed*.
+- **Claudia Marcela Porte Petit González** (Madre) — Confirmada por el usuario; hija de **Adalberto Porte Petit González** y **Marcela González Azuela** (1949–fallecida). Registrada en Mérida, Yucatán (Calle 7 #359-5, Xcumpich, CP 97204; asociada a Electrónica González en Sección Amarilla). *Confirmed*.
 
 ### Tíos Paternos (9 hijos Cámara Menéndez y cónyuges)
 Fuente principal: Obituario de Héctor Humberto Cámara Rivas (*Diario de Yucatán*, 7 abr 2010, transcrito en `menendez-yucatan.blogspot.com`).

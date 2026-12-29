@@ -21,6 +21,7 @@ OUT_GED = ROOT / "data" / "arbol_camara_porte_petit.ged"
 
 BRANCH_PRIORITY = [
     "nucleo",
+    "gonzalez_azuela",
     "menendez_navarrete",
     "porte_petit",
     "camara_rivas",
@@ -52,6 +53,11 @@ NAME_ALIASES = {
     "fernando camara rivas": "fernando roger camara rivas",
     "marcela porte-petit": "claudia marcela porte petit gonzalez",
     "marcela porte petit": "claudia marcela porte petit gonzalez",
+    "luz maria azuela rivera": "maria de la luz azuela rivera",
+    "mariano azuela gonzalez": "jose mariano azuela gonzalez",
+    "carmen rivera torre": "maria del carmen rivera torre",
+    "carmen rivera de la torre": "maria del carmen rivera torre",
+    "evaristo azuela camarena": "jose evaristo azuela camarena",
 }
 
 

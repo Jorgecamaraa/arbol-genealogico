@@ -22,7 +22,7 @@
       "father_ref": null,
       "mother_ref": "PP_002",
       "spouse_refs": [],
-      "bio_notes": "Nodo ancla de la rama materna Porte Petit. Su hermana confirmada es Marcela Cámara Porte Petit (boda Oropesa Arjona-Correa Cámara, 20 jun 2021). El padre es C.P. Javier Eduardo Cámara Menéndez y la madre consta como Marcela Porte-Petit en el obituario de Héctor Humberto Cámara Rivas (reportado por @nucleo-familiar #8); el segundo apellido materno y el entronque documental exacto con la rama Porte-Petit de Veracruz/CDMX siguen abiertos.",
+      "bio_notes": "Nodo ancla de la rama materna Porte Petit. Su hermana confirmada es Marcela Cámara Porte Petit (boda Oropesa Arjona-Correa Cámara, 20 jun 2021). Su padre es C.P. Javier Eduardo Cámara Menéndez y su madre es Claudia Marcela Porte Petit González, hija de Adalberto Porte Petit González y Marcela González Azuela.",
       "confidence": "confirmed",
       "sources": [
         {
@@ -39,93 +39,35 @@
     },
     {
       "temp_id": "PP_002",
-      "full_name": "Marcela Porte-Petit",
-      "given_names": "Marcela",
-      "surname_paternal": "Porte-Petit",
-      "surname_maternal": "",
-      "sex": "F",
-      "birth_date": null,
-      "birth_place": null,
-      "death_date": null,
-      "death_place": null,
-      "is_living": true,
-      "generation_from_proband": 1,
-      "relationship_to_proband": "Madre del proband (segundo apellido por confirmar)",
-      "lineage_tags": ["porte-petit", "yucatan", "materna", "nucleo"],
-      "is_sephardic_ancestry_line": false,
-      "father_ref": null,
-      "mother_ref": null,
-      "spouse_refs": ["Javier Eduardo Cámara Menéndez"],
-      "bio_notes": "Citada como 'Marcela Porte-Petit', esposa de Javier Eduardo Cámara Menéndez, en el obituario de su suegro Héctor Humberto Cámara Rivas (Diario de Yucatán, 7 abr 2010, transcrito en menendez-yucatan.blogspot.com, reportado por @nucleo-familiar #8). Dos candidatas homónimas públicas en México requieren acta civil/matrimonial para desambiguación: (1) Claudia Marcela Porte Petit González (PP_003), registrada en Mérida, Yucatán; (2) Marcela Porte Petit Anduaga (PP_004), profesora del ITAM en CDMX. NO se asignan padres hasta verificar el segundo apellido.",
-      "confidence": "probable",
-      "sources": [
-        {
-          "title": "Obituario de Héctor Humberto Cámara Rivas — Diario de Yucatán (7 abr 2010, transcrito ene 2013)",
-          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
-          "type": "obituary"
-        }
-      ]
-    },
-    {
-      "temp_id": "PP_003",
       "full_name": "Claudia Marcela Porte Petit González",
       "given_names": "Claudia Marcela",
       "surname_paternal": "Porte Petit",
       "surname_maternal": "González",
       "sex": "F",
       "birth_date": null,
-      "birth_place": null,
+      "birth_place": "México",
       "death_date": null,
       "death_place": null,
       "is_living": true,
       "generation_from_proband": 1,
-      "relationship_to_proband": "Candidata #1 a madre del proband (NO confirmada; coincidencia de nombre Marcela Porte Petit y residencia en Mérida)",
-      "lineage_tags": ["porte-petit", "gonzalez", "yucatan", "materna", "candidata"],
-      "is_sephardic_ancestry_line": false,
-      "father_ref": null,
-      "mother_ref": null,
-      "spouse_refs": [],
-      "bio_notes": "Candidata principal para 'Marcela Porte-Petit' por residir en Mérida, Yucatán (Cll 7 #359-5, Xcumpich, CP 97204; asociada comercialmente a Electrónica González en Sección Amarilla). Posible hermana de Alejandro Porte Petit González (PP_005, CDMX) por compartir el raro binomio de apellidos, pero SIN acta pública que acredite parentesco entre ambos ni vínculo confirmado con PP_002 o con la familia Porte Petit Moreno.",
-      "confidence": "hypothesis",
+      "relationship_to_proband": "Madre del proband",
+      "lineage_tags": ["porte-petit", "gonzalez", "yucatan", "materna", "nucleo", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "Adalberto Porte Petit González",
+      "mother_ref": "Marcela González Azuela",
+      "spouse_refs": ["Javier Eduardo Cámara Menéndez"],
+      "bio_notes": "Madre confirmada del probando (citada como 'Marcela Porte-Petit' en el obituario de su suegro Héctor Humberto Cámara Rivas, Diario de Yucatán 2010). Hija de Adalberto Porte Petit González y Marcela González Azuela (confirmado por el probando el 2026-12-29; descartada la homónima Marcela Porte Petit Anduaga del ITAM).",
+      "confidence": "confirmed",
       "sources": [
+        {
+          "title": "Obituario de Héctor Humberto Cámara Rivas — Diario de Yucatán (7 abr 2010, transcrito ene 2013)",
+          "url_or_citation": "http://menendez-yucatan.blogspot.com/2013/01/hector-humberto-camara-rivas.html",
+          "type": "obituary"
+        },
         {
           "title": "Sección Amarilla — Porte Petit González Claudia Marcela (Mérida, Yucatán)",
           "url_or_citation": "https://www.seccionamarilla.com.mx/informacion/porte-petit-gonzalez-claudia-marcela/electronica-gonzalez/yucatan/merida/xcumpich/1004236920",
           "type": "primary"
-        }
-      ]
-    },
-    {
-      "temp_id": "PP_004",
-      "full_name": "Marcela Porte Petit Anduaga",
-      "given_names": "Marcela",
-      "surname_paternal": "Porte Petit",
-      "surname_maternal": "Anduaga",
-      "sex": "F",
-      "birth_date": null,
-      "birth_place": null,
-      "death_date": null,
-      "death_place": null,
-      "is_living": true,
-      "generation_from_proband": 1,
-      "relationship_to_proband": "Candidata #2 a madre del proband (NO confirmada; reside/ejerce en CDMX)",
-      "lineage_tags": ["porte-petit", "anduaga", "cdmx", "materna", "candidata"],
-      "is_sephardic_ancestry_line": false,
-      "father_ref": null,
-      "mother_ref": null,
-      "spouse_refs": [],
-      "bio_notes": "Profesora de Contabilidad en el Instituto Tecnológico Autónomo de México (ITAM), Ciudad de México (evaluaciones activas 2022–2025). Comparte el raro binomio 'Porte Petit Anduaga' con Verónica Porte Petit Anduaga (PP_006) y Ana Cecilia Porte Petit Anduaga (PP_007). Por ejercer en CDMX y no existir mención pública en Yucatán, es candidata secundaria frente a PP_003 hasta contar con acta civil.",
-      "confidence": "hypothesis",
-      "sources": [
-        {
-          "title": "Horarios ITAM — Profesores de Contabilidad (Marcela Porte Petit Anduaga)",
-          "url_or_citation": "https://horariositam.com/profesores.html",
-          "type": "primary"
-        },
-        {
-          "title": "MisProfesores.com — Marcela Porte-Petit (ITAM, Ciudad de México)",
-          "url_or_citation": "https://misprofesores.com/profesores/Marcela-PortePetit_15932",
-          "type": "press"
         }
       ]
     },
@@ -142,14 +84,14 @@
       "death_place": null,
       "is_living": true,
       "generation_from_proband": 1,
-      "relationship_to_proband": "Pariente colateral hipotético (posible hermano de candidata #1 Claudia Marcela Porte Petit González; no confirmado)",
+      "relationship_to_proband": "Posible tío materno (colateral Porte Petit González)",
       "lineage_tags": ["porte-petit", "gonzalez", "cdmx", "veracruz", "materna"],
       "is_sephardic_ancestry_line": false,
       "father_ref": null,
       "mother_ref": null,
       "spouse_refs": [],
-      "bio_notes": "Abogado penalista y electoral mexicano. Lic. en Derecho por la Universidad Marista (1997–2002), especialidad en Derecho Penal por la Escuela Libre de Derecho (2007–2008), diplomado UNAM; socio en Vázquez Porte Petit Abogados S.C. (2004–2008), investigador del INACIPE y Director General Jurídico y encargado de despacho en la FEPADE (2017). Autor en Tirant lo Blanch e IIJ-UNAM. Su vinculación con la dinastía de juristas Porte Petit (Celestino / Luis Octavio) y con Claudia Marcela Porte Petit González no está acreditada por acta pública.",
-      "confidence": "hypothesis",
+      "bio_notes": "Abogado penalista y electoral mexicano. Lic. en Derecho por la Universidad Marista (1997–2002), especialidad en Derecho Penal por la Escuela Libre de Derecho (2007–2008), diplomado UNAM; socio en Vázquez Porte Petit Abogados S.C. (2004–2008), investigador del INACIPE y Director General Jurídico y encargado de despacho en la FEPADE (2017). Autor en Tirant lo Blanch e IIJ-UNAM. Comparte el raro binomio 'Porte Petit González' con Claudia Marcela Porte Petit González, aunque falta acta pública que acredite hermandad directa.",
+      "confidence": "probable",
       "sources": [
         {
           "title": "El INACIPE opina — Alejandro Porte Petit González (16 dic 2009)",
@@ -170,69 +112,6 @@
           "title": "INE / FEPADE — Cuadernillo 01 en Materia de Delitos Electorales (mayo 2017)",
           "url_or_citation": "https://www.ine.mx/wp-content/uploads/2018/01/DECEyEC_001.-CUADERNILLO_01.pdf",
           "type": "primary"
-        }
-      ]
-    },
-    {
-      "temp_id": "PP_006",
-      "full_name": "Verónica Porte Petit Anduaga",
-      "given_names": "Verónica",
-      "surname_paternal": "Porte Petit",
-      "surname_maternal": "Anduaga",
-      "sex": "F",
-      "birth_date": null,
-      "birth_place": null,
-      "death_date": null,
-      "death_place": null,
-      "is_living": true,
-      "generation_from_proband": 1,
-      "relationship_to_proband": "Posible hermana de candidata #2 (Marcela Porte Petit Anduaga); relación con proband no confirmada",
-      "lineage_tags": ["porte-petit", "anduaga", "cdmx", "materna"],
-      "is_sephardic_ancestry_line": false,
-      "father_ref": null,
-      "mother_ref": null,
-      "spouse_refs": [],
-      "bio_notes": "Psicóloga (Universidad Iberoamericana) con posgrado en Teoría Psicoanalítica (CIEP); directora de Educación Financiera Citibanamex, presidenta del Consejo Directivo de la Comunidad Educativa Tomás Moro A.C. y directora operativa del Festival Internacional de Cine de Morelia (FICM). Comparte el raro binomio 'Porte Petit Anduaga' con Marcela y Ana Cecilia.",
-      "confidence": "hypothesis",
-      "sources": [
-        {
-          "title": "Feria EDUCA 2020 — Semblanza de Verónica Porte Petit Anduaga",
-          "url_or_citation": "https://educa.org.mx/FeriaEDUCA2020/speak4.php",
-          "type": "press"
-        },
-        {
-          "title": "FUNDACULT — Asistentes IX Encuentro (Verónica Porte Petit Anduaga, FICM)",
-          "url_or_citation": "https://fundacultencuentro.org/asistentes-ix-encuentro/",
-          "type": "press"
-        }
-      ]
-    },
-    {
-      "temp_id": "PP_007",
-      "full_name": "Ana Cecilia Porte Petit Anduaga",
-      "given_names": "Ana Cecilia",
-      "surname_paternal": "Porte Petit",
-      "surname_maternal": "Anduaga",
-      "sex": "F",
-      "birth_date": null,
-      "birth_place": null,
-      "death_date": null,
-      "death_place": null,
-      "is_living": true,
-      "generation_from_proband": 1,
-      "relationship_to_proband": "Posible hermana de candidata #2 (Marcela Porte Petit Anduaga); relación con proband no confirmada",
-      "lineage_tags": ["porte-petit", "anduaga", "cdmx", "materna"],
-      "is_sephardic_ancestry_line": false,
-      "father_ref": null,
-      "mother_ref": null,
-      "spouse_refs": [],
-      "bio_notes": "Funcionaria pública mexicana; directora de Bioenergéticos de la Secretaría de Energía (Sener) en 2018. Comparte el raro binomio 'Porte Petit Anduaga' con Marcela y Verónica.",
-      "confidence": "hypothesis",
-      "sources": [
-        {
-          "title": "El Financiero — México requiere 7 plantas de etanol (5 dic 2018)",
-          "url_or_citation": "https://www.elfinanciero.com.mx/economia/mexico-requiere-7-plantas-de-etanol-para-satisfacer-solo-el-40-de-la-demanda-hacia-2030-sener/",
-          "type": "press"
         }
       ]
     },
