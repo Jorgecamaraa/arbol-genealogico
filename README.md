@@ -12,31 +12,31 @@ Investigación genealógica documental, base de datos consolidada (`JSON` + `GED
 
 | Métrica | Valor exacto |
 | --- | --- |
-| **Individuos totales** | `341` |
-| **Familias** | `140` |
-| **Fuentes únicas verificadas** | `234` |
+| **Individuos totales** | `376` |
+| **Familias** | `159` |
+| **Fuentes únicas verificadas** | `251` |
 | **Rango generacional** | `0` – `45` |
 | **Rango temporal** | `s. VI` – `s. XXI` |
-| **Nodos con numeración Ahnentafel** | `45` |
+| **Nodos con numeración Ahnentafel** | `111` |
 | **Nodos marcados en ruta sefardí** | `27` |
 
 ### Desglose por Nivel de Confianza
 
 | Nivel | Cantidad | Porcentaje | Criterio |
 | --- | ---: | ---: | --- |
-| **`confirmed`** | `159` | `46.6%` | Respaldado por actas, obituarios, prensa oficial o cédulas/registros verificables |
-| **`probable`** | `170` | `49.9%` | Filiación consistente en bibliografía genealógica, bases académicas o reconstrucción sólida |
-| **`hypothesis`** | `12` | `3.5%` | Hipótesis abierta pendiente de acta primaria o resolución de eslabón documental |
+| **`confirmed`** | `187` | `49.7%` | Respaldado por actas, obituarios, prensa oficial o cédulas/registros verificables |
+| **`probable`** | `171` | `45.5%` | Filiación consistente en bibliografía genealógica, bases académicas o reconstrucción sólida |
+| **`hypothesis`** | `18` | `4.8%` | Hipótesis abierta pendiente de acta primaria o resolución de eslabón documental |
 
 ### Desglose por Rama (`branch_primary`)
 
 | Rama | Individuos | Descripción |
 | --- | ---: | --- |
 | `medieval_antiguo` | `112` | Dinastías medievales ibéricas, Plantagenet, Normandía, Wessex y Carolingios (Gen 15–45) |
+| `gonzalez_azuela` | `77` | Rama materna González Azuela (Coahuila → Los Altos de Jalisco → Navarra/Sevilla/Toledo, Gen 2–18) |
 | `porte_petit` | `47` | Rama materna Porte-Petit, Candaudap, Batiza y Troubel (Veracruz / Béarn, Francia) |
 | `menendez_navarrete` | `45` | Ascendencia Menéndez Navarrete (Asturias → Cuba → Yucatán) |
 | `nucleo` | `43` | Probando, hermana, padres, abuelos, 9 tíos Cámara Menéndez y 13 primos hermanos |
-| `gonzalez_azuela` | `42` | Rama materna González Azuela (Coahuila → Lagos de Moreno / Nueva Galicia, Gen 2–12) |
 | `camara_rivas` | `19` | Tronco Cámara Rivas, Cámara Gómez y Rivas Encalada en Yucatán |
 | `puentes_profundos` | `17` | Puentes documentales entre los siglos XVII y XIX en Yucatán |
 | `coloniales_yucatan` | `16` | Familias fundadoras coloniales de Yucatán (Cámara, Solís, Arellano, Montejo) |

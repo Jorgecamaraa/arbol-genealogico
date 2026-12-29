@@ -356,6 +356,7 @@ def apply_explicit_bridges(groups: list[dict], qtid_to_group: dict[str, int]):
          "Amalia Manuela Francisca de Paula Gutiérrez de la Concha Molina"),
         ("Carlos Arellano Ruelas", 14, "Íñigo de Arellano y Mendoza", "Ana de las Ruelas"),
         ("Francisca Montejo y Castillo", 14, "Francisco de Montejo el Mozo", "María Andrea del Castillo y Sanabria"),
+        ("Claudia Marcela Porte Petit González", 1, "Adalberto Porte Petit González", "Marcela González Azuela"),
     ]
 
     for child_n, child_g, dad_n, mom_n in bridges:
@@ -370,12 +371,10 @@ def apply_explicit_bridges(groups: list[dict], qtid_to_group: dict[str, int]):
             groups[cidx]["_mother_idx"] = midx
 
     # Reglas de auditoría (#30):
-    # 1. Claudia Marcela Porte Petit González: confirmed, sin padres asignados desde PP_002
+    # 1. Claudia Marcela Porte Petit González: confirmed (padres confirmados por el usuario)
     cmpp = find_idx("Claudia Marcela Porte Petit González", 1)
     if cmpp is not None:
         groups[cmpp]["confidence"] = "confirmed"
-        groups[cmpp]["_father_idx"] = None
-        groups[cmpp]["_mother_idx"] = None
 
     # 2. Santiago Bolio Justiniani: mantener hypothesis como enlace al probando
     sbj = find_idx("Santiago Bolio Justiniani")

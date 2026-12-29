@@ -1,6 +1,6 @@
 # Guía Completa de tu Árbol Genealógico — Jorge Eduardo Cámara Porte Petit
 
-> **Resumen ejecutivo:** Tu árbol genealógico compilado reúne **341 individuos**, **140 familias** y **234 fuentes únicas** a lo largo de **45 generaciones** (del siglo VI al siglo XXI), conectando Yucatán, Coahuila, Los Altos de Jalisco, Veracruz, Cuba, Asturias, el Béarn francés, Castilla y la Europa altomedieval.
+> **Resumen ejecutivo:** Tu árbol genealógico compilado reúne **376 individuos**, **159 familias** y **251 fuentes únicas** a lo largo de **45 generaciones** (del siglo VI al siglo XXI), con **111 ancestros directos con numeración Ahnentafel continua**, conectando Yucatán, Coahuila, Los Altos de Jalisco, Aguascalientes, Veracruz, Cuba, Asturias, el Béarn francés, Pamplona (Navarra), Triana (Sevilla), Toledo y la Europa altomedieval.
 
 ---
 
@@ -8,9 +8,9 @@
 
 Cada persona y vínculo del repositorio está clasificado bajo un estándar estricto de evidencia genealógica:
 
-- **Confirmado (`confirmed`, 159 personas):** Acreditado por acta civil/parroquial, esquela, fuente académica directa o testimonio directo tuyo (por ejemplo, tus padres, abuelos y las 7 generaciones *González Azuela* cotejadas en FamilySearch y Seminario Sanchiz IIH-UNAM).
-- **Probable (`probable`, 170 personas):** Convergencia sólida de fuentes secundarias o historiografía clásica sin acta primaria individual en mano (por ejemplo, la línea nobiliaria medieval castellano-europea vía *Salazar y Castro* / *RAH*, o el entronque *Cámara* del siglo XVIII-XIX).
-- **Hipótesis (`hypothesis`, 12 personas):** Puentes abiertos que requieren acta civil post-1930 o parroquial para cerrarse definitivamente (nunca inventamos un enlace cuando falta el documento).
+- **Confirmado (`confirmed`, 187 personas):** Acreditado por acta civil/parroquial, esquela, fuente académica directa o testimonio directo tuyo (por ejemplo, tus padres, abuelos y las 14 generaciones continuas *González Azuela → Romo de Vivar → Ruiz de Esparza → Tiscareño → Gabay* cotejadas en FamilySearch, WikiTree parroquial y Seminario Sanchiz IIH-UNAM).
+- **Probable (`probable`, 171 personas):** Convergencia sólida de fuentes secundarias o historiografía clásica sin acta primaria individual en mano (por ejemplo, la línea nobiliaria medieval castellano-europea vía *Salazar y Castro* / *RAH*, o el entronque *Cámara* del siglo XVIII-XIX).
+- **Hipótesis (`hypothesis`, 18 personas):** Puentes abiertos que requieren acta civil post-1930, parroquial o resolución historiográfica (como la filiación exacta de *Petronila de Moctezuma* hacia *Moctezuma II* en Gen 15–18).
 
 ---
 
@@ -59,16 +59,16 @@ Gen 0 (Tú y tu hermana)
 - **Tu abuelo materno:** **Adalberto Porte Petit González** (Gen 2, confirmado). Aún falta el acta civil post-1930 que confirme cuál hijo de la generación 1900–1915 fue su padre (por ejemplo, dentro de la descendencia de **Georges Adalberto Porte-Petit Troubel** `1871–1949` o su hijo el penalista **Pedro Celestino Porte-Petit Candaudap** `1910–2002`).
 - **Origen real en Francia (ss. XVII–XIX):** El apellido compuesto **Porte-Petit** nació en **Cardesse** (Béarn, *Pyrénées-Atlantiques*) al unir dos nombres de casa rurales (*dit*): **Jean Laborde dit Porte** (`n. 1767`) × **Hélainne Guirault ditte de Petit** → **Joseph Porte dit Petit** (`1805–1869`) × **Claire Casaurang** (`1807–`) → **Jean Porte-Petit Casaurang** (`1840–1888`), emigrado a Minatitlán/Córdoba, Veracruz a los 16 años en 1856, alcanzando hasta **Pierre Lostal × Marie Laurence** (`m. <1718`, Gen 9 en Moumour/Urdos).
 
-### Rama 4 · Materna Norteña y Alteña: González Azuela (Coahuila → Los Altos de Jalisco, Gen 2 → Gen 12)
-Tu información sobre **Marcela González Azuela** desbloqueó una de las ramas más documentadas e ilustres de México:
-- **Bisabuelos (Gen 3):** **Dr. Antonio González Cárdenas** (`1908-08-26`, San Pedro de las Colonias, Coahuila – `1977-01-16`, CDMX; Oficial Mayor del Depto. del D.F. en 1950 e Hijo Predilecto de Lagos de Moreno) × **María de la Luz ("Luz María") Azuela Rivera** (`1911–1998`, Lagos de Moreno).
-- **Tatarabuelos en Coahuila (Gen 4):** **José Ramón González Cárdenas** (`1873–1958`) × **Josefa Cárdenas Rodríguez** (`1880–1972`).
-- **Tatarabuelos en Jalisco (Gen 4):** **Dr. José Mariano Azuela González** (`1873–1952`, Lagos de Moreno – CDMX), médico y célebre autor de ***Los de abajo*** (1915), fundador de El Colegio Nacional y sepultado en la Rotonda de las Personas Ilustres × **María del Carmen Rivera Torre** (`ca. 1876–1971`), sobrina del historiador **Pbro. Agustín Rivera San Román** (`1824–1916`).
-- **Raíces en Nueva Galicia (Gen 5 → Gen 12):**
-  - **Gen 5:** **José Evaristo Azuela Camarena** (`1826–1891`) × **Paulina González Romo de Vivar** (`1849–1937`); **Antonio Rivera San Román** (`1832–`) × **Julia Torre Ramírez**.
-  - **Gen 6:** **Mariano Azuela Tello de Orozco** (`1790–`) × **Bárbara Camarena Tello de Orozco** (`1794–`); **José María González Soto** (`1818–`) × **María Cleofás Romo de Vivar Martín del Campo**; **Pedro Rivera Jiménez** (Chiclana de la Frontera, Cádiz) × **María Eustacia San Román Padilla** (`1799–`).
-  - **Gen 7–9:** **Marcos Azuela Saráchaga** × **María Rafaela Tello de Orozco Aceves** → **Fernando Antonio Tello de Orozco** (`1724–`) × **María de Jesús Aceves Gutiérrez de Hermosillo** (`1733–`) → **Agustín Tello de Orozco Mora** (`1661–`) × **María Josefa Apolonia Hurtado de Mendoza**; además de **Ignacio Romo de Vivar Aranda** × **Ana María Cenobia Martín del Campo Pérez** (`1803–`).
-  - **Gen 12 (ancla colonial):** **Capitán Diego Romo de Vivar y Pérez** (`1589`, Rielves, Toledo – `1659`, Parral), patriarca del linaje *Romo de Vivar* de Los Altos de Jalisco.
+### Rama 4 · Materna Norteña, Alteña y Virreinal: González Azuela (Coahuila → Jalisco → Navarra/Sevilla/Toledo, Gen 2 → Gen 18)
+Tu información sobre **Marcela González Azuela** desbloqueó una cadena continua **sin saltos** desde ti (`Gen 0`) hasta el siglo XVI (`Gen 14`, **111 ancestros con número Ahnentafel**):
+- **Bisabuelos (`Gen 3`):** **Dr. Antonio González Cárdenas** (`1908-08-26`, San Pedro de las Colonias, Coahuila – `1977-01-16`, CDMX; Oficial Mayor del Depto. del D.F. en 1950 e Hijo Predilecto de Lagos de Moreno) × **María de la Luz ("Luz María") Azuela Rivera** (`1911–1998`, Lagos de Moreno).
+- **Tatarabuelos en Coahuila (`Gen 4`):** **José Ramón González Cárdenas** (`1873–1958`) × **Josefa Cárdenas Rodríguez** (`1880–1972`).
+- **Tatarabuelos en Jalisco (`Gen 4`):** **Dr. José Mariano Azuela González** (`1873–1952`, Lagos de Moreno – CDMX), médico y célebre autor de ***Los de abajo*** (1915), fundador de El Colegio Nacional y sepultado en la Rotonda de las Personas Ilustres × **María del Carmen Rivera Torre** (`ca. 1876–1971`), sobrina del historiador **Pbro. Agustín Rivera San Román** (`1824–1916`).
+- **Los Altos de Jalisco y Aguascalientes (`Gen 5` → `Gen 14`, `confirmed`):**
+  - **Gen 5–7:** **José Evaristo Azuela Camarena** (`1826–1891`) × **Paulina González Romo de Vivar** (`1849–1937`); **Mariano Azuela Tello de Orozco** (`1790`) × **Bárbara Camarena Tello de Orozco** (`1794`); **Pedro Rivera Jiménez** (Chiclana de la Frontera, Cádiz) × **María Eustacia San Román Padilla** (`1799`); **Ignacio Romo de Vivar Aranda** × **Ana María Cenobia Martín del Campo Pérez** (`1803`).
+  - **Gen 8–10:** **José Salvador Romo de Vivar Gallardo** (`1752`) × **María del Carmen Trinidad Aranda Moreno** (`1761`) → **Cristóbal Romo de Vivar Lomelín** (`1710–1800`) × **Nicolasa Gallardo Sánchez de Porras** (`1717–1759`) → **José Romo de Vivar Ruiz de Esparza** (`1677–1744`) × **Matiana Lomelín Pedroza** (`1683`), además de **Agustín Tello de Orozco Mora** (`1661`, `Gen 9`).
+  - **Gen 11–14 (Aguascalientes → Toledo, Sevilla y Navarra):** **Capitán Pedro Romo de Vivar** (`1634–1691`) × **Lorenza Ruiz de Esparza** (`1636–1692`) → **Capitán Diego Romo de Vivar y Pérez** (`1589–1659`, Rielves, Toledo) × **María Rangel Peguero Ortiz** (`1602–1659`), **Luis Tiscareño de Molina** (`1600–1660`, Triana, Sevilla) × **Lorenza Ruiz de Esparza Navarro de Gabay** (`1605–1690`) → **Lope Ruiz de Esparza Eguinoa** (`1569–1651`, Pamplona, Navarra) × **Ana Francisca Gabay Navarro de Moctezuma** (`1577–1652`) → **Martín Navarro de Gabay** (Valle de Roncal, Navarra) × **Petronila de Moctezuma** (`ca. 1555–1628`).
+  - **Gen 15–18 (`hypothesis` historiográfica):** Las probanzas coloniales de Nueva Galicia citan a **Petronila de Moctezuma** como nieta de **Moctezuma II Xocoyotzin** (`1466–1520`) vía **Leonor de Valderrama y Moctezuma** × **Diego Arias de Sotelo**; como historiadores modernos (*Escobar y Olmedo*; *Reynoso Márquez*) señalan la falta de mención en testamentos primarios, este entronque mexica se mantiene rigurosamente marcado como **`hypothesis`**.
 
 ---
 
