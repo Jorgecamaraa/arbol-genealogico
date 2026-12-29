@@ -4,8 +4,8 @@
 Construir, verificar y compilar el árbol genealógico integral y documentado de **Jorge Eduardo Cámara Porte Petit** (probando, Gen 0), unificando sus líneas paternas (Cámara, Rivas, Menéndez, Navarrete y enlaces coloniales/medievales) y maternas (Porte-Petit, Candaudap, Troubel, González), con especial atención documental al objetivo de investigar la posible **ascendencia judía sefardí por el lado materno** (**Claudia Marcela Porte Petit González**, Gen 1).
 
 ## 2. Mapa de directorios
-- `research/`: Reportes narrativos por rama (`01_nucleo_y_tios.md` a `08_ascendencia_medieval_y_antigua.md`) y auditoría independiente de fuentes (`99_auditoria_fuentes.md`).
-- `data/branches/`: Datasets JSON modulares por rama (`nucleo.json`, `camara_rivas.json`, `menendez_navarrete.json`, `porte_petit.json`, `sefaradi.json`, `coloniales_yucatan.json`, `puentes_profundos.json`, `medieval_antiguo.json`).
+- `research/`: Reportes narrativos por rama (`01_nucleo_y_tios.md` a `09_rama_gonzalez_azuela.md`) y auditoría independiente de fuentes (`99_auditoria_fuentes.md`).
+- `data/branches/`: Datasets JSON modulares por rama (`nucleo.json`, `gonzalez_azuela.json`, `menendez_navarrete.json`, `porte_petit.json`, `camara_rivas.json`, `sefaradi.json`, `coloniales_yucatan.json`, `puentes_profundos.json`, `medieval_antiguo.json`).
 - `data/`: Archivos compilados unificados:
   - `data/arbol_completo.json`: Grafo genealógico completo, deduplicado, con IDs canónicos (`I0001`…), familias (`F0001`…), `ahnentafel` y bloque `stats`.
   - `data/arbol_camara_porte_petit.ged`: Exportación estándar **GEDCOM 5.5.1** en UTF-8.

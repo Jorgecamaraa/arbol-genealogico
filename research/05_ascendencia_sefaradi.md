@@ -6,16 +6,13 @@ Este documento analiza de forma exhaustiva y documental la meta principal del us
 
 ---
 
-## 1. Evaluación de la Línea Materna Directa (González — Yucatán / México)
+## 1. Evaluación de la Línea Materna Directa (Porte Petit González → González Azuela)
 
-- **Nexo confirmado (Gen 1)**: **Claudia Marcela Porte Petit González** (Mérida, Yucatán; asociada comercialmente a *Electrónica González* en Xcumpich, Calle 7 #359-5, CP 97204, empresa de electrónica y audio fundada en Mérida con sucursales en Centro y Xcumpich).
-- **Posible hermano/colateral (Gen 1)**: **Mtro. Alejandro Porte Petit González** (Lic. Derecho Univ. Marista 1997–2002, Mtro. INACIPE, ex Director Jurídico de la FEPADE 2017, autor en IIJ-UNAM y Tirant Lo Blanch).
-- **Estado del eslabón (Gen 2–3)**: En fuentes públicas abiertas (Diario Oficial de Yucatán, Reforma esquelas, Diario de Xalapa, El Sol de Córdoba, FamilySearch, Geneanet, tesis UNAM/IIJ) **no aparecen los nombres de los padres** de Claudia Marcela ni de Alejandro Porte Petit González debido a la privacidad legal de actas civiles posteriores a 1930/1950.
-- **Implicación para la hipótesis sefardí**:
-  - La línea materna directa (*mitocondrial* / apellido **González** de la madre de Claudia Marcela) es actualmente la **ruta abierta más plausible** para albergar la tradición familiar sefardí, ya sea por:
-    1. Inmigración judía sefardí o judeo-levantina/mediterránea de los siglos XIX–XX en México (Yucatán, Veracruz, CDMX), o
-    2. Ascendencia criptojudía/judeoconversa novohispana documentada en el noreste (Nuevo León/Coahuila) o centro-golfo (Veracruz/Puebla/Yucatán).
-  - Sin embargo, al estar bloqueados los nombres de los abuelos maternos tras la privacidad del Registro Civil, esta ruta permanece en nivel **`hypothesis`** hasta obtener el acta de nacimiento de Claudia Marcela.
+- **Nexo confirmado (Gen 1 → Gen 2):** **Claudia Marcela Porte Petit González** (Mérida, Yucatán) es hija de **Adalberto Porte Petit González** y **Marcela González Azuela** (`1949–fallecida`, FamilySearch `KK1G-SV8`).
+- **Tres vectores documentales para la tradición sefardí/judeoconversa materna:**
+  1. **Vector Los Altos de Jalisco / Nueva Galicia (Gen 3 → Gen 9+):** Por **Marcela González Azuela**, hija de **María de la Luz Azuela Rivera** (`1911–1998`) y nieta del escritor **Dr. José Mariano Azuela González** (`1873–1952`) × **María del Carmen Rivera Torre** (`ca. 1876–1971`). Los linajes alteños documentados (*Azuela*, *Tello de Orozco*, *Camarena*, *Romo de Vivar*, *Martín del Campo*, *Aceves*, *Hurtado de Mendoza*) pertenecen a las redes endogámicas coloniales de Nueva Galicia (Mariano González-Leal, *Retoños de España en la Nueva Galicia*, 1985; Martha Durón Jiménez, *Familias Endogámicas en Saltillo y los Altos de Jalisco*, 2005). No constituyen prueba sefardí automática por apellido, pero abren un camino archivístico concreto hacia los archivos diocesanos de Guadalajara y Aguascalientes (ss. XVI–XVIII).
+  2. **Vector Coahuila / Noreste Novohispano (Gen 3 → Gen 4+):** Por **Dr. Antonio González Cárdenas** (`1908–1977`, San Pedro de las Colonias, Coahuila), hijo de **José Ramón González Cárdenas** (`1873–1958`) × **Josefa Cárdenas Rodríguez** (`1880–1972`). Si el entronque coahuilense (Gen 5+) conecta con las familias fundadoras de Saltillo y el Nuevo Reino de León (**Marcos Alonso de la Garza y del Arcón**, **Constanza de la Garza**, **Capitán Alberto del Canto**, **Luis Carvajal**), existe amplia historiografía inquisitorial documentada (AGN Ramo Inquisición; Stanley M. Hordes, *To the End of the Earth*; Seymour B. Liebman).
+  3. **Vector Porte-Petit González / Batiza (Gen 2 → Gen 4+):** Pendiente de acta civil post-1930 para **Adalberto Porte Petit González** y de exploración en archivos de Veracruz (Córdoba/Tlacotalpan) para **Inés Batiza**.
 
 ---
 

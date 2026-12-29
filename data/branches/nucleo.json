@@ -121,10 +121,10 @@
       "relationship_to_proband": "Madre",
       "lineage_tags": ["nucleo", "porte-petit", "gonzalez", "yucatan", "sefaradi"],
       "is_sephardic_ancestry_line": true,
-      "father_ref": null,
-      "mother_ref": null,
+      "father_ref": "Adalberto Porte Petit González",
+      "mother_ref": "Marcela González Azuela",
       "spouse_refs": ["NUC_003"],
-      "bio_notes": "Madre del probando (confirmada por el usuario; citada como Marcela Porte-Petit en obituario 2010). Asociada a Electrónica González en Xcumpich, Mérida (Calle 7 #359-5, CP 97204).",
+      "bio_notes": "Madre del probando (confirmada por el usuario; citada como Marcela Porte-Petit en obituario 2010). Hija de Adalberto Porte Petit González y Marcela González Azuela (confirmado por el probando el 2026-12-29). Asociada a Electrónica González en Xcumpich, Mérida (Calle 7 #359-5, CP 97204).",
       "confidence": "confirmed",
       "sources": [
         {

@@ -1,0 +1,1260 @@
+{
+  "branch_id": "gonzalez_azuela",
+  "owner_worker": "coordinador",
+  "updated_at": "2026-12-29",
+  "persons": [
+    {
+      "temp_id": "GAZ_001",
+      "full_name": "Adalberto Porte Petit González",
+      "given_names": "Adalberto",
+      "surname_paternal": "Porte Petit",
+      "surname_maternal": "González",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": null,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Abuelo materno",
+      "lineage_tags": ["porte-petit", "gonzalez", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_002"],
+      "bio_notes": "Abuelo materno del probando (confirmado directamente por el usuario: 'Los Padres de Marcela son Marcela Gonzalez Azuela y Adalberto Porte Petit Gonzalez'). Padre de Claudia Marcela Porte Petit González. En registros públicos pre-1930 (Sanchiz IIH-UNAM) existen tres entradas de privacidad civil bajo Georges Adalberto Porte-Petit Troubel (1871-1949), por lo que la conexión exacta entre Adalberto Porte Petit González (Gen 2) y la generación de 1900-1915 permanece abierta a acta civil post-1930.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Confirmación directa del usuario (probando) sobre los padres de Claudia Marcela Porte Petit González",
+          "url_or_citation": "Testimonio directo del probando Jorge Eduardo Cámara Porte Petit (2026-12-29): padres de Claudia Marcela Porte Petit González son Adalberto Porte Petit González y Marcela González Azuela",
+          "type": "family_testimony"
+        },
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Rama Porte-Petit",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=porte+petit+troubel&p=georges+adalberto",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_002",
+      "full_name": "Marcela González Azuela",
+      "given_names": "Marcela",
+      "surname_paternal": "González",
+      "surname_maternal": "Azuela",
+      "sex": "F",
+      "birth_date": "1949",
+      "birth_place": "México",
+      "death_date": null,
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "gonzalez", "coahuila", "jalisco", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_003",
+      "mother_ref": "GAZ_004",
+      "spouse_refs": ["GAZ_001"],
+      "bio_notes": "Abuela materna del probando. Confirmada por el usuario y cotejada en FamilySearch (ID KK1G-SV8: Marcela González Azuela, 1949-fallecida), hija del Dr. Antonio González Cárdenas y de María de la Luz Azuela Rivera, y hermana del Dr. Óscar González Azuela (Cronista Oficial de Lagos de Moreno).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch Tree — Marcela González Azuela (KK1G-SV8)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/KK1G-SV8/marcela-gonzalez-azuela",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Confirmación directa del usuario (probando) sobre los padres de Claudia Marcela Porte Petit González",
+          "url_or_citation": "Testimonio directo del probando Jorge Eduardo Cámara Porte Petit (2026-12-29)",
+          "type": "family_testimony"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_003",
+      "full_name": "Antonio González Cárdenas",
+      "given_names": "Antonio",
+      "surname_paternal": "González",
+      "surname_maternal": "Cárdenas",
+      "sex": "M",
+      "birth_date": "1908-08-26",
+      "birth_place": "San Pedro de las Colonias, Coahuila, México",
+      "death_date": "1977-01-16",
+      "death_place": "Ciudad de México, México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Bisabuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "gonzalez", "coahuila", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_009",
+      "mother_ref": "GAZ_010",
+      "spouse_refs": ["GAZ_004"],
+      "bio_notes": "Médico y funcionario público (Oficial Mayor del Departamento del Distrito Federal durante la administración de Miguel Alemán Valdés, 1950). Nombrado Hijo Predilecto de Lagos de Moreno. Hijo de José Ramón González Cárdenas y Josefa Cárdenas Rodríguez (no confundir con homónimo Antonio González Cárdenas casado en 1886 en Sanchiz).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch — Dr. Antonio González Cárdenas (1908-1977)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/KK1G-SV8/marcela-gonzalez-azuela",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "Diario Oficial de la Federación (30 de enero de 1950) — Oficial Mayor del DDF Dr. Antonio González Cárdenas",
+          "url_or_citation": "https://www.dof.gob.mx/index_113.php?year=1950&month=01&day=30",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_004",
+      "full_name": "María de la Luz Azuela Rivera",
+      "given_names": "María de la Luz",
+      "surname_paternal": "Azuela",
+      "surname_maternal": "Rivera",
+      "sex": "F",
+      "birth_date": "1911",
+      "birth_place": "Lagos de Moreno, Jalisco, México",
+      "death_date": "1998",
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Bisabuela materna",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "jalisco", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_011",
+      "mother_ref": "GAZ_012",
+      "spouse_refs": ["GAZ_003"],
+      "bio_notes": "Conocida en la familia como 'Luz María' Azuela Rivera. Nacida en 1911 según Sanchiz (1914 en algunas transcripciones de FamilySearch). Hija del escritor y médico Dr. José Mariano Azuela González y de María del Carmen Rivera Torre.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — María de la Luz Azuela Rivera",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=azuela+gonzalez&p=mariano",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch — María de la Luz Azuela Rivera",
+          "url_or_citation": "https://ancestors.familysearch.org/es/KK1G-SV8/marcela-gonzalez-azuela",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_005",
+      "full_name": "Luz María González Azuela",
+      "given_names": "Luz María",
+      "surname_paternal": "González",
+      "surname_maternal": "Azuela",
+      "sex": "F",
+      "birth_date": "1937",
+      "birth_place": "México",
+      "death_date": "2022",
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tía abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "gonzalez"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_003",
+      "mother_ref": "GAZ_004",
+      "spouse_refs": [],
+      "bio_notes": "Hermana mayor de Marcela González Azuela; conocida como 'Lucha'.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch KK1G-SV8 — Hermanos González Azuela",
+          "url_or_citation": "https://ancestors.familysearch.org/es/KK1G-SV8/marcela-gonzalez-azuela",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_006",
+      "full_name": "María Rosa González Azuela",
+      "given_names": "María Rosa",
+      "surname_paternal": "González",
+      "surname_maternal": "Azuela",
+      "sex": "F",
+      "birth_date": "1942",
+      "birth_place": "México",
+      "death_date": "2002",
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tía abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "gonzalez"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_003",
+      "mother_ref": "GAZ_004",
+      "spouse_refs": [],
+      "bio_notes": "Hermana de Marcela González Azuela.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch KK1G-SV8 — Hermanos González Azuela",
+          "url_or_citation": "https://ancestors.familysearch.org/es/KK1G-SV8/marcela-gonzalez-azuela",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_007",
+      "full_name": "José Antonio González Azuela",
+      "given_names": "José Antonio",
+      "surname_paternal": "González",
+      "surname_maternal": "Azuela",
+      "sex": "M",
+      "birth_date": "1945",
+      "birth_place": "México",
+      "death_date": "2026",
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tío abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "gonzalez"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_003",
+      "mother_ref": "GAZ_004",
+      "spouse_refs": [],
+      "bio_notes": "Hermano de Marcela González Azuela (transcrito erróneamente como 'Gómez Azuela' en un registro secundario de FamilySearch).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch KK1G-SV8 — Hermanos González Azuela",
+          "url_or_citation": "https://ancestors.familysearch.org/es/KK1G-SV8/marcela-gonzalez-azuela",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_008",
+      "full_name": "Óscar González Azuela",
+      "given_names": "Óscar",
+      "surname_paternal": "González",
+      "surname_maternal": "Azuela",
+      "sex": "M",
+      "birth_date": "1955",
+      "birth_place": "Lagos de Moreno, Jalisco, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": true,
+      "generation_from_proband": 2,
+      "relationship_to_proband": "Tío abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "gonzalez", "jalisco"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_003",
+      "mother_ref": "GAZ_004",
+      "spouse_refs": [],
+      "bio_notes": "Médico veterinario, escritor e historiador; Cronista Oficial de Lagos de Moreno y Secretario de la Academia de Historia de la Sociedad Mexicana de Geografía y Estadística (SMGE). Hermano de Marcela González Azuela.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Cronistas Oficiales — Semblanza del Dr. Óscar González Azuela",
+          "url_or_citation": "https://cronistasoficiales.com/oscar-gonzalez-azuela/",
+          "type": "biography"
+        },
+        {
+          "title": "UDG TV — Entrevista al Cronista Óscar González Azuela sobre la familia Azuela",
+          "url_or_citation": "https://udgtv.com/noticias/lagos-de-moreno/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_009",
+      "full_name": "José Ramón González Cárdenas",
+      "given_names": "José Ramón",
+      "surname_paternal": "González",
+      "surname_maternal": "Cárdenas",
+      "sex": "M",
+      "birth_date": "1873",
+      "birth_place": "Coahuila, México",
+      "death_date": "1958",
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Tatarabuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "gonzalez", "coahuila", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_010"],
+      "bio_notes": "Tatarabuelo materno del probando (rama Coahuila). Padre del Dr. Antonio González Cárdenas y de Tiburcio, Elisa, Ramón, Ernesto y Rodolfo González Cárdenas.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch G8LK-CBY / KK1G-SV8 — José Ramón González Cárdenas (1873-1958)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/G8LK-CBY/rodolfo-gonzalez-cardenas",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_010",
+      "full_name": "Josefa Cárdenas Rodríguez",
+      "given_names": "Josefa",
+      "surname_paternal": "Cárdenas",
+      "surname_maternal": "Rodríguez",
+      "sex": "F",
+      "birth_date": "1880",
+      "birth_place": "Coahuila, México",
+      "death_date": "1972",
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Tatarabuela materna",
+      "lineage_tags": ["gonzalez_azuela", "coahuila", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_009"],
+      "bio_notes": "Tatarabuela materna del probando (rama Coahuila). Esposa de José Ramón González Cárdenas.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch G8LK-CBY — Josefa Cárdenas Rodríguez (1880-1972)",
+          "url_or_citation": "https://ancestors.familysearch.org/es/G8LK-CBY/rodolfo-gonzalez-cardenas",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_011",
+      "full_name": "José Mariano Azuela González",
+      "given_names": "José Mariano",
+      "surname_paternal": "Azuela",
+      "surname_maternal": "González",
+      "sex": "M",
+      "birth_date": "1873-01-01",
+      "birth_place": "Lagos de Moreno, Jalisco, México",
+      "death_date": "1952-03-01",
+      "death_place": "Ciudad de México, México",
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Tatarabuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "jalisco", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_019",
+      "mother_ref": "GAZ_020",
+      "spouse_refs": ["GAZ_012"],
+      "bio_notes": "Célebre médico y escritor mexicano, autor de 'Los de abajo' (1915), iniciador de la novela de la Revolución Mexicana. Miembro fundador de El Colegio Nacional y sepultado en la Rotonda de las Personas Ilustres. Director de Educación Pública de Jalisco y Teniente Coronel médico con Julián Medina.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Mariano Azuela González",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=azuela+gonzalez&p=mariano",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "El Colegio Nacional — Semblanza de Mariano Azuela",
+          "url_or_citation": "https://colnal.mx/integrantes/mariano-azuela/",
+          "type": "biography"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_012",
+      "full_name": "María del Carmen Rivera Torre",
+      "given_names": "María del Carmen",
+      "surname_paternal": "Rivera",
+      "surname_maternal": "Torre",
+      "sex": "F",
+      "birth_date": "1876",
+      "birth_place": "Lagos de Moreno, Jalisco, México",
+      "death_date": "1971-08-05",
+      "death_place": "Ciudad de México, México",
+      "is_living": false,
+      "generation_from_proband": 4,
+      "relationship_to_proband": "Tatarabuela materna",
+      "lineage_tags": ["gonzalez_azuela", "rivera", "jalisco", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_021",
+      "mother_ref": "GAZ_022",
+      "spouse_refs": ["GAZ_011"],
+      "bio_notes": "Casada con el Dr. Mariano Azuela González el 14 de septiembre de 1899 en Lagos de Moreno, Jalisco. Sobrina del historiador Pbro. Agustín Rivera San Román. Fallecida en Ciudad de México a los ca. 95 años.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Carmen Rivera Torre",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=rivera+torre&p=carmen",
+          "type": "genealogy_db"
+        },
+        {
+          "title": "FamilySearch — Registro de defunción de Carmen Rivera Torre (1971)",
+          "url_or_citation": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RGV-9L9S?i=463&cc=1923424",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_013",
+      "full_name": "Rodolfo González Cárdenas",
+      "given_names": "Rodolfo",
+      "surname_paternal": "González",
+      "surname_maternal": "Cárdenas",
+      "sex": "M",
+      "birth_date": "1915-03-18",
+      "birth_place": "Coahuila, México",
+      "death_date": "1988-11-07",
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Hermano de bisabuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "gonzalez", "coahuila"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_009",
+      "mother_ref": "GAZ_010",
+      "spouse_refs": [],
+      "bio_notes": "Hermano del Dr. Antonio González Cárdenas; casado con Beatriz Fernández Aguirre el 8 de febrero de 1947 en Torreón, Coahuila.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch G8LK-CBY — Rodolfo González Cárdenas",
+          "url_or_citation": "https://ancestors.familysearch.org/es/G8LK-CBY/rodolfo-gonzalez-cardenas",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_014",
+      "full_name": "Tiburcio González Cárdenas",
+      "given_names": "Tiburcio",
+      "surname_paternal": "González",
+      "surname_maternal": "Cárdenas",
+      "sex": "M",
+      "birth_date": "1898",
+      "birth_place": "Coahuila, México",
+      "death_date": "1992",
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Hermano de bisabuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "gonzalez", "coahuila"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_009",
+      "mother_ref": "GAZ_010",
+      "spouse_refs": [],
+      "bio_notes": "Hermano mayor del Dr. Antonio González Cárdenas.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "FamilySearch G8LK-CBY — Hermanos González Cárdenas",
+          "url_or_citation": "https://ancestors.familysearch.org/es/G8LK-CBY/rodolfo-gonzalez-cardenas",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_015",
+      "full_name": "Salvador Azuela Rivera",
+      "given_names": "Salvador",
+      "surname_paternal": "Azuela",
+      "surname_maternal": "Rivera",
+      "sex": "M",
+      "birth_date": "1902-09-04",
+      "birth_place": "Lagos de Moreno, Jalisco, México",
+      "death_date": "1983-09-07",
+      "death_place": "Ciudad de México, México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Hermano de bisabuela materna",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "jalisco"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_011",
+      "mother_ref": "GAZ_012",
+      "spouse_refs": [],
+      "bio_notes": "Escritor, catedrático, director del Fondo de Cultura Económica y miembro de la Academia Mexicana de la Lengua. Hermano de María de la Luz Azuela Rivera.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Salvador Azuela Rivera",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=azuela+gonzalez&p=mariano",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_016",
+      "full_name": "Mariano Azuela Rivera",
+      "given_names": "Mariano",
+      "surname_paternal": "Azuela",
+      "surname_maternal": "Rivera",
+      "sex": "M",
+      "birth_date": "1904-03-15",
+      "birth_place": "Lagos de Moreno, Jalisco, México",
+      "death_date": "1993-03-07",
+      "death_place": "Ciudad de México, México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Hermano de bisabuela materna",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "jalisco"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_011",
+      "mother_ref": "GAZ_012",
+      "spouse_refs": [],
+      "bio_notes": "Jurista mexicano, Ministro de la Suprema Corte de Justicia de la Nación (SCJN) y senador de la República. Hermano de María de la Luz Azuela Rivera.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Mariano Azuela Rivera",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=azuela+gonzalez&p=mariano",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_017",
+      "full_name": "Carmen Azuela Rivera",
+      "given_names": "Carmen",
+      "surname_paternal": "Azuela",
+      "surname_maternal": "Rivera",
+      "sex": "F",
+      "birth_date": "1906-01-07",
+      "birth_place": "Lagos de Moreno, Jalisco, México",
+      "death_date": "1985-11-30",
+      "death_place": "Ciudad de México, México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Hermana de bisabuela materna",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "jalisco"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_011",
+      "mother_ref": "GAZ_012",
+      "spouse_refs": [],
+      "bio_notes": "Hermana de María de la Luz Azuela Rivera.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Carmen Azuela Rivera",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=en&n=azuela+rivera&p=carmen",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_018",
+      "full_name": "José Antonio Azuela Rivera",
+      "given_names": "José Antonio",
+      "surname_paternal": "Azuela",
+      "surname_maternal": "Rivera",
+      "sex": "M",
+      "birth_date": "1918",
+      "birth_place": "México",
+      "death_date": "2017",
+      "death_place": "México",
+      "is_living": false,
+      "generation_from_proband": 3,
+      "relationship_to_proband": "Hermano de bisabuela materna",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "jalisco"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_011",
+      "mother_ref": "GAZ_012",
+      "spouse_refs": [],
+      "bio_notes": "Contador público (C.P.); falleció en 2017 a los 99 años según testimonio del cronista Dr. Óscar González Azuela.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — José Antonio Azuela Rivera",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=azuela+gonzalez&p=mariano",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_019",
+      "full_name": "José Evaristo Azuela Camarena",
+      "given_names": "José Evaristo",
+      "surname_paternal": "Azuela",
+      "surname_maternal": "Camarena",
+      "sex": "M",
+      "birth_date": "1826",
+      "birth_place": "Lagos de Moreno, Jalisco, México",
+      "death_date": "1891",
+      "death_place": "Lagos de Moreno, Jalisco, México",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Trastatarabuelo materno (4° abuelo)",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "jalisco", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_023",
+      "mother_ref": "GAZ_024",
+      "spouse_refs": ["GAZ_020"],
+      "bio_notes": "Comerciante y propietario agrícola en Lagos de Moreno; padre del Dr. Mariano Azuela González. Casado con Paulina González Romo de Vivar el 8 de abril de 1872.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Evaristo Azuela Camarena",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=azuela+gonzalez&p=mariano",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_020",
+      "full_name": "Paulina González Romo de Vivar",
+      "given_names": "Paulina",
+      "surname_paternal": "González",
+      "surname_maternal": "Romo de Vivar",
+      "sex": "F",
+      "birth_date": "1849",
+      "birth_place": "Encarnación de Díaz, Jalisco, México",
+      "death_date": "1937-04-20",
+      "death_place": "Celaya, Guanajuato, México",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Trastatarabuela materna (4ª abuela)",
+      "lineage_tags": ["gonzalez_azuela", "romo_de_vivar", "jalisco", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_025",
+      "mother_ref": "GAZ_026",
+      "spouse_refs": ["GAZ_019"],
+      "bio_notes": "Nacida en Encarnación de Díaz (Los Altos de Jalisco) y fallecida en Celaya a los 88 años. Madre del Dr. Mariano Azuela González.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Paulina González Romo de Vivar",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=gonzalez+romo+de+vivar&oc=1&p=paulina",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_021",
+      "full_name": "Antonio Rivera San Román",
+      "given_names": "Antonio",
+      "surname_paternal": "Rivera",
+      "surname_maternal": "San Román",
+      "sex": "M",
+      "birth_date": "1832",
+      "birth_place": "Lagos de Moreno, Jalisco, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Trastatarabuelo materno (4° abuelo)",
+      "lineage_tags": ["gonzalez_azuela", "rivera", "jalisco", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_027",
+      "mother_ref": "GAZ_028",
+      "spouse_refs": ["GAZ_022"],
+      "bio_notes": "Padre de María del Carmen Rivera Torre y hermano menor del historiador Pbro. Agustín Rivera San Román.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Antonio Rivera San Román",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=rivera+torre&p=carmen",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_022",
+      "full_name": "Julia Torre Ramírez",
+      "given_names": "Julia",
+      "surname_paternal": "Torre",
+      "surname_maternal": "Ramírez",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Jalisco, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Trastatarabuela materna (4ª abuela)",
+      "lineage_tags": ["gonzalez_azuela", "rivera", "jalisco", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_029",
+      "mother_ref": "GAZ_030",
+      "spouse_refs": ["GAZ_021"],
+      "bio_notes": "Madre de María del Carmen Rivera Torre, esposa de Antonio Rivera San Román.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Carmen Rivera Torre",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=rivera+torre&p=carmen",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_023",
+      "full_name": "Mariano Azuela Tello de Orozco",
+      "given_names": "Mariano",
+      "surname_paternal": "Azuela",
+      "surname_maternal": "Tello de Orozco",
+      "sex": "M",
+      "birth_date": "1790",
+      "birth_place": "Santa Bárbara de Jalpilla, Zacatecas / Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "5° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "tello_de_orozco", "jalisco", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_032",
+      "mother_ref": "GAZ_033",
+      "spouse_refs": ["GAZ_024"],
+      "bio_notes": "Abuelo paterno del Dr. Mariano Azuela González. Hijo de Marcos Azuela Saráchaga y María Rafaela Tello de Orozco Aceves.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Mariano Azuela Tello de Orozco",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=tello+de+orozco+aceves&oc=1&p=maria+rafaela",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_024",
+      "full_name": "Bárbara Camarena Tello de Orozco",
+      "given_names": "Bárbara",
+      "surname_paternal": "Camarena",
+      "surname_maternal": "Tello de Orozco",
+      "sex": "F",
+      "birth_date": "1794",
+      "birth_place": "Jalisco, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "5ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "camarena", "tello_de_orozco", "jalisco", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_023"],
+      "bio_notes": "Abuela paterna del Dr. Mariano Azuela González. Pertenece al linaje alteño Camarena Tello de Orozco (emparentado con Juan Antonio Camarena Macías-Valadés y Juana María Tello de Orozco y Zamora, casados en Ayotlán en 1742, por lo que su padre intermedio pendiente de acta parroquial es de esa descendencia).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Bárbara Camarena Tello de Orozco",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=azuela+gonzalez&p=mariano",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_025",
+      "full_name": "José María González Soto",
+      "given_names": "José María",
+      "surname_paternal": "González",
+      "surname_maternal": "Soto",
+      "sex": "M",
+      "birth_date": "1818",
+      "birth_place": "Los Altos de Jalisco, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "5° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "gonzalez", "jalisco", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_034",
+      "mother_ref": "GAZ_035",
+      "spouse_refs": ["GAZ_026"],
+      "bio_notes": "Casado hacia 1840 con María Cleofás Romo de Vivar Martín del Campo; abuelo materno del Dr. Mariano Azuela González.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Paulina González Romo de Vivar",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=gonzalez+romo+de+vivar&oc=1&p=paulina",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_026",
+      "full_name": "María Cleofás Romo de Vivar Martín del Campo",
+      "given_names": "María Cleofás",
+      "surname_paternal": "Romo de Vivar",
+      "surname_maternal": "Martín del Campo",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Los Altos de Jalisco, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "5ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "romo_de_vivar", "martin_del_campo", "jalisco", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_036",
+      "mother_ref": "GAZ_037",
+      "spouse_refs": ["GAZ_025"],
+      "bio_notes": "Hija de Ignacio Romo de Vivar Aranda y Ana María Cenobia Martín del Campo Pérez. Conecta la rama materna con los linajes fundadores de Encarnación de Díaz, Aguascalientes y Lagos de Moreno (Romo de Vivar y Martín del Campo).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Paulina González Romo de Vivar",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=gonzalez+romo+de+vivar&oc=1&p=paulina",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_027",
+      "full_name": "Pedro Rivera Jiménez",
+      "given_names": "Pedro",
+      "surname_paternal": "Rivera",
+      "surname_maternal": "Jiménez",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Chiclana de la Frontera, Cádiz, España",
+      "death_date": null,
+      "death_place": "Lagos de Moreno, Jalisco, México",
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "5° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "rivera", "cadiz", "jalisco"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_028"],
+      "bio_notes": "Originario de Chiclana de la Frontera, Cádiz, España; avecindado en Lagos de Moreno. Padre de Antonio Rivera San Román y del Pbro. Agustín Rivera San Román.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Carmen Rivera Torre",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=rivera+torre&p=carmen",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_028",
+      "full_name": "María Eustacia San Román Padilla",
+      "given_names": "María Eustacia",
+      "surname_paternal": "San Román",
+      "surname_maternal": "Padilla",
+      "sex": "F",
+      "birth_date": "1799",
+      "birth_place": "Lagos de Moreno, Jalisco, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "5ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "san_roman", "jalisco"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_027"],
+      "bio_notes": "Nacida en 1799 en Lagos de Moreno; esposa de Pedro Rivera Jiménez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Carmen Rivera Torre",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=rivera+torre&p=carmen",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_029",
+      "full_name": "Eligio Torre",
+      "given_names": "Eligio",
+      "surname_paternal": "Torre",
+      "surname_maternal": null,
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Jalisco, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "5° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "jalisco"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_030"],
+      "bio_notes": "Abuelo materno de Carmen Rivera Torre.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Carmen Rivera Torre",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=rivera+torre&p=carmen",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_030",
+      "full_name": "María del Refugio Ramírez",
+      "given_names": "María del Refugio",
+      "surname_paternal": "Ramírez",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Jalisco, México",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 6,
+      "relationship_to_proband": "5ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "jalisco"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_029"],
+      "bio_notes": "Abuela materna de Carmen Rivera Torre.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Carmen Rivera Torre",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=rivera+torre&p=carmen",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_031",
+      "full_name": "Agustín Rivera San Román",
+      "given_names": "Agustín",
+      "surname_paternal": "Rivera",
+      "surname_maternal": "San Román",
+      "sex": "M",
+      "birth_date": "1824",
+      "birth_place": "Lagos de Moreno, Jalisco, México",
+      "death_date": "1916",
+      "death_place": "León, Guanajuato, México",
+      "is_living": false,
+      "generation_from_proband": 5,
+      "relationship_to_proband": "Hermano de trastatarabuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "rivera", "jalisco"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": "GAZ_027",
+      "mother_ref": "GAZ_028",
+      "spouse_refs": [],
+      "bio_notes": "Sacerdote, historiador liberal y polígrafo mexicano; autor de 'Principios críticos sobre el virreinato de la Nueva España'. Hermano de Antonio Rivera San Román y tío abuelo de Carmen Rivera Torre.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Agustín Rivera San Román",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=rivera+torre&p=carmen",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_032",
+      "full_name": "Marcos Azuela Saráchaga",
+      "given_names": "Marcos",
+      "surname_paternal": "Azuela",
+      "surname_maternal": "Saráchaga",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "España / Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 7,
+      "relationship_to_proband": "6° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "azuela", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_033"],
+      "bio_notes": "Patriarca del apellido Azuela en Nueva Galicia; casado con María Rafaela Tello de Orozco Aceves.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — María Rafaela Tello de Orozco Aceves",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=tello+de+orozco+aceves&oc=1&p=maria+rafaela",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_033",
+      "full_name": "María Rafaela Tello de Orozco Aceves",
+      "given_names": "María Rafaela",
+      "surname_paternal": "Tello de Orozco",
+      "surname_maternal": "Aceves",
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 7,
+      "relationship_to_proband": "6ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "tello_de_orozco", "nueva_galicia", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_038",
+      "mother_ref": "GAZ_039",
+      "spouse_refs": ["GAZ_032"],
+      "bio_notes": "Hija de Fernando Antonio Tello de Orozco Mora Hurtado de Mendoza y María de Jesús Aceves Gutiérrez de Hermosillo.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — María Rafaela Tello de Orozco Aceves",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=tello+de+orozco+aceves&oc=1&p=maria+rafaela",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_034",
+      "full_name": "Miguel González Alcalá",
+      "given_names": "Miguel",
+      "surname_paternal": "González",
+      "surname_maternal": "Alcalá",
+      "sex": "M",
+      "birth_date": "1793",
+      "birth_place": "Los Altos de Jalisco / Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 7,
+      "relationship_to_proband": "6° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "gonzalez", "nueva_galicia", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_035"],
+      "bio_notes": "Abuelo paterno de Paulina González Romo de Vivar.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Paulina González Romo de Vivar",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=gonzalez+romo+de+vivar&oc=1&p=paulina",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_035",
+      "full_name": "María Guadalupe Soto Villalobos",
+      "given_names": "María Guadalupe",
+      "surname_paternal": "Soto",
+      "surname_maternal": "Villalobos",
+      "sex": "F",
+      "birth_date": "1802",
+      "birth_place": "Los Altos de Jalisco / Nueva Galicia",
+      "death_date": "1866",
+      "death_place": "Jalisco, México",
+      "is_living": false,
+      "generation_from_proband": 7,
+      "relationship_to_proband": "6ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "soto", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_034"],
+      "bio_notes": "Abuela paterna de Paulina González Romo de Vivar.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Paulina González Romo de Vivar",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=gonzalez+romo+de+vivar&oc=1&p=paulina",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_036",
+      "full_name": "Ignacio Romo de Vivar Aranda",
+      "given_names": "Ignacio",
+      "surname_paternal": "Romo de Vivar",
+      "surname_maternal": "Aranda",
+      "sex": "M",
+      "birth_date": null,
+      "birth_place": "Los Altos de Jalisco / Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 7,
+      "relationship_to_proband": "6° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "romo_de_vivar", "nueva_galicia", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_037"],
+      "bio_notes": "Descendiente del linaje fundacional Romo de Vivar de Los Altos de Jalisco (Capitán Diego Romo de Vivar Pérez, 1589-1659). Casado en segundas nupcias con Ana María Cenobia Martín del Campo Pérez.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Paulina González Romo de Vivar",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=gonzalez+romo+de+vivar&oc=1&p=paulina",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_037",
+      "full_name": "Ana María Cenobia Martín del Campo Pérez",
+      "given_names": "Ana María Cenobia",
+      "surname_paternal": "Martín del Campo",
+      "surname_maternal": "Pérez",
+      "sex": "F",
+      "birth_date": "1803",
+      "birth_place": "Los Altos de Jalisco / Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 7,
+      "relationship_to_proband": "6ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "martin_del_campo", "nueva_galicia", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_036"],
+      "bio_notes": "Nacida en 1803; abuela materna de Paulina González Romo de Vivar.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Paulina González Romo de Vivar",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=gonzalez+romo+de+vivar&oc=1&p=paulina",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_038",
+      "full_name": "Fernando Antonio Tello de Orozco Mora Hurtado de Mendoza",
+      "given_names": "Fernando Antonio",
+      "surname_paternal": "Tello de Orozco",
+      "surname_maternal": "Mora Hurtado de Mendoza",
+      "sex": "M",
+      "birth_date": "1724",
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 8,
+      "relationship_to_proband": "7° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "tello_de_orozco", "nueva_galicia", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": "GAZ_040",
+      "mother_ref": "GAZ_041",
+      "spouse_refs": ["GAZ_039"],
+      "bio_notes": "Hijo de Agustín Tello de Orozco Mora (n. 1661) y María Josefa Apolonia Hurtado de Mendoza.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Fernando Antonio Tello de Orozco",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=tello+de+orozco+aceves&oc=1&p=maria+rafaela",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_039",
+      "full_name": "María de Jesús Aceves Gutiérrez de Hermosillo",
+      "given_names": "María de Jesús",
+      "surname_paternal": "Aceves",
+      "surname_maternal": "Gutiérrez de Hermosillo",
+      "sex": "F",
+      "birth_date": "1733",
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 8,
+      "relationship_to_proband": "7ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "aceves", "nueva_galicia", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_038"],
+      "bio_notes": "Nacida en 1733 en Nueva Galicia; esposa de Fernando Antonio Tello de Orozco.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — María de Jesús Aceves Gutiérrez de Hermosillo",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=tello+de+orozco+aceves&oc=1&p=maria+rafaela",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_040",
+      "full_name": "Agustín Tello de Orozco Mora",
+      "given_names": "Agustín",
+      "surname_paternal": "Tello de Orozco",
+      "surname_maternal": "Mora",
+      "sex": "M",
+      "birth_date": "1661",
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 9,
+      "relationship_to_proband": "8° abuelo materno",
+      "lineage_tags": ["gonzalez_azuela", "tello_de_orozco", "nueva_galicia", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_041"],
+      "bio_notes": "Nacido en 1661 en Nueva Galicia; abuelo paterno de María Rafaela Tello de Orozco Aceves.",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Agustín Tello de Orozco Mora",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=tello+de+orozco+aceves&oc=1&p=maria+rafaela",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_041",
+      "full_name": "María Josefa Apolonia Hurtado de Mendoza",
+      "given_names": "María Josefa Apolonia",
+      "surname_paternal": "Hurtado de Mendoza",
+      "surname_maternal": null,
+      "sex": "F",
+      "birth_date": null,
+      "birth_place": "Nueva Galicia",
+      "death_date": null,
+      "death_place": null,
+      "is_living": false,
+      "generation_from_proband": 9,
+      "relationship_to_proband": "8ª abuela materna",
+      "lineage_tags": ["gonzalez_azuela", "hurtado_de_mendoza", "nueva_galicia"],
+      "is_sephardic_ancestry_line": false,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": ["GAZ_040"],
+      "bio_notes": "Esposa de Agustín Tello de Orozco Mora (1661).",
+      "confidence": "confirmed",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — María Josefa Apolonia Hurtado de Mendoza",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=tello+de+orozco+aceves&oc=1&p=maria+rafaela",
+          "type": "genealogy_db"
+        }
+      ]
+    },
+    {
+      "temp_id": "GAZ_042",
+      "full_name": "Diego Romo de Vivar y Pérez",
+      "given_names": "Diego",
+      "surname_paternal": "Romo de Vivar",
+      "surname_maternal": "Pérez",
+      "sex": "M",
+      "birth_date": "1589",
+      "birth_place": "Rielves, Toledo, Castilla, España",
+      "death_date": "1659",
+      "death_place": "Santa María del Río Florido, Parral, Nueva Vizcaya",
+      "is_living": false,
+      "generation_from_proband": 12,
+      "relationship_to_proband": "Patriarca colonial del linaje Romo de Vivar (ancla Gen 12)",
+      "lineage_tags": ["gonzalez_azuela", "romo_de_vivar", "nueva_galicia", "toledo", "sefaradi"],
+      "is_sephardic_ancestry_line": true,
+      "father_ref": null,
+      "mother_ref": null,
+      "spouse_refs": [],
+      "bio_notes": "Capitán Diego Romo de Vivar y Pérez (1589-1659), originario de Rielves, Toledo, y casado con María Rangel Peguero (1602-1659). Patriarca del linaje Romo de Vivar de Los Altos de Jalisco y Aguascalientes del que desciende Ignacio Romo de Vivar Aranda (Gen 7). Se registra como ancla generacional probable sin enlaces intermedios inventados.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Seminario de Genealogía Mexicana (Sanchiz IIH-UNAM) — Diego Romo de Vivar Pérez",
+          "url_or_citation": "https://gw.geneanet.org/sanchiz?lang=es&n=romo+de+vivar+rangel+peguero&p=diego",
+          "type": "genealogy_db"
+        }
+      ]
+    }
+  ]
+}

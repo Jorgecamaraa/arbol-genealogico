@@ -19,10 +19,10 @@
       "relationship_to_proband": "Madre (puerta de entrada a la línea materna y tradición sefardí)",
       "lineage_tags": ["sefaradi", "porte-petit", "gonzalez", "materna", "yucatan"],
       "is_sephardic_ancestry_line": true,
-      "father_ref": null,
-      "mother_ref": null,
+      "father_ref": "Adalberto Porte Petit González",
+      "mother_ref": "Marcela González Azuela",
       "spouse_refs": ["Javier Eduardo Cámara Menéndez"],
-      "bio_notes": "Madre del probando (confirmada por el usuario). Asociada a Electrónica González en Xcumpich, Mérida. Su línea materna (González) es el vector principal a investigar para validar o descartar la tradición familiar sefardí mediante acta de nacimiento en el Registro Civil.",
+      "bio_notes": "Madre del probando (confirmada por el usuario). Hija de Adalberto Porte Petit González y Marcela González Azuela (1949-fallecida). Sus tres vectores documentales para la tradición sefardí/judeoconversa son: (1) Los Altos de Jalisco / Nueva Galicia (Azuela, Tello de Orozco, Romo de Vivar, Martín del Campo, Navarro Gaytán), (2) Coahuila / Noreste novohispano (González Cárdenas / Cárdenas Rodríguez, con posible convergencia hacia Saltillo y Nuevo León) y (3) Porte-Petit González / Batiza.",
       "confidence": "confirmed",
       "sources": [
         {

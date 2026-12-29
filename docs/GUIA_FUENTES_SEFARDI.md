@@ -10,7 +10,8 @@ La tradición familiar del probando señala: *"Del lado de mi mamá tengo ascend
 ## 2. Estado actual del árbol materno
 | Línea | Estado en fuentes abiertas | Evaluación actual |
 |---|---|---|
-| **Línea materna directa (`González`)** | **Claudia Marcela Porte Petit González** (Mérida; vinculada a *Electrónica González*) y posible hermano **Alejandro Porte Petit González** están documentados en Gen 1. Sus padres (`[?] Porte Petit` × `[?] González`) están ocultos tras la privacidad del Registro Civil post-1930/1950. | **`hypothesis` — Ruta principal abierta.** Es el punto de partida prioritario al obtener el acta de nacimiento de Claudia Marcela. |
+| **Línea materna (`González Azuela` — Coahuila y Los Altos de Jalisco)** | **Marcela González Azuela** (`1949–fallecida`, `KK1G-SV8`) confirmada como madre de **Claudia Marcela Porte Petit González**. Desbloqueó 7 generaciones: **Dr. Antonio González Cárdenas** (Coahuila) × **María de la Luz Azuela Rivera** (Jalisco) → **Dr. Mariano Azuela González** × **Carmen Rivera Torre** → *Tello de Orozco*, *Romo de Vivar*, *Martín del Campo* (ss. XVII–XIX). | **Ruta documental activa (`confirmed` Gen 2–9).** Abre dos frentes archivísticos concretos: parroquias de Coahuila/Saltillo (s. XIX) y archivos diocesanos de Guadalajara/Aguascalientes (ss. XVI–XVIII). |
+| **Línea paterna materna (`Adalberto Porte Petit González`)** | Confirmado como padre de Claudia Marcela. Falta el acta civil post-1930 que lo enlace con la generación 1900–1915 de la familia Porte-Petit (en *Sanchiz* figuran tres entradas privadas bajo *Georges Adalberto Porte-Petit Troubel*). | **`hypothesis` — Puente abierto en Gen 2 → Gen 3.** |
 | **Porte-Petit / Laborde / Casaurang / Nouseilles (Béarn)** | Documentados en **Cardesse, Sainte-Marie d'Oloron y Moumour** (Béarn, Francia) desde <1718. Familias católicas rurales/artesanas con *nom de maison* (*dit*). | **Descartada evidencia sefardí en fuentes actuales**; se mantiene contraste archivístico en AD64. |
 | **Candaudap / Batiza (Oloron / Veracruz)** | **Pierre Candaudap Laneglat** (Oloron) × **Inés Batiza** (Veracruz). Sin mención en CDIJUM o AGN Inquisición. | **`hypothesis` abierta** en archivos parroquiales de Córdoba/Tlacotalpan, Veracruz. |
 | **Troubel / Trubelle López (Minatitlán / Veracruz)** | **Dr. Jules Troubel (Trubelle)** (médico francés en Minatitlán, 1857) × **N. López**. Sin registros judíos franceses o novohispanos hallados. | **`hypothesis` abierta** sin evidencia actual. |
@@ -18,17 +19,13 @@ La tradición familiar del probando señala: *"Del lado de mi mamá tengo ascend
 
 ---
 
-## 3. Pasos concretos para cerrar el eslabón civil (post-1930/1950)
-Al tratarse de registros protegidos por privacidad, estos documentos deben solicitarse directamente por la familia en las oficialías del Registro Civil correspondientes:
-
-1. **Acta de Nacimiento de Claudia Marcela Porte Petit González**
-   - **Dónde solicitar:** Registro Civil de **Mérida, Yucatán** (y como alternativa verificar **Ciudad de México** o **Córdoba/Veracruz**).
-   - **Qué aportará:** Nombres completos, edades y lugares de origen de su padre (`Porte Petit`) y de su madre (`González`), además de los **cuatro abuelos** (en particular los abuelos maternos **González**).
-2. **Acta de Matrimonio Porte Petit × González**
-   - **Dónde solicitar:** Registro Civil de Mérida / CDMX / Veracruz (según lugar de nacimiento de Claudia Marcela).
-   - **Qué aportará:** Confirmará si el padre enlaza con **Luis Octavio Porte Petit Moreno** (1938–2021), **Adalberto Porte Petit Moreno** u otra rama Porte-Petit, y revelará los **dos apellidos completos de la madre** (ej. *González [Apellido2]*).
-3. **Actas de nacimiento y defunción de los abuelos maternos (`González × [Apellido2]`)**
-   - Permitirá retroceder hasta finales del siglo XIX / principios del XX, momento en que los registros pasan al dominio público histórico (antes de 1920–1930 en *FamilySearch* y archivos estatales).
+## 3. Pasos concretos para cerrar los eslabones abiertos
+1. **Acta de Nacimiento / Matrimonio de Adalberto Porte Petit González × Marcela González Azuela** (Registro Civil):
+   - Confirmará quiénes fueron los padres de **Adalberto Porte Petit González** dentro de la rama Porte-Petit.
+2. **Parroquias de San Pedro de las Colonias / Parras / Saltillo, Coahuila (ss. XVIII–XIX):**
+   - Buscar los padres de **José Ramón González Cárdenas** (`1873–1958`) y **Josefa Cárdenas Rodríguez** (`1880–1972`) para verificar si entroncan con las familias fundadoras de Saltillo y el Nuevo Reino de León (donde existen procesos inquisitoriales documentados como *Marcos Alonso de la Garza*, *Constanza de la Garza* o *Alberto del Canto*).
+3. **Archivos Diocesanos de Guadalajara / Aguascalientes y Lagos de Moreno (ss. XVI–XVIII):**
+   - Completar el puente **Ignacio Romo de Vivar Aranda** → **Capitán Diego Romo de Vivar** (`1589–1659`) e identificar a los padres de **Bárbara Camarena Tello de Orozco** (`1794`), cotejando dispensas matrimoniales de la *Sagrada Mitra de Guadalajara*.
 
 ---
 
